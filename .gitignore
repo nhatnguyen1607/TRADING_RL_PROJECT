@@ -27,6 +27,7 @@ data/yf_cache/
 models/*.pth
 models/*.pt
 results/
+reports/
 runs/
 archived_runs/
 
@@ -46,3 +47,6 @@ Thumbs.db
 *.jpeg
 *.log
 data/external/
+scripts/generate_cita_defi_rl_paper.py
+scripts/generate_course_report.py
+scripts/generate_results_method_word_pack.py
