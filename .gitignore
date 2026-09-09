@@ -50,3 +50,4 @@ data/external/
 scripts/generate_cita_defi_rl_paper.py
 scripts/generate_course_report.py
 scripts/generate_results_method_word_pack.py
+artifacts/
