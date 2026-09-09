@@ -185,3 +185,40 @@ Proportional turnover costs and offline cost sweeps exist; distinct spread/slipp
 Status: `DECIDED`
 
 The alignment audit retains DIFFERENT_RECOMPUTATION_PATH: Meta logged10732.185384211663 versus return-reconstructed10732.238062387141; fixed logged10735.689116689588 versus10735.759624158647. Standardize new metrics later from realized equity-ratio returns, keeping old artifacts unchanged. Walk-forward, exact retraining reproducibility and final-Meta graph-model claims are not supported as currently worded. Missing comparator logs and historical negative ablations must remain visible. Phase1 documents these findings without editing any manuscript.
+
+---
+
+## D022 — Historical scaler limitation and strict future fit boundaries
+Status: `DECIDED`
+
+Phase2, 2026-09-09: current pipeline and archived positive main fit StandardScaler on the initial80% before splitting that portion into model-train/validation. Classification TRAIN_PLUS_VALIDATION; HISTORICAL_SCALER_PROTOCOL_LIMITATION. Active scale=False loader usage excludes test from this fit; dormant scale=True loader defaults fit FULL_DATA. Preserve historical results. Every future outer/inner fold fits preprocessing on its training eligible rows only and persists fit provenance. Optional final train+validation refit requires prior parameter lock and a separate scaler/model identity; it is not the primary v1 default.
+
+## D023 — Availability-based features and no future fill
+Status: `DECIDED`
+
+The current VIX fallback bfill is future-dependent; a read-only perturbation probe confirms it. Whether initial contaminated rows survive warmup in a saved run is unproven; archived positive loader has no such fallback. No backward fill or future interpolation in v1. Forward carry must be per-column, availability-aware and age-limited; never fill missing execution prices. Options builder drops raw clock fields; date-only market sources require a disclosed conservative next-session availability assumption. Unknown longer-release/vintage inputs, particularly short-interest and dependent composites, are excluded until defensible point-in-time availability exists. Lag alone is not proof for revised data.
+
+## D024 — Daily next-close execution and canonical outcome ledger
+Status: `DECIDED`
+
+Freeze docs/TIMESTAMP_AND_NO_LOOKAHEAD_POLICY.md: state after cutoff_t -> frozen target q_t -> execute next close t+1. Previously executed holdings earn t->t+1; q_t pays transition cost at t+1 and earns exposure only afterward. Sequential training must preserve this delayed action effect. Canonical new r_net=(1+g)*(1-c)-1=V_next/V_previous-1; include initial capital, entry cost and explicit terminal policy. Preserve legacy g-c outputs unchanged. Use a shared target-weight/L1 cost approximation for backward-compatible comparisons; no unannounced share-ledger, leverage or synthetic-open execution redesign.
+
+## D025 — Phase2 requires a trainable low-capacity gate
+Status: `DECIDED`
+
+The user's Phase2 instruction refines D017 and supersedes the Phase1 capability map's permissive trainability sketch. Official v1 method: Stateful Bounded Cost-Aware MetaGate. M0 trainable logistic/linear first; M1 one-hidden-layer small MLP next. Trainability, explicit alpha state/change control and combined-portfolio cost-aware sequential objective form the delta; old bounds/scoring/options remain reused building blocks. G0 fixed and G1 historical adaptive are mandatory comparators; G2-G6 isolate learning, switching, market, relation and options effects. Reference bounds [.25,.75]; alternatives/lambdas/delta chosen on validation only. Future numerical refinements must be recorded before test.
+
+## D026 — Causal stacking and controlled relation reuse
+Status: `DECIDED`
+
+Gate training requires chronological inner out-of-time expert prediction streams within outer training; do not train the gate on predictions from experts fit on future dates relative to those predictions. Preserve historical DQN and online AC architectures; new fold-trained weights are new experiments because historical checkpoints are absent. Reuse raw relation mechanics; graph adjacency/hedge stress wrappers require scaler/availability/schema fixes. Raw-price past-window volatility targeting is reusable subject to price provenance. Learned graph embeddings, end-to-end GNN and hard portfolio overrides are excluded from primary v1.
+
+## D027 — V1 scope and evaluation are frozen before implementation
+Status: `DECIDED`
+
+NO_NEW_CASH_COORDINATE_IN_V1 resolves D011/D016 for this version: existing cash templates/accounting suffice. Friction additions remain labeled scenarios. Require true chronological folds, fold-local validation, target10 seeds when feasible, matched classical/expert baselines and paired comparisons against BOTH G0 and G1. No best-seed headline, test-guided feature selection or claim that repeated deterministic baselines create independent seed evidence. Actual fold dates await verified aligned data, not invented future observations. Historical paper claims and negative results remain unchanged and separately identified.
+
+## D028 — Audit completion is not a historical leakage-free certificate
+Status: `DECIDED`
+
+Phase2 verdict HISTORICAL_LEAKAGE_CONFIRMED_BUT_CONTAINED: confirmed validation preprocessing contamination and current future-dependent fallback path; enabled macro helper and dormant single-asset state breach the earlier declared cutoff. Availability, exact cleaned calendar and saved-run impact remain qualified. Historical adaptive score exclusion is CAUSAL, but upstream provenance is separate. State LEAKAGE_AUDITED records a completed audit and frozen required fixes/tests, not corrected implementation. Only five authorized documents change; original SHA/archive/results are preserved. Next gate permits upgrade branch creation on the next instruction; no branch, research code or training in this phase.

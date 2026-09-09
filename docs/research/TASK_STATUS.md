@@ -2,9 +2,9 @@
 
 ## Current research state
 
-State: `REPO_AUDITED`
+State: `LEAKAGE_AUDITED`
 
-CURRENT_PHASE=REPOSITORY_CAPABILITY_AUDIT
+CURRENT_PHASE=NO_LOOKAHEAD_AND_METHOD_SPEC
 
 Last updated: 2026-09-09
 Updated by: Codex
@@ -17,7 +17,7 @@ Current HEAD: See the governance commit containing this status; historical resea
 
 - [x] Baseline frozen
 - [x] Repository capability map completed
-- [ ] No-lookahead/data-leakage audit completed
+- [x] No-lookahead/data-leakage audit completed
 - [ ] Walk-forward evaluation framework completed
 - [ ] Multi-seed infrastructure completed
 - [ ] Strong classical baselines completed
@@ -51,6 +51,30 @@ PRE_UPGRADE_REPRODUCIBILITY_VERDICT=BASELINE_EVIDENCE_SUFFICIENT_WITHOUT_RETRAIN
 ---
 
 ## Current phase
+
+Phase: Phase 2 - no-lookahead audit and Upgrade V1 method specification
+Verdict: HISTORICAL_LEAKAGE_CONFIRMED_BUT_CONTAINED
+Starting SHA: a7b39e5bc1e72551bf047ebc2e85056e5e7a8f45
+Ending SHA: The documentation commit containing this status (docs: define causal protocol and adaptive meta upgrade specification); immutable original research SHA remains separate.
+METHOD_SPEC_STATUS=FROZEN_SPEC_IMPLEMENTATION_PENDING
+
+Artifacts: docs/research/NO_LOOKAHEAD_AUDIT.md; docs/TIMESTAMP_AND_NO_LOOKAHEAD_POLICY.md; docs/research/UPGRADE_V1_METHOD_SPEC.md.
+
+Confirmed findings: active and archived scaler fit TRAIN_PLUS_VALIDATION; current fallback VIX bfill is future-dependent (saved-run effect unproven); enabled macro hedge reads beyond prior-row state cutoff; dormant single-asset account uses current price; planning records test-period candidate selection. Options clocks are discarded by daily feature builder; exact short-interest publication/vintage unknown. Active pipeline excludes test from scaler fit, while dormant scale=True defaults are full-data fits. Historical adaptive scores exclude current/future return and are CAUSAL at score level. Historical multi-asset reward credits old exposure and current transition cost; new target earns the subsequent period.
+
+Required future fixes: strict fold-local train-only preprocessing; available_at-aware source registry and no bfill; exclude unsupported delayed/revised inputs; unified cutoff for policy/account/helpers; delayed next-close execution; exact multiplicative net-return ledger; full-precision logs; boundary and reward-endpoint masks; chronological inner expert predictions for gate training. New versioned options aggregation must be chunk-invariant. Tests A-L are specified, not implemented.
+
+Method frozen: trainable M0 logistic/linear then M1 small shallow MLP; preserved DQN/online-AC architectures; expert/market/relation context; bounded alpha with stateful delta control; combined portfolio net-growth/downside/turnover/switching objective; G0-G6 ablation ladder; mandatory historical adaptive comparator; bounded options component. NO_NEW_CASH_COORDINATE_IN_V1. No hard graph override. Walk-forward, validation-only selection, target10 seeds and paired statistics required; no actual new fold dates invented.
+
+Validation performed: read-only full available pipeline/code/artifact tracing and synthetic extracted-function probes. Scaler N100 fixture confirms mean39.5 versus strict-train33.5; test-only perturbation leaves fit unchanged. Future Close row20 changes earlier fallback proxy output, demonstrating bfill leakage. Current/future expert-score perturbation leaves prior score unchanged. These are audit probes, not upgraded acceptance tests or retraining. Read-only verification matched 374 frozen-manifest hashes outside the authorized governance paths; baseline tag still resolves to original research SHA. Documentation scope and diff are checked before commit.
+
+Limitations: exact historical cleaned train/validation/test partition boundaries remain UNKNOWN_FROM_REPOSITORY; saved evaluation dates are 2021-07-28 to2022-12-29. Checkpoints/original download panels unavailable. No quantitative historical leakage/PnL impact claimed. LEAKAGE_AUDITED means audit completed, not legacy code leakage-free; required fixes remain pending. Historical accounting discrepancy and paper claims remain preserved.
+
+Next phase: GO_FOR_UPGRADE_BRANCH_CREATION. UPGRADE_BRANCH_START_SHA=PENDING; no branch created, no implementation or training started. No push.
+
+---
+
+## Phase 1 completed record
 
 Phase: Phase 1 - repository capability audit and paper alignment
 Verdict: CAPABILITY_AUDIT_PASS_WITH_LIMITATIONS
@@ -151,12 +175,12 @@ Phase0 exit was GO_FOR_REPO_CAPABILITY_AUDIT; Phase1 audit is now recorded above
 | Bounded options overlay | EXISTS_AND_VERIFIED | scripts/run_meta_ensemble.py | Preserve/validate |
 | Macro-regime branch | EXISTS_AS_NEGATIVE_ABLATION | macro_regime_ablation README; code hooks | Preserve report-only limitations |
 | HedgeGraph hard templates | EXISTS_AS_NEGATIVE_ABLATION | hedge agent and ablation summaries | Do not repeat; preserve attribution limits |
-| Adaptive cost-aware meta-gate | EXISTS_BUT_PARTIAL | Existing bounded score-softmax | Narrow switching/blended-cost delta after audits |
+| Adaptive cost-aware meta-gate | EXISTS_BUT_PARTIAL | Existing bounded score-softmax; Phase2 method spec | Implement trainable stateful combined-cost delta after next gates |
 | Dynamic relation context | EXISTS_BUT_PARTIAL | research_layers / hedge diagnostics | Reuse for gate after timestamp audit |
 | Walk-forward | NEW_AND_JUSTIFIED | Single split in build_datasets | Add after audit |
 | Multi-seed robustness | NEW_AND_JUSTIFIED | Seed helper only | Add runner/aggregate later |
 | 1/N | NEW_AND_JUSTIFIED | No standalone strategy found | Add cost-consistent baseline later |
 | Risk Parity | NEW_AND_JUSTIFIED | No solver found | Reuse covariance later |
 | Min Variance | NEW_AND_JUSTIFIED | No optimizer found | Reuse covariance later |
-| Explicit cash | EXISTS_BUT_PARTIAL | Cash template0/mixture; no independent coordinate | Preserve; do not duplicate |
+| Explicit cash | EXISTS_BUT_PARTIAL | Cash template0/mixture; no independent coordinate | NO_NEW_CASH_COORDINATE_IN_V1 |
 | Enhanced friction scenarios | NEW_AND_JUSTIFIED | Proportional costs only | Add labeled spread/slippage scenarios later |
