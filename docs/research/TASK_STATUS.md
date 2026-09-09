@@ -2,7 +2,9 @@
 
 ## Current research state
 
-State: `BASELINE_FROZEN`
+State: `REPO_AUDITED`
+
+CURRENT_PHASE=REPOSITORY_CAPABILITY_AUDIT
 
 Last updated: 2026-09-09
 Updated by: Codex
@@ -14,14 +16,14 @@ Current HEAD: See the governance commit containing this status; historical resea
 ## Phase checklist
 
 - [x] Baseline frozen
-- [ ] Repository capability map completed
+- [x] Repository capability map completed
 - [ ] No-lookahead/data-leakage audit completed
 - [ ] Walk-forward evaluation framework completed
 - [ ] Multi-seed infrastructure completed
 - [ ] Strong classical baselines completed
 - [ ] Adaptive cost-aware meta-gate completed
 - [ ] Dynamic relation context completed
-- [ ] Explicit cash audit completed
+- [x] Explicit cash audit completed
 - [ ] Enhanced friction scenarios completed
 - [ ] Feature ablations completed
 - [ ] Smoke tests completed
@@ -49,6 +51,29 @@ PRE_UPGRADE_REPRODUCIBILITY_VERDICT=BASELINE_EVIDENCE_SUFFICIENT_WITHOUT_RETRAIN
 ---
 
 ## Current phase
+
+Phase: Phase 1 - repository capability audit and paper alignment
+Verdict: CAPABILITY_AUDIT_PASS_WITH_LIMITATIONS
+Starting SHA: 42071cf1a37fcf10f3e40c9012946d3bacd7f885
+Ending SHA: The audit commit containing this status (commit message: docs: audit RL research capabilities and paper alignment). No self-referential SHA commit is required.
+
+Artifacts: docs/research/REPO_CAPABILITY_MAP.md and docs/research/PAPER_IMPLEMENTATION_ALIGNMENT.md.
+
+Existing capabilities: dueling Double DQN, online AC/PPO, discrete SAC, fixed/static and bounded causal adaptive blends, bounded options overlay, cash templates, turnover costs/controls, optional empirical CVaR/utility, graph message passing and relation diagnostics, seed/config helpers and moving-block bootstrap. Archived positive AC differs from current PPO; negative adaptive/options/macro/HedgeGraph evidence is retained with raw-log versus report-only distinctions.
+
+Missing capabilities: true walk-forward, multi-seed aggregates, standalone 1/N/Risk Parity/Minimum Variance, paired statistical comparisons, spread/slippage scenarios and comprehensive immutable experiment registry. Volatility-targeting control exists but lacks standalone comparable evaluation.
+
+Duplicate-risk resolution: PARTIAL_REUSE_REQUIRED for MetaGate. Existing rule already bounds alpha and uses causal Sharpe/drawdown/turnover. Future delta is explicit alpha state/change control plus realized blended-cost objective and incremental relation context. Merely renaming the old gate is prohibited. Cash is explicitly selectable via template0/mixture; independent cash coordinate absent, but duplicate cash addition is not justified. Reuse named graph/covariance/stress functions after timing audit.
+
+Paper warnings: no true walk-forward evidence, validation included in scaler fit, options/execution timestamps unverified, optional graph not part of final Meta, checkpoints and some original datasets/comparator logs missing. Historical Meta/fixed accounting discrepancies remain DIFFERENT_RECOMPUTATION_PATH. Exact retrain reproducibility and significant cross-fold superiority are not established.
+
+Validation: read-only source/artifact inspection and repository-wide searches; documentation scope and diff checks. Read-only SHA256 verification passed for 374 frozen-manifest entries after excluding authorized governance-document paths; historical source/data/results/archive evidence matches. Annotated baseline tag resolves to the immutable original commit. No training, new metrics, tests of research algorithms, dataset regeneration or baseline replay performed in Phase1. Only four authorized research documents are changed. See audit commit for exact file scope.
+
+Next phase: GO_FOR_NO_LOOKAHEAD_AUDIT. No upgrade branch or implementation started; UPGRADE_BRANCH_START_SHA remains PENDING. LEAKAGE_AUDITED is not reached. No push authorized.
+
+---
+
+## Phase 0 completed record
 
 Phase: Phase 0 - preserve and reconcile historical paper evidence
 Verdict: BASELINE_FROZEN (saved result evidence; not end-to-end training reproducibility)
@@ -113,7 +138,7 @@ No blocker to preserving the historical saved-result baseline. Full training rep
 
 ### Next action
 
-GO_FOR_REPO_CAPABILITY_AUDIT. Await the next phase instruction. Do not create an upgrade branch or start implementation/experiments yet.
+Phase0 exit was GO_FOR_REPO_CAPABILITY_AUDIT; Phase1 audit is now recorded above. Preserve this historical record; no upgrade branch or experiments have started.
 
 ---
 
@@ -121,17 +146,17 @@ GO_FOR_REPO_CAPABILITY_AUDIT. Await the next phase instruction. Do not create an
 
 | Idea | Existing status | Evidence | Planned action |
 |---|---|---|---|
-| Fixed DQN/AC ensemble | Known existing | Audit repo | Preserve |
-| Historical adaptive blend | Known negative ablation | Audit repo | Do not duplicate |
-| Bounded options overlay | Known existing | Audit repo | Preserve/validate |
-| Macro-regime branch | Known negative ablation | Audit repo | Preserve as evidence |
-| HedgeGraph hard templates | Known negative ablation | Audit repo | Do not repeat |
-| Adaptive cost-aware meta-gate | Planned delta | TBD | Implement after audits |
-| Dynamic relation context | Planned delta | TBD | Implement after audits |
-| Walk-forward | Audit needed | TBD | Add if absent |
-| Multi-seed robustness | Audit needed | TBD | Add if absent |
-| 1/N | Audit needed | TBD | Add if absent |
-| Risk Parity | Audit needed | TBD | Add if absent |
-| Min Variance | Audit needed | TBD | Add if absent |
-| Explicit cash | Audit needed | TBD | Add only if absent |
-| Enhanced friction scenarios | Audit needed | TBD | Add only if absent |
+| Fixed DQN/AC ensemble | EXISTS_AND_VERIFIED | training/ensemble.py | Preserve |
+| Historical adaptive blend | EXISTS_AS_NEGATIVE_ABLATION | ensemble_ablation raw adaptive log | Reuse mandatory comparator |
+| Bounded options overlay | EXISTS_AND_VERIFIED | scripts/run_meta_ensemble.py | Preserve/validate |
+| Macro-regime branch | EXISTS_AS_NEGATIVE_ABLATION | macro_regime_ablation README; code hooks | Preserve report-only limitations |
+| HedgeGraph hard templates | EXISTS_AS_NEGATIVE_ABLATION | hedge agent and ablation summaries | Do not repeat; preserve attribution limits |
+| Adaptive cost-aware meta-gate | EXISTS_BUT_PARTIAL | Existing bounded score-softmax | Narrow switching/blended-cost delta after audits |
+| Dynamic relation context | EXISTS_BUT_PARTIAL | research_layers / hedge diagnostics | Reuse for gate after timestamp audit |
+| Walk-forward | NEW_AND_JUSTIFIED | Single split in build_datasets | Add after audit |
+| Multi-seed robustness | NEW_AND_JUSTIFIED | Seed helper only | Add runner/aggregate later |
+| 1/N | NEW_AND_JUSTIFIED | No standalone strategy found | Add cost-consistent baseline later |
+| Risk Parity | NEW_AND_JUSTIFIED | No solver found | Reuse covariance later |
+| Min Variance | NEW_AND_JUSTIFIED | No optimizer found | Reuse covariance later |
+| Explicit cash | EXISTS_BUT_PARTIAL | Cash template0/mixture; no independent coordinate | Preserve; do not duplicate |
+| Enhanced friction scenarios | NEW_AND_JUSTIFIED | Proportional costs only | Add labeled spread/slippage scenarios later |

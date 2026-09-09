@@ -153,3 +153,35 @@ Final test data must not be used for:
 - model selection
 
 Use training + validation first, then lock configuration.
+
+---
+
+## D016 — Phase1 resolves D011: cash action already exists
+Status: `DECIDED`
+
+2026-09-09 audit: envs/trading_env.py MultiAssetTradingEnv._build_portfolios exposes all-cash template0; _target_weights also supports a continuous mixture including that template. Accounting tracks residual cash. Explicit cash status is PARTIAL only because there is no independent n_assets+1 continuous coordinate. D011's prior OPEN entry is retained as history; this evidence resolves its functional question. Preserve the existing cash action and do not add duplicate cash functionality. A changed coordinate system requires a separately justified need.
+
+## D017 — Narrow D003/D014 novelty to the missing switching contract
+Status: `DECIDED`
+
+Historical training/ensemble.py already implements causal prior-window Sharpe/drawdown/turnover scoring, net expert costs, softmax and bounded alpha [.25,.75]. Adaptive final10466.74 underperformed fixed10735.69 with greater turnover. Therefore bounding, causality and generic cost awareness are existing building blocks, not new contributions. PARTIAL_REUSE_REQUIRED: reuse and compare the historical rule; proposed v1 must add explicit previous-alpha state/change control plus realized blended-portfolio switching-aware selection/objective, with separately tested context. A renamed softmax would be rejected as duplicate. No benefit is established and no implementation is authorized by this audit.
+
+## D018 — Reuse relation mechanics, preserve negative graph evidence
+Status: `DECIDED`
+
+Reuse DynamicCorrelationGraphEncoder._dynamic_adjacency, DynamicHedgeGraphDQNAgent._regime_signals/diagnostics_for_state, and MultiAssetTradingEnv._apply_portfolio_vol_target after timestamp/index checks. Current graph code has actual message aggregation and learned representations; selected final Meta does not use it. Route simple diagnostics into the future gate rather than repeating hard hedge templates. D005/D007 remain in force; no full GNN policy expansion.
+
+## D019 — Confirm evaluation gaps without claiming completed leakage audit
+Status: `DECIDED`
+
+build_datasets uses one chronological split; AC validation subwindows and friction sweeps are not walk-forward. True walk-forward, multi-seed aggregation, 1/N, Risk Parity, Minimum Variance and paired statistical tests are missing. Volatility targeting has a reusable environment control but lacks an independent comparable baseline. Bootstrap already exists and must be extended rather than rediscovered. Scaler includes validation in fit; options/execution timestamps remain unresolved. State advances only to REPO_AUDITED.
+
+## D020 — Extend friction scenarios and traceability only after audits
+Status: `DECIDED`
+
+Proportional turnover costs and offline cost sweeps exist; distinct spread/slippage/impact models were not found. Config serialization and CSV output exist, but no complete immutable fold/seed/SHA/data registry or historical checkpoint. Future friction additions are scenarios under D012; preserve historical accounting and outputs. No source/config/result changes in Phase1.
+
+## D021 — Preserve paper discrepancies and distinguish evidence levels
+Status: `DECIDED`
+
+The alignment audit retains DIFFERENT_RECOMPUTATION_PATH: Meta logged10732.185384211663 versus return-reconstructed10732.238062387141; fixed logged10735.689116689588 versus10735.759624158647. Standardize new metrics later from realized equity-ratio returns, keeping old artifacts unchanged. Walk-forward, exact retraining reproducibility and final-Meta graph-model claims are not supported as currently worded. Missing comparator logs and historical negative ablations must remain visible. Phase1 documents these findings without editing any manuscript.
