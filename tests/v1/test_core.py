@@ -1,4 +1,6 @@
 import unittest
+import tempfile
+from pathlib import Path
 import numpy as np
 import pandas as pd
 from training.v1.data import FoldScaler, AvailabilityRule, align_available, technical_features
@@ -8,6 +10,14 @@ from .helpers import frame
 
 
 class UnitTests(unittest.TestCase):
+    def test_artifact_idempotence_preserves_exact_newlines(self):
+        from training.v1.local_data import write_once
+        with tempfile.TemporaryDirectory() as root:
+            path=Path(root)/'manifest.md'
+            write_once(path,'heading\nrow\r\n');write_once(path,'heading\nrow\r\n')
+            self.assertEqual(path.read_bytes(),b'heading\nrow\r\n')
+            with self.assertRaises(FileExistsError):write_once(path,'changed\n')
+
     def test_invalid_prices_and_targets(self):
         f = frame(); f.iloc[20,0] = np.nan
         with self.assertRaises(ValueError):

@@ -17,7 +17,7 @@ def sha256(path):
 def write_once(path, text):
     path=Path(path);path.parent.mkdir(parents=True,exist_ok=True)
     if path.exists():
-        if path.read_text(encoding='utf-8')!=text: raise FileExistsError(f"Immutable artifact differs: {path}")
+        if path.read_bytes()!=text.encode('utf-8'): raise FileExistsError(f"Immutable artifact differs: {path}")
         return
     with path.open('x',encoding='utf-8',newline='') as f:f.write(text)
 
