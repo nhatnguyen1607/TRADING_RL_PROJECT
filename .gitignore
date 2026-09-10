@@ -51,3 +51,5 @@ scripts/generate_cita_defi_rl_paper.py
 scripts/generate_course_report.py
 scripts/generate_results_method_word_pack.py
 artifacts/
+data/v1_external_raw/
+data/v1_processed/
