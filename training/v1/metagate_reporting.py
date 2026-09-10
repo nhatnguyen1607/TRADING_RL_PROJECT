@@ -149,7 +149,8 @@ def report(root=ROOT):
             source_selection_hashes={str(root/'configs'/f'fold{k}_selection.json'):sha256(root/'configs'/f'fold{k}_selection.json') for k in range(5)},
             lockbox_strategy_metric_access_count=0,lockbox_evaluated=False)
         write_once(root/'FINAL_METHOD_CANDIDATE_LOCK.json',canonical_json(lock))
-    all_completions=list(root.rglob('completion.json'));failures=[];checkpoints={};trainings=0;gates=0
+    all_completions=[p for area in ('expert_streams','validation','test') for p in (root/area).rglob('completion.json')]
+    failures=[];checkpoints={};trainings=0;gates=0
     for receipt in all_completions:
         meta=RunRegistry.verify(receipt.parent)
         if meta['status']=='FAILED':failures.append(str(receipt.parent));continue

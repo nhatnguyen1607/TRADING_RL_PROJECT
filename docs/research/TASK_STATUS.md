@@ -2,7 +2,7 @@
 
 ## Current research state
 
-State: `EVALUATION_READY`
+State: `ADAPTIVE_META_READY`
 
 CURRENT_PHASE=METAGATE_DEVELOPMENT_IMPLEMENTATION
 
@@ -14,7 +14,10 @@ Current HEAD: See the governance commit containing this status; historical resea
 ## Phase 5 in progress
 
 Starting HEAD=d064bd1d8bb417ae2de1dee77424666da07709fa; starting branch correct and worktree clean.
-MetaGate M0/M1 and stateful alpha, canonical differentiable rollout, chronological OOF assertions, shared prefix expert pipeline and hierarchical validation selection implemented. Core/registry/fold regressions: 39 tests pass. Engineering smoke and official development matrix are pending; keep EVALUATION_READY until the training pipeline is validated. Protocol is in METAGATE_DEVELOPMENT_PROTOCOL.md, written before gate validation. No Phase 5 strategy metrics on 2025; no lockbox flag is exposed by the runner. Existing components are reused as classified in that protocol. Seeds fixed to [42,7,13,21,37,61,73,89,101,137]; raw data/old evidence remain immutable.
+MetaGate M0/M1 and stateful alpha, canonical differentiable rollout, chronological OOF assertions, shared prefix expert pipeline and hierarchical validation selection implemented. Core/registry/fold regressions: 39 tests pass. Engineering TRAIN-only smoke passes: six one-episode expert fits, three OOF blocks, four two-epoch G2-G5 checks; receipt at artifacts/upgrade_v1/metagate/engineering/20260910T135855Z_e4b91e8a/SMOKE_RECEIPT.json. Official development matrix pending; ADAPTIVE_META_READY means implementation/pipeline valid, not favorable evidence. Protocol is in METAGATE_DEVELOPMENT_PROTOCOL.md, written before gate validation. No Phase 5 strategy metrics on 2025; no lockbox flag is exposed by the runner. Existing components are reused as classified in that protocol. Seeds fixed to [42,7,13,21,37,61,73,89,101,137]; raw data/old evidence remain immutable.
+
+DEVELOPMENT_EXPERIMENTS_STATUS=PENDING
+FINAL_CANDIDATE_STATUS=NEEDS_MORE_EXPERIMENTS
 
 ## Phase 4 completed result
 
@@ -45,7 +48,7 @@ Classification, exact source hashes, policies, fold dates, reproduction commands
 - [x] Walk-forward evaluation framework completed
 - [x] Multi-seed infrastructure completed
 - [x] Strong classical baselines completed
-- [ ] Adaptive cost-aware meta-gate completed
+- [x] Adaptive cost-aware meta-gate implemented and engineering-tested (development evidence pending)
 - [x] Dynamic relation context completed
 - [x] Explicit cash audit completed
 - [ ] Enhanced friction scenarios completed

@@ -1,7 +1,17 @@
 # Upgrade V1 method specification
 
 Official working name: **Stateful Bounded Cost-Aware MetaGate**.
-Version: V1 design freeze, 2026-09-09. Status: FROZEN_SPEC_IMPLEMENTATION_PENDING.
+Version: V1 design freeze, 2026-09-09; Phase 5 implementation update 2026-09-10. Status: IMPLEMENTED_DEVELOPMENT_EVIDENCE_PENDING.
+
+## Phase 5 implementation contract (supersedes deferred numerical choices below)
+
+The exact generation1 protocol is `METAGATE_DEVELOPMENT_PROTOCOL.md`, written before MetaGate validation. M0/M1 are implemented in `training/v1/metagate.py`; M1 is a single Tanh hidden layer of16 units. G2 has8 expert features, G4 adds7 market/risk features, G5 adds7 frozen relation features. M0 parameter counts are9/16/23; M1 counts161/273/385. G3 adds alpha recurrence `.clip(previous + delta*tanh(z), .25, .75)`, initialized at.5. This is the explicitly allowed stateful parameterization, replacing the earlier desired-level clipping sketch. Primary bounds stay[.25,.75] without search.
+
+The objective is the specified canonical log-growth + squared-downside + executed-turnover + alpha-switch loss, differentiated through complete chronological OOF blocks and delayed executed holdings. Market prices/experts remain fixed. Adam lr.01,20 epochs, norm1, train-only gate scaler; terminal order cancellation and float32 executed targets match the V1 environment. Future perturbation and ledger parity tests pass.
+
+OOF uses annual expanding prediction blocks2016..outer TRAIN end (3 to7), preserving prior-year checkpoint/scaler identities and strict expert_fit_end<prediction cutoff<reward end. Experts retain existing GRU64 DQN and online TD AC,100 fixed episodes/prefix, constructor defaults and update cadence; no teacher/PPO change or hyperparameter search. Identical prefix/seed fits are shared across folds and G variants; no post-selection train+validation refit. All gate selection uses validation across10 frozen seeds with hierarchical G2 architecture -> G3 switching -> G4 market -> G5 relations. Authoritative actual-session folds test2020..2024; 2025 stays closed. Source/adjustment limitations remain as in Phase4.
+
+Smoke receipt `artifacts/upgrade_v1/metagate/engineering/20260910T135855Z_e4b91e8a/SMOKE_RECEIPT.json`: six one-episode expert fits, three OOF blocks and G2-G5 two-epoch gate checks all pass entirely within outer TRAIN. This is not development comparative evidence. G6 bounded overlay interface is tested, official evidence blocked by options provenance. All39 V1 tests pass. Earlier phase-specific pending statements below remain historical design context; this addendum and the preregistered protocol govern actual Phase5 implementation.
 Original historical research SHA: `40da5866d145765e2d21c0c2dbfde036a1bc9fff`.
 Baseline governance SHA: `42071cf1a37fcf10f3e40c9012946d3bacd7f885`.
 Capability audit SHA: `a7b39e5bc1e72551bf047ebc2e85056e5e7a8f45`.
