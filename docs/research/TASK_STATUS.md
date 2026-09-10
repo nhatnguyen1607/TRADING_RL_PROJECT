@@ -4,14 +4,19 @@
 
 State: `EVALUATION_READY`
 
-CURRENT_PHASE=AUTHORITATIVE_V1_DATASET_PROVENANCE_FREEZE
+CURRENT_PHASE=METAGATE_DEVELOPMENT_IMPLEMENTATION
 
 Last updated: 2026-09-10
 Updated by: Codex
 Current branch: research/adaptive-meta-upgrade-v1
 Current HEAD: See the governance commit containing this status; historical research identity remains separate below.
 
-## Phase 4 current result
+## Phase 5 in progress
+
+Starting HEAD=d064bd1d8bb417ae2de1dee77424666da07709fa; starting branch correct and worktree clean.
+MetaGate M0/M1 and stateful alpha, canonical differentiable rollout, chronological OOF assertions, shared prefix expert pipeline and hierarchical validation selection implemented. Core/registry/fold regressions: 39 tests pass. Engineering smoke and official development matrix are pending; keep EVALUATION_READY until the training pipeline is validated. Protocol is in METAGATE_DEVELOPMENT_PROTOCOL.md, written before gate validation. No Phase 5 strategy metrics on 2025; no lockbox flag is exposed by the runner. Existing components are reused as classified in that protocol. Seeds fixed to [42,7,13,21,37,61,73,89,101,137]; raw data/old evidence remain immutable.
+
+## Phase 4 completed result
 
 VERDICT=V1_PRIMARY_DATA_READY_OPTIONS_LIMITED
 PRIMARY_DATA_VERDICT=READY
@@ -70,7 +75,7 @@ PRE_UPGRADE_REPRODUCIBILITY_VERDICT=BASELINE_EVIDENCE_SUFFICIENT_WITHOUT_RETRAIN
 
 ---
 
-## Current phase
+## Phase 3 completed record
 
 Phase: Phase 3 - causal evaluation foundation (engineering gates passed; primary data blocked)
 Starting SHA: 196f9a13ab261c741ce55a1047855554943184e7
