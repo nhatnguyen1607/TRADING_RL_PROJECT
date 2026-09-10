@@ -4,11 +4,11 @@
 
 State: `LEAKAGE_AUDITED`
 
-CURRENT_PHASE=NO_LOOKAHEAD_AND_METHOD_SPEC
+CURRENT_PHASE=CAUSAL_EVALUATION_FOUNDATION
 
 Last updated: 2026-09-09
 Updated by: Codex
-Current branch: main
+Current branch: research/adaptive-meta-upgrade-v1
 Current HEAD: See the governance commit containing this status; historical research identity remains separate below.
 
 ---
@@ -42,7 +42,7 @@ ORIGINAL_RESEARCH_GIT_STATUS=Historical pre-upgrade research commit preserved
 HOUSEKEEPING_COMMIT_SHA=2440a2934bc0fdb4387cac0b0106c6fd60cb1b19
 ARTIFACT_IGNORE_COMMIT_SHA=bebb5a0747e68b8c5d6ba7ce8aa6c88e64f28b88
 CONTEXT_SCAFFOLD_COMMIT_SHA=ddd1a907744740ba4bb039625e3b3e672c9886ee
-UPGRADE_BRANCH_START_SHA=PENDING
+UPGRADE_BRANCH_START_SHA=196f9a13ab261c741ce55a1047855554943184e7
 PRE_UPGRADE_BASELINE_TAG=pre-upgrade-paper-baseline-20260909
 PRE_UPGRADE_BASELINE_ARCHIVE=artifacts/baseline_pre_upgrade
 PRE_UPGRADE_RESULT_SOURCE=RAW_TRADE_LOG_EVIDENCE + CONFIG_SOURCE_SNAPSHOT + DATA_HASH_EVIDENCE + METRIC_RECOMPUTATION + OFFLINE_ENSEMBLE_REPLAY
@@ -51,6 +51,17 @@ PRE_UPGRADE_REPRODUCIBILITY_VERDICT=BASELINE_EVIDENCE_SUFFICIENT_WITHOUT_RETRAIN
 ---
 
 ## Current phase
+
+Phase: Phase 3 - causal evaluation foundation (implementation in progress)
+Starting SHA: 196f9a13ab261c741ce55a1047855554943184e7
+Branch: research/adaptive-meta-upgrade-v1
+Current gate: core preprocessing/accounting acceptance; state remains LEAKAGE_AUDITED until all foundation gates pass.
+
+Core modules add explicit v1_causal/legacy environment dispatch, train-only scaler metadata, availability alignment and next-close canonical ledger. Existing legacy source/outputs remain unchanged. Initial unit, causality and accounting tests pass; broader foundation tests and smoke are pending. No trainable MetaGate or full experiments are authorized in this phase.
+
+---
+
+## Phase 2 completed record
 
 Phase: Phase 2 - no-lookahead audit and Upgrade V1 method specification
 Verdict: HISTORICAL_LEAKAGE_CONFIRMED_BUT_CONTAINED
