@@ -85,6 +85,8 @@ class FoldScaler:
             raise ValueError("Final refit requires a separately implemented stage")
         lo, hi = pd.Timestamp(train_start), pd.Timestamp(train_end)
         selected = features.loc[lo:hi]
+        from .lockbox import guard_dates
+        guard_dates(selected.index,fitting=True)
         if selected.empty or not np.isfinite(selected.to_numpy(dtype=float)).all():
             raise ValueError("Training features must be nonempty and finite")
         self.columns = list(features.columns)

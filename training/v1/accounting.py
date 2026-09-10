@@ -25,9 +25,11 @@ def transition(value, held, target, price_returns, fee):
                 next_value=next_value, turnover=turnover)
 
 
-def ledger_metrics(ledger):
+def ledger_metrics(ledger,*,allow_lockbox=False):
     if ledger.empty:
         raise ValueError("Empty ledger")
+    from .lockbox import guard_dates
+    if 'date' in ledger:guard_dates(ledger.date,allow_lockbox=allow_lockbox)
     prev = ledger.previous_value.to_numpy(float)
     nxt = ledger.next_value.to_numpy(float)
     numeric=ledger[['previous_value','next_value','net_return','gross_return','cost_fraction','cost_dollars','turnover']].to_numpy(float)

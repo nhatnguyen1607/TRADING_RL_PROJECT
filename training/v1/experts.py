@@ -39,6 +39,8 @@ def evaluate_agent(env,agent,model):
 
 
 def fit_expert(train_env,validation_env,fold,model,config):
+    from .lockbox import guard_dates
+    guard_dates([train_env.score_start,train_env.score_end,validation_env.score_start,validation_env.score_end],fitting=True)
     if model not in {'DQN','AC'} or config.episodes<1 or min(config.dqn_batch_size,config.dqn_train_every,config.ac_update_every)<1:
         raise ValueError('Invalid expert configuration')
     if config.validation_metric not in {'sharpe','total_return'}:raise ValueError('Unsupported selection criterion')

@@ -4,6 +4,7 @@ import pandas as pd
 from envs.trading_env import MultiAssetTradingEnv
 from .accounting import transition
 from .data import validate_index
+from .lockbox import guard_dates
 
 
 class CausalPortfolioEnv(MultiAssetTradingEnv):
@@ -11,8 +12,10 @@ class CausalPortfolioEnv(MultiAssetTradingEnv):
 
     def __init__(self, frame, *, score_start, score_end, window_size=30, seed=42,
                  max_total_allocation=.70, max_weight_delta=.08, transaction_cost=.001,
-                 run_id="unregistered", fold=0):
+                 run_id="unregistered", fold=0, allow_lockbox=False):
         self.dates = validate_index(frame.index)
+        guard_dates(self.dates,allow_lockbox=allow_lockbox)
+        self.allow_lockbox=allow_lockbox
         self.score_start, self.score_end = pd.Timestamp(score_start), pd.Timestamp(score_end)
         if self.score_start not in self.dates or self.score_end not in self.dates or self.score_start > self.score_end:
             raise ValueError("Score boundaries must be observed dates")
