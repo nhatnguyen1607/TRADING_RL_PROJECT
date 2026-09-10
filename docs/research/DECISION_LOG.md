@@ -222,3 +222,38 @@ NO_NEW_CASH_COORDINATE_IN_V1 resolves D011/D016 for this version: existing cash 
 Status: `DECIDED`
 
 Phase2 verdict HISTORICAL_LEAKAGE_CONFIRMED_BUT_CONTAINED: confirmed validation preprocessing contamination and current future-dependent fallback path; enabled macro helper and dormant single-asset state breach the earlier declared cutoff. Availability, exact cleaned calendar and saved-run impact remain qualified. Historical adaptive score exclusion is CAUSAL, but upstream provenance is separate. State LEAKAGE_AUDITED records a completed audit and frozen required fixes/tests, not corrected implementation. Only five authorized documents change; original SHA/archive/results are preserved. Next gate permits upgrade branch creation on the next instruction; no branch, research code or training in this phase.
+
+## D029 - Separate legacy archival references from fair causal comparisons
+Status: `IMPLEMENTED`
+
+Phase3, 2026-09-10: preserve ORIGINAL_RESEARCH_HEAD_SHA=40da5866d145765e2d21c0c2dbfde036a1bc9fff. Upgrade branch starts at196f9a13ab261c741ce55a1047855554943184e7; main remains there. Frozen results are LEGACY_FROZEN_REFERENCE, not the primary fairness comparator after correcting preprocessing and timing. Fixed50/50, historical adaptive, DQN, online AC and classical comparators must be rerun under the same V1 protocol. New modules live under training/v1; legacy sources, outputs and archived copies are unchanged and offline fixed/options/Meta replay passes.
+
+## D030 - Keep one causal event clock and canonical ledger
+Status: `IMPLEMENTED`
+
+The V1 environment subclasses the legacy template/smoothing implementation but bypasses its clock and exogenous helpers. After-close state_t selects a target for next-close execution. Old weights earn the intervening return; the frozen target pays its entry/rebalance cost and earns exposure afterward. Preserve the target-weight/L1 approximation and implicit cash, not an unannounced share-ledger redesign. New final-close orders are cancelled without mandatory liquidation. Every V1 summary and validation score uses the same validated multiplicative wealth ledger; metrics reject g-c inconsistencies. Full-precision logs include both decision and return endpoints. Legacy accounting is not retroactively changed.
+
+## D031 - Create a separate local V1 snapshot; do not silently obtain data
+Status: `IMPLEMENTED_WITH_EXTERNAL_DATA_BLOCK`
+
+The manifest at artifacts/upgrade_v1/data_manifest has identity UPGRADE_V1_DATASET_SNAPSHOT and SHA2560ff6d493525344ef457a59cff04643ac6df3ef8b80b6fd85327082ef625306c1. It covers actual local files and is not claimed to recover exact historical training data. Common F1 proxy coverage is1941 rows,2015-03-31..2022-12-30. Verified SPY OHLCV2015-01-02..2022-12-30 and SH/TLT adjustment provenance are required before primary research; existing synthetic SPY OHLC/options-volume input requires explicit proxy smoke opt-in. VIX/yield/DXY are absent, not zero-filled or downloaded. Safe date-only options use next-session availability; non-session observations, publication-sensitive descendants/composites and known IV-skew defects are excluded. Updated data must use a new manifest path, never overwrite frozen or completed evidence.
+
+## D032 - Preserve historical adaptive scoring as a V1 comparator
+Status: `IMPLEMENTED`
+
+Fixed50_50_V1Causal has alpha=.5. HistoricalAdaptive_V1Causal calls the existing scoring function unchanged: prior20 observations, Sharpe-1.50*abs(MDD)-.35*mean(turnover), temperature1, alpha in[.25,.75]. It now consumes canonical V1 expert net returns from newly trained, provenance-checked streams; current/future returns are excluded. This is an accounting/protocol adapter, not a new adaptive algorithm. Archived HistoricalAdaptive_LegacyResult and Fixed50_50_LegacyResult remain distinct. No trainable MetaGate exists in Phase3.
+
+## D033 - Match classical baselines and expose raw relation diagnostics
+Status: `IMPLEMENTED`
+
+EqualWeight, risk parity, minimum variance, standalone volatility targeting and capped-SPY BuyHold all execute through the same V1 ledger/cap/smoothing/fee. Risk estimators use trailing windows, documented regularization and logged deterministic fallbacks. VolTarget directly reuses the existing environment helper with a past-only price adapter. BuyHold is explicitly constant target weight with ramped entry, not fixed-share holdings. Seven transparent signed relation diagnostics share raw-return/covariance helpers; legacy graph adjacency and stress wrappers are not safe substitutes for raw feature semantics. No hard hedge template override, learned graph embedding, GNN or Transformer is added.
+
+## D034 - Register runs before training; keep seeds and paired samples traceable
+Status: `IMPLEMENTED`
+
+New runs require a clean Git SHA, exact config/hash, dataset-manifest identity, fold bounds, seed, model/protocol and cost mode. Exclusive creation, hashed completion receipts and verified reload prevent silent reuse/overwrite. Seed infrastructure covers existing Python/NumPy/Torch helper plus CUDA if present, deterministic kernels, DataLoader and action/environment seeds. Paired moving-block indices are shared across methods and seeds within each fold; aggregates use equal fold weights and fold-cluster intervals. One-fold intervals are marked non-informative; repeated deterministic seeds are not independent market evidence. No final significance or best-seed claim is made.
+
+## D035 - Engineering readiness is distinct from primary data readiness
+Status: `IMPLEMENTED_WITH_LIMITATIONS`
+
+Implementation SHA18e2a52ee6f3d8eeb11d171129fb53f5ac6b3f18 passes25 unique tests/29 ordered executions, all A-L and legacy replay. Nine seed42 smoke runs pass with one episode/90 train transitions for each DQN/AC and40 test observations per method. Smoke labels prohibit paper use. The existing GRU/agent update methods are reused; teacher variants are not implemented in this adapter, and validation selects by canonical Sharpe. Future primary settings must be locked before test. State EVALUATION_READY records foundation infrastructure, while overall verdict EXTERNAL_DATA_REQUIRED and NO_GO preserve the unresolved primary dataset gate. Main and historical SHA remain unchanged; no full matrix, paper edit, MetaGate or push. Details and evidence are in CAUSAL_EVALUATION_FOUNDATION.md.

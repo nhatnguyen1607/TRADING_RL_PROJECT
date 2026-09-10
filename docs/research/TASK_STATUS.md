@@ -2,11 +2,11 @@
 
 ## Current research state
 
-State: `LEAKAGE_AUDITED`
+State: `EVALUATION_READY`
 
 CURRENT_PHASE=CAUSAL_EVALUATION_FOUNDATION
 
-Last updated: 2026-09-09
+Last updated: 2026-09-10
 Updated by: Codex
 Current branch: research/adaptive-meta-upgrade-v1
 Current HEAD: See the governance commit containing this status; historical research identity remains separate below.
@@ -18,16 +18,17 @@ Current HEAD: See the governance commit containing this status; historical resea
 - [x] Baseline frozen
 - [x] Repository capability map completed
 - [x] No-lookahead/data-leakage audit completed
-- [ ] Walk-forward evaluation framework completed
-- [ ] Multi-seed infrastructure completed
-- [ ] Strong classical baselines completed
+- [x] Walk-forward evaluation framework completed
+- [x] Multi-seed infrastructure completed
+- [x] Strong classical baselines completed
 - [ ] Adaptive cost-aware meta-gate completed
-- [ ] Dynamic relation context completed
+- [x] Dynamic relation context completed
 - [x] Explicit cash audit completed
 - [ ] Enhanced friction scenarios completed
 - [ ] Feature ablations completed
-- [ ] Smoke tests completed
-- [ ] Historical baseline regression passed
+- [x] Smoke tests completed
+- [x] Historical baseline regression passed
+- [x] Paired statistics and aggregation infrastructure completed (no final significance claim)
 - [ ] Full experiments completed
 - [ ] Statistical comparison completed
 - [ ] Research conclusion updated
@@ -52,12 +53,30 @@ PRE_UPGRADE_REPRODUCIBILITY_VERDICT=BASELINE_EVIDENCE_SUFFICIENT_WITHOUT_RETRAIN
 
 ## Current phase
 
-Phase: Phase 3 - causal evaluation foundation (implementation in progress)
+Phase: Phase 3 - causal evaluation foundation (engineering gates passed; primary data blocked)
 Starting SHA: 196f9a13ab261c741ce55a1047855554943184e7
 Branch: research/adaptive-meta-upgrade-v1
-Current gate: core preprocessing/accounting acceptance; state remains LEAKAGE_AUDITED until all foundation gates pass.
+IMPLEMENTATION_TESTED_SHA=18e2a52ee6f3d8eeb11d171129fb53f5ac6b3f18
+Verdict: EXTERNAL_DATA_REQUIRED
+GO_NO_GO=NO_GO
+Current gate: EVALUATION_READY describes tested infrastructure only. Verified primary SPY OHLCV and price-adjustment provenance are still required; no MetaGate implementation in this phase.
 
-Core modules add explicit v1_causal/legacy environment dispatch, train-only scaler metadata, availability alignment and next-close canonical ledger. Existing legacy source/outputs remain unchanged. Initial unit, causality and accounting tests pass; broader foundation tests and smoke are pending. No trainable MetaGate or full experiments are authorized in this phase.
+Implemented: explicit legacy/v1 dispatch, train-only fold scalers, availability alignment, canonical next-close ledger, A-L acceptance tests, expanding/rolling folds, seed utility, immutable registry, five matched classical baselines, causal DQN/online AC adapters, fixed/unchanged historical adaptive adapters, feature groups, seven raw relation diagnostics and paired/aggregate statistics. Classification/reuse decisions and exact limitations: [CAUSAL_EVALUATION_FOUNDATION.md](CAUSAL_EVALUATION_FOUNDATION.md).
+
+CAUSAL_PREPROCESSING_VERDICT=PASS
+ACCOUNTING_VERDICT=PASS
+LEGACY_REGRESSION_VERDICT=PASS
+WALK_FORWARD_INFRA_VERDICT=PASS
+CLASSICAL_BASELINE_VERDICT=PASS
+RUN_REGISTRY_VERDICT=PASS
+SMOKE_VERDICT=PASS
+PRIMARY_DATA_VERDICT=EXTERNAL_DATA_REQUIRED
+
+Validation: 25 unique tests / 29 ordered test executions passed, including all A-L; legacy fixed/options/Meta equity delta <=1.8189894035458565e-12. 374 frozen-manifest hashes verified unchanged outside previously authorized governance. Evidence: artifacts/upgrade_v1/validation/ordered_7830ed0ff828404288d147bb433b20b4/VALIDATION.json and phase3_historical_hashes.json.
+
+Dataset: separate V1 local proxy manifest hash0ff6d493525344ef457a59cff04643ac6df3ef8b80b6fd85327082ef625306c1; 1941 complete market/technical observations, 2015-03-31 through2022-12-30. Proposed three expanding folds use initial train756/validation252/test252/step252. Exact actual dates are in artifacts/upgrade_v1/folds/fold_plan.csv. This plan requires revalidation on verified primary inputs. SPY OHLCV is options-derived with synthetic O/H/L and options volume; SH/TLT adjustment provenance unresolved; VIX/yield/DXY absent. No automatic downloads or silent replacement.
+
+Smoke: artifacts/upgrade_v1/smoke/20260910T025644Z_ae218048/SMOKE_RECEIPT.json; seed42, one tiny fold, 90 training transitions per DQN/AC and40 test rows per method. Nine runs completed with SMOKE_ONLY_NOT_PAPER_RESULT. No full matrix, no trained MetaGate, no paper modification, no push. The BuyHold target convention and non-informative one-fold CI are explicitly documented. Main remains196f9a13ab261c741ce55a1047855554943184e7; original research identity is unchanged.
 
 ---
 
