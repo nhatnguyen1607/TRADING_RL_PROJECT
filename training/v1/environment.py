@@ -12,7 +12,9 @@ class CausalPortfolioEnv(MultiAssetTradingEnv):
 
     def __init__(self, frame, *, score_start, score_end, window_size=30, seed=42,
                  max_total_allocation=.70, max_weight_delta=.08, transaction_cost=.001,
-                 run_id="unregistered", fold=0, allow_lockbox=False):
+                 run_id="unregistered", fold=0, allow_lockbox=False, cache_arrays=False):
+        self._feature_array = None
+        self._price_array = None
         self.dates = validate_index(frame.index)
         guard_dates(self.dates,allow_lockbox=allow_lockbox)
         self.allow_lockbox=allow_lockbox
@@ -38,6 +40,9 @@ class CausalPortfolioEnv(MultiAssetTradingEnv):
                          max_weight_delta=max_weight_delta, transaction_cost=transaction_cost,
                          is_discrete=True)
         self.action_space.seed(seed)
+        if cache_arrays:
+            self._feature_array=self.df[self.feature_cols].to_numpy(float).copy()
+            self._price_array=self.df[self.asset_cols].to_numpy(float).copy()
 
     def reset(self, *, seed=None, options=None):
         if seed is not None:
@@ -55,7 +60,8 @@ class CausalPortfolioEnv(MultiAssetTradingEnv):
 
     def _get_obs(self):
         end = self.current_step+1
-        values = self.df[self.feature_cols].iloc[end-self.window_size:end].to_numpy(float)
+        values = (self.df[self.feature_cols].iloc[end-self.window_size:end].to_numpy(float)
+                  if self._feature_array is None else self._feature_array[end-self.window_size:end])
         account = np.tile(np.r_[self.cash_weight, self.weights], (self.window_size, 1))
         return np.hstack([values, account]).astype(np.float32)
 
@@ -82,7 +88,8 @@ class CausalPortfolioEnv(MultiAssetTradingEnv):
         cancelled = execution == self.end_index
         target = self.weights.copy() if cancelled else self._smooth_target_weights(proposed).astype(float)
         old = self.weights.copy()
-        price = self.df[self.asset_cols].iloc[[cutoff, execution]].to_numpy(float)
+        price = (self.df[self.asset_cols].iloc[[cutoff, execution]].to_numpy(float)
+                 if self._price_array is None else self._price_array[[cutoff, execution]])
         row = transition(self.net_worth, old, target, price[1]/price[0]-1, self.transaction_cost)
         self.net_worth = row["next_value"]
         self.weights = target

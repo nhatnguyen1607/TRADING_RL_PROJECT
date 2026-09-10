@@ -38,16 +38,20 @@ def evaluate_agent(env,agent,model):
         if previous_epsilon is not None:agent.epsilon=previous_epsilon
 
 
-def fit_expert(train_env,validation_env,fold,model,config):
+def fit_expert(train_env,validation_env,fold,model,config,*,fixed_prefix=False,progress=None):
     from .lockbox import guard_dates
-    guard_dates([train_env.score_start,train_env.score_end,validation_env.score_start,validation_env.score_end],fitting=True)
+    guard_dates([train_env.score_start,train_env.score_end],fitting=True)
+    if not fixed_prefix:guard_dates([validation_env.score_start,validation_env.score_end],fitting=True)
     if model not in {'DQN','AC'} or config.episodes<1 or min(config.dqn_batch_size,config.dqn_train_every,config.ac_update_every)<1:
         raise ValueError('Invalid expert configuration')
     if config.validation_metric not in {'sharpe','total_return'}:raise ValueError('Unsupported selection criterion')
-    if train_env.protocol_version!='v1_causal' or validation_env.protocol_version!='v1_causal':raise ValueError('Wrong protocol')
-    if not (fold.train_start<=train_env.score_start<=train_env.score_end<=fold.train_end < validation_env.score_start <= validation_env.score_end<=fold.validation_end):
+    if train_env.protocol_version!='v1_causal' or (not fixed_prefix and validation_env.protocol_version!='v1_causal'):raise ValueError('Wrong protocol')
+    if not (fold.train_start<=train_env.score_start<=train_env.score_end<=fold.train_end):
+        raise ValueError('Training environment breaches prefix')
+    if fixed_prefix and validation_env is not None:raise ValueError('Fixed prefix training cannot access validation')
+    if not fixed_prefix and not (fold.train_end < validation_env.score_start <= validation_env.score_end<=fold.validation_end):
         raise ValueError('Training/selection environment breaches fold bounds')
-    if train_env.seed_value!=validation_env.seed_value:raise ValueError('Seed mismatch')
+    if not fixed_prefix and train_env.seed_value!=validation_env.seed_value:raise ValueError('Seed mismatch')
     seed_everything(train_env.seed_value,train_env)
     kwargs=dict(state_dim=train_env.observation_space.shape,action_dim=train_env.action_space.n,encoder_type='gru')
     agent=DQNAgent(**kwargs,batch_size=config.dqn_batch_size,train_every=config.dqn_train_every) if model=='DQN' else ACAgent(**kwargs,critic_target_mode='td')
@@ -67,17 +71,18 @@ def fit_expert(train_env,validation_env,fold,model,config):
             state=next_state;step+=1
         if model=='DQN':agent.decay_epsilon()
         # Validation metrics have the same ledger source as final evaluation.
-        validation=ledger_metrics(evaluate_agent(validation_env,agent,model))
-        score=validation[config.validation_metric]
+        validation=None if fixed_prefix else ledger_metrics(evaluate_agent(validation_env,agent,model))
+        score=float(episode) if fixed_prefix else validation[config.validation_metric]
         if not np.isfinite(score) or not np.isfinite(losses).all():raise ValueError('Nonfinite training/validation')
         if score>best_score:best_score=score;best=copy.deepcopy(net.state_dict());best_episode=episode
         history.append(dict(episode=episode,steps=step,loss=float(np.mean(losses)),validation=validation))
+        if progress is not None:progress(episode+1,step)
     net.load_state_dict(best)
     agent.v1_provenance=dict(protocol_version='v1_causal',expert_fit_end=str(train_env.score_end),
-        selection_end=str(validation_env.score_end),fold=fold.fold_id,seed=train_env.seed_value,
+        selection_end=str(train_env.score_end if fixed_prefix else validation_env.score_end),fold=fold.fold_id,seed=train_env.seed_value,
         validation_metric=config.validation_metric,best_episode=best_episode,
         architecture='EXISTING_GRU_64',algorithm='DOUBLE_DQN' if model=='DQN' else 'ONLINE_TD_ACTOR_CRITIC',
-        teacher_pretraining=False,online_teacher=False)
+        teacher_pretraining=False,online_teacher=False,fixed_prefix=fixed_prefix)
     return agent,history
 
 
