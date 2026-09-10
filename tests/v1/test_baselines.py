@@ -1,4 +1,5 @@
 import unittest
+from unittest.mock import patch
 import numpy as np
 import pandas as pd
 from training.v1.classical import ClassicalPolicy
@@ -17,6 +18,12 @@ class RelationTests(unittest.TestCase):
 
 
 class ClassicalTests(unittest.TestCase):
+    def test_diagonal_risk_budget_and_minimum_variance(self):
+        d=frame(120);e=CausalPortfolioEnv(d,score_start=d.index[80],score_end=d.index[90]);e.reset()
+        with patch('training.v1.classical.regularized_covariance',return_value=np.diag([1.,4.,9.])):
+            np.testing.assert_allclose(ClassicalPolicy('RiskParity')(e),.7*np.array([6,3,2])/11,atol=1e-5)
+            np.testing.assert_allclose(ClassicalPolicy('MinVariance')(e),.7*np.array([36,9,4])/49,atol=1e-5)
+
     def test_matched_cost_causality_and_constraints(self):
         data=frame(120);other=data.copy();other.iloc[81:,0]*=4
         for name in ClassicalPolicy.NAMES:

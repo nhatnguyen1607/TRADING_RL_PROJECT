@@ -44,6 +44,15 @@ class AcceptanceTests(unittest.TestCase):
         second=align_available(events,dates,dates,rule,["value"])
         pd.testing.assert_frame_equal(first.iloc[:50],second.iloc[:50])
 
+    def test_B_future_macro_vix_availability_fixture(self):
+        dates=frame().index
+        for name in ['VIX','yield','DXY']:
+            events=pd.DataFrame({'observation_date':dates,name:np.arange(len(dates),dtype=float)})
+            earlier=align_available(events,dates,dates,AvailabilityRule(),[name])
+            events.loc[50:,name]=-12345
+            later=align_available(events,dates,dates,AvailabilityRule(),[name])
+            pd.testing.assert_frame_equal(earlier.iloc[:50],later.iloc[:50])
+
     def test_D_no_backfill(self):
         dates=frame().index; e=pd.DataFrame(dict(observation_date=[dates[10]],value=[9]))
         result=align_available(e,dates,dates,AvailabilityRule(),["value"])
@@ -82,6 +91,8 @@ class AccountingTests(unittest.TestCase):
         self.assertGreater(log.cost_dollars.iloc[0],0)
         self.assertTrue(log.terminal_order_cancelled.iloc[-1])
         self.assertEqual(log.turnover.iloc[-1],0)
+        invalid=log.copy();invalid.loc[0,'cost_dollars']+=1
+        with self.assertRaises(ValueError):ledger_metrics(invalid)
 
 
 if __name__ == "__main__": unittest.main()

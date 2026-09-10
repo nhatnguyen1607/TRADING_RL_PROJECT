@@ -30,6 +30,15 @@ def ledger_metrics(ledger):
         raise ValueError("Empty ledger")
     prev = ledger.previous_value.to_numpy(float)
     nxt = ledger.next_value.to_numpy(float)
+    numeric=ledger[['previous_value','next_value','net_return','gross_return','cost_fraction','cost_dollars','turnover']].to_numpy(float)
+    if not np.isfinite(numeric).all() or (prev<=0).any() or (nxt<=0).any():
+        raise ValueError('Invalid ledger numbers')
+    if (ledger.cost_fraction<0).any() or (ledger.cost_fraction>=1).any() or (ledger.turnover<0).any():
+        raise ValueError('Invalid ledger costs/turnover')
+    if not np.allclose(nxt,prev*(1+ledger.gross_return)*(1-ledger.cost_fraction),atol=1e-9,rtol=1e-12):
+        raise ValueError('Noncanonical equity accounting')
+    if not np.allclose(ledger.cost_dollars,prev*(1+ledger.gross_return)*ledger.cost_fraction,atol=1e-9,rtol=1e-12):
+        raise ValueError('Noncanonical dollar costs')
     returns = nxt / prev - 1
     if not np.allclose(returns, ledger.net_return, atol=1e-12, rtol=1e-10):
         raise ValueError("Ledger return mismatch")
