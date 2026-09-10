@@ -257,3 +257,23 @@ New runs require a clean Git SHA, exact config/hash, dataset-manifest identity, 
 Status: `IMPLEMENTED_WITH_LIMITATIONS`
 
 Implementation SHA18e2a52ee6f3d8eeb11d171129fb53f5ac6b3f18 passes25 unique tests/29 ordered executions, all A-L and legacy replay. Nine seed42 smoke runs pass with one episode/90 train transitions for each DQN/AC and40 test observations per method. Smoke labels prohibit paper use. The existing GRU/agent update methods are reused; teacher variants are not implemented in this adapter, and validation selects by canonical Sharpe. Future primary settings must be locked before test. State EVALUATION_READY records foundation infrastructure, while overall verdict EXTERNAL_DATA_REQUIRED and NO_GO preserve the unresolved primary dataset gate. Main and historical SHA remain unchanged; no full matrix, paper edit, MetaGate or push. Details and evidence are in CAUSAL_EVALUATION_FOUNDATION.md.
+
+## D036 - Freeze authentic public core data independently of options
+Status: `IMPLEMENTED_WITH_LIMITATIONS`
+
+Phase 4, 2026-09-10: explicit user authorization permits Yahoo SPY/SH/TLT/HYG/LQD/EMB, official CBOE VIX and FRED DGS2/DGS10/DTWEXBGS for 2015-01-01 inclusive through 2026-01-01 exclusive. No silent fallback. Exact HTTP bytes, request/retrieval metadata and SHA256 are retained. Research OHLC use AdjClose/Close consistently; provider volume and raw fields remain unchanged. Panel A has 2706 sessions, 2015-03-31..2025-12-31, with no options dependency. Data/guard implementation SHA is 2e9f6c4aa9e35e1e6d3726b59da49dc8e81b650f. This supersedes D031's primary external-data block, not its immutable proxy evidence. Latest Yahoo/FRED vintage is reproducible from the snapshot but not a historical revision archive. Full source hashes/commands are in V1_DATASET_AND_PROVENANCE.md.
+
+## D037 - USD follows H.10 publication, not daily observation frequency
+Status: `IMPLEMENTED_WITH_LIMITATIONS`
+
+DTWEXBGS is the nominal Broad U.S. Dollar Index, never DXY. Official H.10 releases prior-business-week observations on Monday 16:15 Eastern, shifted for federal holidays. Model that schedule and add one actual SPY session after release, with maximum seven-calendar-day carry from modeled availability. Federal Reserve policy HTML is frozen and hashed. A generic one-observation-session lag would expose USD too early; the initial Phase 4 candidate is preserved with explicit supersession sidecars and rejected by the loader. ACTIVE_DATASET.json selects authoritative_20260910, panel SHA256 6272bdfa13104f898262abdcbe6851adc5b1b58007071304f99452dc3c06fcea. Holiday tests pass. Exact historical exceptional delays and revisions remain unverified; no claim of fully reconstructed PIT ingestion.
+
+## D038 - Reserve 2025 and use authenticated development folds
+Status: `IMPLEMENTED`
+
+Completed calendar 2025 is FINAL_LOCKBOX_2025 (250 actual sessions), not an ordinary development fold. Five expanding actual-SPY-session folds test 2020..2024, with preceding-year validation and train-only scaler fitting. Default active loader returns 2456 development rows ending 2024-12-31. Explicit opt-in is required for lockbox loader/environment/ledger evaluation; fitting is prohibited even with evaluation opt-in. No 2025 portfolio, model, Sharpe, ranking or strategy result was calculated. Feature construction/data QA does not authorize model selection. State remains EVALUATION_READY and gate implementation is the next permitted phase, not full experiments or lockbox release.
+
+## D039 - Options remain secondary and provenance-blocked
+Status: `IMPLEMENTED_WITH_OPTIONS_BLOCK`
+
+Complete read-only audit of existing spy_eod_total.csv finds 7796703 rows, 2261 observation dates, 2015-01-02..2023-12-29, correcting the expectation that raw coverage necessarily ends in 2022. UTC/readtime agree in America/New_York, but vendor/license/delivery provenance and explicit ticker field are absent. Volume put/call, ATM ratio and IV skew are only PARTIALLY_SUPPORTED; open interest is UNSUPPORTED_SCHEMA and vintage-sensitive composites UNSUPPORTED_PROVENANCE. No verified licensed comparable full extension through 2025 was found in the scoped local search. PANEL_B_STATUS=OPTIONS_PANEL_PROVENANCE_INCOMPLETE; OPTIONS_2023_2025_STATUS=LICENSED_DATA_NOT_AVAILABLE. No fabricated chain, VIX substitution or paid retrieval. No approved common Panel B interval or folds; its separate plan is empty pending provenance. Panel A G0-G5 remains primary; eventual matched G5/G6 is secondary only. All 33 V1 tests pass and historical preservation checks pass. PRIMARY_DATA_VERDICT=READY permits GO_FOR_METAGATE_IMPLEMENTATION with these explicit limitations; no adaptive method has been implemented or validated yet.

@@ -1,6 +1,12 @@
 # Upgrade V1 timestamp and no-lookahead policy
 
-Version: V1 design freeze, 2026-09-09. Status: specification only, implementation pending. Governing method: Stateful Bounded Cost-Aware MetaGate. Historical identity remains `40da5866d145765e2d21c0c2dbfde036a1bc9fff`.
+Version: V1 design freeze 2026-09-09, causal foundation and authoritative data implementation update 2026-09-10. Status: foundation/data implemented; trainable MetaGate pending. Governing method: Stateful Bounded Cost-Aware MetaGate. Historical identity remains `40da5866d145765e2d21c0c2dbfde036a1bc9fff`.
+
+Phase 4 implementation addendum (D036-D039): use the active authenticated Panel A specified in `docs/research/V1_DATASET_AND_PROVENANCE.md`. All six Yahoo ETF research bars use AdjClose/Close adjustment consistently; raw provider fields remain immutable. Tradable features use completed bars through t and still execute at the next close. Daily credit/VIX/rate context uses modeled next-SPY-session availability, with seven-calendar-day maximum carry from usable release. No price fill or future fill.
+
+DTWEXBGS is **Broad U.S. Dollar Index, not DXY**. Its daily observation frequency is not daily publication: model the official H.10 previous-week release on Monday 16:15 Eastern (federal holiday -> next business day), then add one SPY session strictly after publication. The frozen Fed policy HTML and its hash are in the Phase 4 receipts. This stricter rule supersedes a generic one-session-after-observation assumption for this series. Exceptional historical release delays and retrieval-vintage revisions remain limitations; modeled availability is not verified ingestion time or a point-in-time revision archive.
+
+`FINAL_LOCKBOX_2025` is excluded by default from development loaders, environments and strategy metrics. Explicit final-evaluation opt-in is required; scaler/expert fitting rejects 2025 even with evaluation opt-in. No model or portfolio performance on 2025 is authorized during development. The primary dataset excludes 2026. Tests cover guards and H.10 holiday timing. Earlier specification sections retain their governing event-order semantics; the active dataset and column-level contract resolve actual input availability.
 
 This policy applies to NEW experiments, including re-evaluated baseline algorithms under the new protocol. Frozen legacy results retain their original semantics. Any change to this contract requires a decision-log entry and versioned config before test evaluation.
 

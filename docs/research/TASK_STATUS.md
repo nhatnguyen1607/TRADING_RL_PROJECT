@@ -4,12 +4,31 @@
 
 State: `EVALUATION_READY`
 
-CURRENT_PHASE=CAUSAL_EVALUATION_FOUNDATION
+CURRENT_PHASE=AUTHORITATIVE_V1_DATASET_PROVENANCE_FREEZE
 
 Last updated: 2026-09-10
 Updated by: Codex
 Current branch: research/adaptive-meta-upgrade-v1
 Current HEAD: See the governance commit containing this status; historical research identity remains separate below.
+
+## Phase 4 current result
+
+VERDICT=V1_PRIMARY_DATA_READY_OPTIONS_LIMITED
+PRIMARY_DATA_VERDICT=READY
+PANEL_A_STATUS=READY
+PANEL_B_STATUS=OPTIONS_PANEL_PROVENANCE_INCOMPLETE
+DEVELOPMENT_FOLDS=5 actual-session expanding folds, tests 2020 through 2024
+FINAL_LOCKBOX=FINAL_LOCKBOX_2025; 250 sessions; performance inspected NO
+CURRENT_HEAD_IMPLEMENTATION=2e9f6c4aa9e35e1e6d3726b59da49dc8e81b650f
+GO_NO_GO=GO_FOR_METAGATE_IMPLEMENTATION
+
+The final documentation HEAD is recorded in `artifacts/upgrade_v1/data_provenance/authoritative_20260910/PHASE4_FINAL_RECEIPT.json`. State remains EVALUATION_READY; no trainable MetaGate or paper experiments were run.
+
+Authoritative Panel A: `data/v1_processed/authoritative_20260910/panel_a_core.parquet`, 2706 sessions, 2015-03-31..2025-12-31, 164 columns / 63 selected features, SHA256 `6272bdfa13104f898262abdcbe6851adc5b1b58007071304f99452dc3c06fcea`. Development has 2456 sessions through 2024 only. `artifacts/upgrade_v1/data_manifest/ACTIVE_DATASET.json` selects and hashes the approved panel/manifest. Initial root Phase 4 candidate files are preserved but superseded after correcting USD weekly publication timing; the candidate loader rejects their sidecar.
+
+Yahoo authentic OHLCV/adjusted prices for all six ETFs, official CBOE VIX, FRED DGS2/DGS10 and DTWEXBGS passed the data gate. DTWEXBGS is Broad U.S. Dollar Index, not DXY, and uses H.10 weekly publication plus one actual SPY session. Retrieval-vintage revision limitations remain explicit. No bfill or execution-price fill. Options disabled for Panel A; existing raw options end 2023-12-29 but vendor/license/delivery provenance is unverified. No approved Panel B rows/folds; no verified full licensed extension through 2025.
+
+Classification, exact source hashes, policies, fold dates, reproduction commands and limits: `docs/research/V1_DATASET_AND_PROVENANCE.md`. Active receipts/manifests/folds use `authoritative_20260910` subdirectories. Tests: 33/33 passed (eight Phase 4 plus 25 existing); deterministic actual panel bytes match; 373 historical entries unchanged. No historical research identity change, no push. Earlier EXTERNAL_DATA_REQUIRED findings below are preserved Phase 3 history, superseded for primary data by this Phase 4 result.
 
 ---
 
