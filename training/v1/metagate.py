@@ -177,7 +177,11 @@ def evaluate_gate(env,ac,dqn,context,model=None,scaler=None,variant='G0'):
     paired_streams(ac,dqn)
     expected=env.dates[env.start_cutoff+1:env.end_index+1]
     if not pd.DatetimeIndex(ac.date).equals(expected):raise ValueError('Unmatched score dates')
+    if not context.index.equals(pd.DatetimeIndex(ac.decision_cutoff)):raise ValueError('Misaligned gate context')
     for stream in (ac,dqn):
+        if not (stream.seed==env.seed_value).all():raise ValueError('Unmatched expert seed')
+        if not np.allclose(stream.transaction_cost,env.transaction_cost,atol=0,rtol=0):raise ValueError('Unmatched expert fee')
+        if not np.allclose(stream.cost_fraction,env.transaction_cost*stream.turnover,atol=1e-15,rtol=0):raise ValueError('Nonmatching expert cost ledger')
         if not (pd.to_datetime(stream.expert_train_end)<=pd.to_datetime(stream.decision_cutoff)).all():raise ValueError('Future expert')
     if variant not in ('G0','G1') and (model is None or model.config.variant!=variant):raise ValueError('Wrong gate variant')
     returns=pd.DataFrame({'AC_BASE':ac.net_return,'DQN_BASE':dqn.net_return})

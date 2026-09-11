@@ -189,6 +189,10 @@ def oof_blocks(fold,seed,*,root=ROOT,episodes=100):
             log['outer_fold']=fold['fold_id'];assert_oof(log,fold['train_end'])
         blocks.append(block(panel,ac,dqn));references.append(dict(year=year,AC=ap,DQN=dp))
     if len(blocks)<3:raise ValueError('At least three OOF blocks required')
+    provenance_columns=['date','expert_name','expert_train_start','expert_train_end','prediction_date',
+        'decision_cutoff','outer_fold','inner_block','seed','checkpoint_hash','scaler_hash','dataset_hash','expert_run']
+    provenance=pd.concat([log[provenance_columns] for _,ac,dqn,_ in blocks for log in (ac,dqn)],ignore_index=True)
+    write_once(Path(root)/'oof_streams'/f'fold{fold["fold_id"]}_seed{seed}_provenance.csv',provenance.to_csv(index=False,lineterminator='\n'))
     return blocks,references
 
 

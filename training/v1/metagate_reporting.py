@@ -66,7 +66,7 @@ def reprice(log,fee):
 
 def report(root=ROOT):
     root=Path(root);reg=registration(root);_,folds,active=inputs()
-    records=[];logs={};paths={};alpha=[];selections=[]
+    records=[];logs={};paths={};alpha=[];selections=[];interpretation=[]
     for fold in folds:
         k=fold['fold_id'];selections.append(json.loads((root/'configs'/f'fold{k}_selection.json').read_text()))
         for model in CORE+CLASSICAL:
@@ -88,6 +88,14 @@ def report(root=ROOT):
                         mean_abs_delta=float(np.abs(change).mean()),boundary_hit_rate=float(((a<=.25000001)|(a>=.74999999)).mean()),
                         AC_preference=float((a>.5).mean()),DQN_preference=float((a<.5).mean()),
                         near_half_fraction=float((np.abs(a-.5)<.01).mean())))
+                    if (path/'interpretation.json').exists():
+                        explanation=json.loads((path/'interpretation.json').read_text())
+                        kind='M0_coefficient' if 'coefficients' in explanation else 'M1_abs_logit_sensitivity'
+                        values=explanation.get('coefficients',explanation.get('mean_abs_logit_sensitivity'))
+                        for feature,value in zip(explanation['features'],values):
+                            interpretation.append(dict(model=model,fold=k,seed=seed,kind=kind,feature=feature,value=value))
+                        if 'intercept' in explanation:
+                            interpretation.append(dict(model=model,fold=k,seed=seed,kind=kind,feature='INTERCEPT',value=explanation['intercept']))
         # Check the actual checkpoint/stream references, not just equal price dates.
         for seed in SEEDS:
             refs=RunRegistry.verify(paths[('G0',k,seed)])['config']['expert_refs']
@@ -105,6 +113,7 @@ def report(root=ROOT):
     csv('tables/table04_seed_dispersion.csv',metrics.groupby(['model','fold']).std(numeric_only=True).reset_index())
     csv('tables/table08_cost_turnover.csv',metrics[['model','fold','seed','turnover','total_turnover','transaction_cost']])
     csv('tables/table09_alpha.csv',alpha)
+    csv('diagnostics/context_coefficients_and_sensitivity.csv',pd.DataFrame(interpretation))
     paired=[]
     for a,b in COMPARISONS:
         dest=root/'statistics'/f'{a}_vs_{b}.csv'
