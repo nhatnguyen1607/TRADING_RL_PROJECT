@@ -6,7 +6,7 @@ from pathlib import Path
 import json
 import torch
 from training.v1.metagate_pipeline import (ROOT,SEEDS,ENV,inputs,preregister,registration,
-    prefix_expert,gate_run,baseline_run,test_gate,classical_run,select_candidate,digest)
+    prefix_expert,prediction,gate_run,baseline_run,test_gate,classical_run,select_candidate,digest)
 from training.v1.metagate import GateConfig
 from training.v1.registry import canonical_json
 from training.v1.local_data import write_once,sha256
@@ -32,6 +32,7 @@ def execute(jobs,workers):
 def development(workers):
     reg=registration();_,folds,_=inputs()
     for fold in folds:
+        materialize_predictions(fold, 'validation')
         path=ROOT/'configs'/f'fold{fold["fold_id"]}_selection.json'
         if path.exists():selected=json.loads(path.read_text())
         else:
@@ -57,11 +58,29 @@ def development(workers):
                 print(f'Fold {fold["fold_id"]} {variant}: validation selection frozen ({cid})',flush=True)
             write_once(path,canonical_json(selected))
         # All candidates for this fold are locked before any outer-test invocation.
+        materialize_predictions(fold, 'test')
         jobs=[('baseline',(fold,seed,variant,'test')) for variant in ('DQN','AC','G0','G1') for seed in SEEDS]
         jobs += [('test',(fold,seed,variant,selected['variants'][variant]['runs'][str(seed)])) for variant in ('G2','G3','G4','G5') for seed in SEEDS]
         jobs += [('classical',(fold,v)) for v in ('BuyHold','EqualWeight','RiskParity','MinVariance','VolTarget')]
         execute(jobs,workers)
         print(f'Fold {fold["fold_id"]}: 85 development test runs complete; 2025 untouched',flush=True)
+
+
+def materialize_predictions(fold, partition):
+    """Single coordinator creates shared streams before downstream worker fan-out.
+
+    Test streams are only materialized after the fold selection is frozen.
+    OOF streams are disjoint across seeds and candidate batches are sequential.
+    """
+    if partition not in ('validation', 'test'):
+        raise ValueError('Development partitions only')
+    prefix = int(str(fold['train_end'])[:4])
+    year = int(str(fold[partition + '_start'])[:4])
+    if year > 2024:
+        raise ValueError('Lockbox prediction prohibited')
+    for seed in SEEDS:
+        for model in ('DQN', 'AC'):
+            prediction(prefix, year, seed, model)
 
 
 def main():

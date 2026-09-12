@@ -241,3 +241,7 @@ Phase0 exit was GO_FOR_REPO_CAPABILITY_AUDIT; Phase1 audit is now recorded above
 | Min Variance | NEW_AND_JUSTIFIED | No optimizer found | Reuse covariance later |
 | Explicit cash | EXISTS_BUT_PARTIAL | Cash template0/mixture; no independent coordinate | NO_NEW_CASH_COORDINATE_IN_V1 |
 | Enhanced friction scenarios | NEW_AND_JUSTIFIED | Proportional costs only | Add labeled spread/slippage scenarios later |
+
+## Phase 5 execution repair — 2026-09-12
+
+State remains ADAPTIVE_META_READY; development evidence is incomplete. Shared prediction materialization now precedes downstream parallel jobs, resolving the audited concurrency race without changing research configuration. Eight focused tests pass. All 160 expert fits and 85 fold-0 tests verify; fold-1 G2-G5 selections and source artifacts remain frozen. See D042 and concurrency_repair_20260912_audit.json for preservation hashes. Resume development/report only, no expert retraining. Final lockbox remains closed.
