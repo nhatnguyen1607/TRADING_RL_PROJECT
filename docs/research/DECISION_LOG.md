@@ -304,3 +304,12 @@ Audit: artifacts/upgrade_v1/metagate/receipts/concurrency_repair_20260912_audit.
 Preserve original table05 SHA256 d67a3bb5153e5f9bf76c4578705f1d2a19c6bf8c69dfcabeecd735fb3340d304 as valid evidence; regenerated table matches. Output routing now uses report_v2_deterministic; old namespace cannot be selected as output. Six reporting/registry tests and all 44 V1 tests pass. Full report repeated twice gives 21 byte-identical CSVs and preserves 7235 existing files. Forensic input hashes, exact parser diff and decision-impact audit are under report_audit_20260912.
 
 No development candidate passes the unchanged success gate. Retain negative/inconclusive development evidence; no FINAL_METHOD_CANDIDATE_LOCK and no 2025 access. This reporting fix changes no scientific conclusion. See METAGATE_DEVELOPMENT_RESULTS.md and the versioned receipt for complete results.
+
+
+## D044 - Phase 5A diagnosis before any new research generation
+
+2026-09-12: Diagnostic-only saved-artifact audit. Preserve Phase5 NO_CANDIDATE verdict: G5 strong relative evidence against G1 (+0.20084 Sharpe, CI[0.03501,0.41391]); insufficient against G0 (+0.01434, CI[-0.07951,0.11917],2/5 favorable folds). State accumulation and clipping dominate saturation (49.65%bound vs0.30%extreme logits); persistent AC preference in2023/2024 conflicts with DQN's stronger fold Sharpe. Boundary economics are mixed. No causal attribution or generation1 retuning.
+
+V1 RL system WEAK_VS_CLASSICAL; expert net quality, high DQN turnover and weak predictable complementarity interact with gate persistence. G0 supplies real diversification but does not prove optimal allocation. PRIMARY_BOTTLENECK=MULTIPLE_INTERACTING_LIMITATIONS. Contribution INTERESTING_NEGATIVE_RESULT.
+
+One primary future direction: train-time expert target-change regularization evaluated with fixed G0; one fallback: mean-reverting residual gate anchored at0.5. These are unimplemented proposals, distinct from existing execution costs/smoothing and mere reparameterization. Separate authorization/preregistration required. Any Generation2 is POST-PHASE5 METHOD DEVELOPMENT because2020-2024 are inspected; no independent confirmation claim.2025 remains untouched and CLOSED. See POST_DEVELOPMENT_DIAGNOSTIC.md and diagnostic_5a_20260912 artifacts. Documentation only; no push.

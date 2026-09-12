@@ -4,7 +4,7 @@
 
 State: `ADAPTIVE_META_READY`
 
-CURRENT_PHASE=METAGATE_DEVELOPMENT_COMPLETE_NO_CANDIDATE
+CURRENT_PHASE=POST_DEVELOPMENT_DIAGNOSTIC
 
 Last updated: 2026-09-12
 Updated by: Codex
@@ -16,8 +16,8 @@ Current HEAD: See the governance commit containing this status; historical resea
 Starting HEAD=d064bd1d8bb417ae2de1dee77424666da07709fa; starting branch correct and worktree clean.
 MetaGate M0/M1 and stateful alpha, canonical differentiable rollout, chronological OOF assertions, shared prefix expert pipeline and hierarchical validation selection implemented. Core/registry/fold regressions: 39 tests pass. Engineering TRAIN-only smoke passes: six one-episode expert fits, three OOF blocks, four two-epoch G2-G5 checks; receipt at artifacts/upgrade_v1/metagate/engineering/20260910T135855Z_e4b91e8a/SMOKE_RECEIPT.json. Official development matrix pending; ADAPTIVE_META_READY means implementation/pipeline valid, not favorable evidence. Protocol is in METAGATE_DEVELOPMENT_PROTOCOL.md, written before gate validation. No Phase 5 strategy metrics on 2025; no lockbox flag is exposed by the runner. Existing components are reused as classified in that protocol. Seeds fixed to [42,7,13,21,37,61,73,89,101,137]; raw data/old evidence remain immutable.
 
-DEVELOPMENT_EXPERIMENTS_STATUS=COMPLETE_425_VERIFIED_TEST_RUNS
-FINAL_CANDIDATE_STATUS=NO_CANDIDATE_FOR_LOCKBOX
+DEVELOPMENT_EXPERIMENTS_STATUS=COMPLETE
+FINAL_CANDIDATE_STATUS=NO_CANDIDATE
 
 ## Phase 4 completed result
 
@@ -254,3 +254,10 @@ State remains ADAPTIVE_META_READY; development evidence is incomplete. Shared pr
 44 V1 tests PASS. Full versioned report generated twice: 21 CSVs byte-identical, 7235 source/old-report files hash-preserved. Forensic receipts reside in artifacts/upgrade_v1/metagate/report_audit_20260912/. New canonical report namespace: artifacts/upgrade_v1/metagate/report_v2_deterministic/. Detailed outcomes: METAGATE_DEVELOPMENT_RESULTS.md.
 
 Verdict NO_CANDIDATE_FOR_LOCKBOX: G2-G5 each fail >=3 positive paired-median Sharpe folds against G0. G5 passes remaining gate criteria, but has only 2/5 favorable folds vs G0; paired mean Sharpe delta 0.01434, CI [-0.07951,0.11917]. G5 vs G1 is stronger (delta 0.20084, CI [0.03501,0.41391],4/5 favorable folds). No final lock exists; 2025 remains CLOSED, strategy_metric_access_count=0. State remains ADAPTIVE_META_READY; evidence does not authorize ROBUSTNESS_VALIDATED or PAPER_UPDATE_READY. Any new research generation needs separate preregistration and authorization; do not retune this one. No push.
+
+
+## Phase 5A diagnostic ? 2026-09-12
+
+Diagnostic only. 160 expert fits, 350 gate fits, 425 test runs, five folds, ten seeds and deterministic report hashes verify; no training or research implementation changed. POST_DEVELOPMENT_DIAGNOSTIC.md and ignored diagnostic_5a_20260912 CSVs/histograms document weak useful complementarity, actual diversification but weak classical competitiveness, G5 wins in2021/2022 only, and stateful clipping/persistent preference as the main saturation mechanism. G5 boundary occupancy49.65% versus extreme-logit incidence0.30%; longest upper streak223 sessions. Boundary economics are mixed, with adverse pooled paired next-return evidence. G4-G3 has five positive fold-median Sharpe deltas; G5-G4 only two. Phase5 remains NO_CANDIDATE_FOR_LOCKBOX.
+
+Primary bottleneck MULTIPLE_INTERACTING_LIMITATIONS; contribution INTERESTING_NEGATIVE_RESULT. Proposed Generation2 primary: expert-quality-first train-time target-change regularization; fallback: mean-reverting residual gate anchored at0.5. Neither implemented or automatically authorized.2020-2024 are already inspected; any new generation is POST-PHASE5 METHOD DEVELOPMENT, not independent confirmation.2025 remains CLOSED, strategy_metric_access_count=0. NEXT_GO_NO_GO=NO_GO_FOR_LOCKBOX. No push.
