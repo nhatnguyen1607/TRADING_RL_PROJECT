@@ -4,20 +4,20 @@
 
 State: `ADAPTIVE_META_READY`
 
-CURRENT_PHASE=METAGATE_DEVELOPMENT_IMPLEMENTATION
+CURRENT_PHASE=METAGATE_DEVELOPMENT_COMPLETE_NO_CANDIDATE
 
-Last updated: 2026-09-10
+Last updated: 2026-09-12
 Updated by: Codex
 Current branch: research/adaptive-meta-upgrade-v1
 Current HEAD: See the governance commit containing this status; historical research identity remains separate below.
 
-## Phase 5 in progress
+## Phase 5 implementation record (development now complete)
 
 Starting HEAD=d064bd1d8bb417ae2de1dee77424666da07709fa; starting branch correct and worktree clean.
 MetaGate M0/M1 and stateful alpha, canonical differentiable rollout, chronological OOF assertions, shared prefix expert pipeline and hierarchical validation selection implemented. Core/registry/fold regressions: 39 tests pass. Engineering TRAIN-only smoke passes: six one-episode expert fits, three OOF blocks, four two-epoch G2-G5 checks; receipt at artifacts/upgrade_v1/metagate/engineering/20260910T135855Z_e4b91e8a/SMOKE_RECEIPT.json. Official development matrix pending; ADAPTIVE_META_READY means implementation/pipeline valid, not favorable evidence. Protocol is in METAGATE_DEVELOPMENT_PROTOCOL.md, written before gate validation. No Phase 5 strategy metrics on 2025; no lockbox flag is exposed by the runner. Existing components are reused as classified in that protocol. Seeds fixed to [42,7,13,21,37,61,73,89,101,137]; raw data/old evidence remain immutable.
 
-DEVELOPMENT_EXPERIMENTS_STATUS=PENDING
-FINAL_CANDIDATE_STATUS=NEEDS_MORE_EXPERIMENTS
+DEVELOPMENT_EXPERIMENTS_STATUS=COMPLETE_425_VERIFIED_TEST_RUNS
+FINAL_CANDIDATE_STATUS=NO_CANDIDATE_FOR_LOCKBOX
 
 ## Phase 4 completed result
 
@@ -245,3 +245,12 @@ Phase0 exit was GO_FOR_REPO_CAPABILITY_AUDIT; Phase1 audit is now recorded above
 ## Phase 5 execution repair — 2026-09-12
 
 State remains ADAPTIVE_META_READY; development evidence is incomplete. Shared prediction materialization now precedes downstream parallel jobs, resolving the audited concurrency race without changing research configuration. Eight focused tests pass. All 160 expert fits and 85 fold-0 tests verify; fold-1 G2-G5 selections and source artifacts remain frozen. See D042 and concurrency_repair_20260912_audit.json for preservation hashes. Resume development/report only, no expert retraining. Final lockbox remains closed.
+
+
+## Phase 5 reporting and outcome ? 2026-09-12
+
+425/425 test runs, 350 selected/search gate fits and 160 expert fits verify. All five fold selections and 10 seeds are retained. No completed experiment rerun. Reporting cache parser bug classified FLOAT_SERIALIZATION_DIFFERENCE: read_csv without round_trip changed binary floats at <=1.78e-15. Original automatic report was complete and scientifically valid; only rerunning it failed the immutable comparison. Existing report remains preserved. Minimal parser/namespace repair is EXISTS_BUT_PARTIAL reporting infrastructure made reproducible, not a new research idea.
+
+44 V1 tests PASS. Full versioned report generated twice: 21 CSVs byte-identical, 7235 source/old-report files hash-preserved. Forensic receipts reside in artifacts/upgrade_v1/metagate/report_audit_20260912/. New canonical report namespace: artifacts/upgrade_v1/metagate/report_v2_deterministic/. Detailed outcomes: METAGATE_DEVELOPMENT_RESULTS.md.
+
+Verdict NO_CANDIDATE_FOR_LOCKBOX: G2-G5 each fail >=3 positive paired-median Sharpe folds against G0. G5 passes remaining gate criteria, but has only 2/5 favorable folds vs G0; paired mean Sharpe delta 0.01434, CI [-0.07951,0.11917]. G5 vs G1 is stronger (delta 0.20084, CI [0.03501,0.41391],4/5 favorable folds). No final lock exists; 2025 remains CLOSED, strategy_metric_access_count=0. State remains ADAPTIVE_META_READY; evidence does not authorize ROBUSTNESS_VALIDATED or PAPER_UPDATE_READY. Any new research generation needs separate preregistration and authorization; do not retune this one. No push.

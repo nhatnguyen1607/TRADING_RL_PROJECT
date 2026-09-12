@@ -295,3 +295,12 @@ METAGATE_DEVELOPMENT_PROTOCOL.md freezes seeds[42,7,13,21,37,61,73,89,101,137], 
 Existing prediction reuse is EXISTS_AND_VERIFIED; coordinator materialization is NEW_AND_JUSTIFIED infrastructure. The coordinator now serially materializes validation streams before worker fan-out, and test streams only after frozen fold selection. OOF streams remain unique per seed within sequential candidate batches. Prediction mathematics, registry guards, preregistration and methodology are unchanged. Eight focused tests pass, including two concurrent callers reusing one precomputed canonical artifact and lockbox rejection. This is not a general single-flight lock for arbitrary external prediction callers: one development coordinator remains required.
 
 Audit: artifacts/upgrade_v1/metagate/receipts/concurrency_repair_20260912_audit.json. All 160 experts and 85 fold-0 tests verify; fold-1 selected candidate/source artifacts verify. Existing evidence remains valid. Resume development only; do not retrain experts or open 2025.
+
+
+## D043 - Preserve valid original report and repair CSV cache reproducibility
+
+2026-09-12: FLOAT_SERIALIZATION_DIFFERENCE, NUMERICAL_PRESENTATION_ONLY. The successful automatic report and its immutable receipt predate the manual rerun failure. Default pandas float parsing caused cached paired statistics to serialize differently from freshly computed values; round_trip parsing exactly preserves original values. Bootstrap already uses preregistered seed42 with sorted keys, chronological dates and serial equal-fold aggregation. No RNG, bootstrap, method or selection changes.
+
+Preserve original table05 SHA256 d67a3bb5153e5f9bf76c4578705f1d2a19c6bf8c69dfcabeecd735fb3340d304 as valid evidence; regenerated table matches. Output routing now uses report_v2_deterministic; old namespace cannot be selected as output. Six reporting/registry tests and all 44 V1 tests pass. Full report repeated twice gives 21 byte-identical CSVs and preserves 7235 existing files. Forensic input hashes, exact parser diff and decision-impact audit are under report_audit_20260912.
+
+No development candidate passes the unchanged success gate. Retain negative/inconclusive development evidence; no FINAL_METHOD_CANDIDATE_LOCK and no 2025 access. This reporting fix changes no scientific conclusion. See METAGATE_DEVELOPMENT_RESULTS.md and the versioned receipt for complete results.

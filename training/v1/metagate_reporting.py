@@ -64,8 +64,15 @@ def reprice(log,fee):
     return out
 
 
-def report(root=ROOT):
+def read_statistics(path):
+    """Preserve binary floats written by pandas across cold/warm report paths."""
+    return pd.read_csv(path, float_precision='round_trip')
+
+
+def report(root=ROOT, output_root=None):
     root=Path(root);reg=registration(root);_,folds,active=inputs()
+    output=Path(output_root) if output_root is not None else root/'report_v2_deterministic'
+    if output.resolve()==root.resolve():raise ValueError('Use a versioned report namespace')
     records=[];logs={};paths={};alpha=[];selections=[];interpretation=[]
     for fold in folds:
         k=fold['fold_id'];selections.append(json.loads((root/'configs'/f'fold{k}_selection.json').read_text()))
@@ -103,7 +110,7 @@ def report(root=ROOT):
                 if RunRegistry.verify(paths[(variant,k,seed)])['config']['expert_refs']!=refs:
                     raise ValueError('Unpaired expert stream identities')
     metrics=pd.DataFrame(records);alpha=pd.DataFrame(alpha)
-    def csv(name,frame):write_once(root/name,frame.to_csv(index=False,lineterminator='\n'))
+    def csv(name,frame):write_once(output/name,frame.to_csv(index=False,lineterminator='\n'))
     csv('metrics/all_runs.csv',metrics)
     summary=aggregate_metrics(metrics);csv('metrics/aggregate.csv',summary)
     csv('tables/table01_experts_classical.csv',summary[summary.model.isin(['DQN','AC']+CLASSICAL)])
@@ -116,10 +123,13 @@ def report(root=ROOT):
     csv('diagnostics/context_coefficients_and_sensitivity.csv',pd.DataFrame(interpretation))
     paired=[]
     for a,b in COMPARISONS:
-        dest=root/'statistics'/f'{a}_vs_{b}.csv'
-        if dest.exists():table=pd.read_csv(dest)
+        dest=output/'statistics'/f'{a}_vs_{b}.csv'
+        source=root/'statistics'/f'{a}_vs_{b}.csv'
+        if dest.exists():table=read_statistics(dest)
+        elif source.exists():
+            table=read_statistics(source);csv(str(dest.relative_to(output)),table)
         else:
-            table=paired_bootstrap(logs[a],logs[b],**reg['bootstrap']);csv(str(dest.relative_to(root)),table)
+            table=paired_bootstrap(logs[a],logs[b],**reg['bootstrap']);csv(str(dest.relative_to(output)),table)
         table=table.assign(comparison=a+'_vs_'+b);paired.append(table)
         print(f'Paired statistics {a} vs {b}: complete',flush=True)
     paired=pd.concat(paired,ignore_index=True)
@@ -144,8 +154,8 @@ def report(root=ROOT):
         evidence.append(dict(comparison='G5_vs_'+base,delta=float(p.delta),ci=[float(p.ci_low),float(p.ci_high)],
             favorable_folds=positive,turnover_delta=float((a.turnover-b.turnover).median()),
             absolute_drawdown_delta=float((a.max_drawdown.abs()-b.max_drawdown.abs()).median()),evidence=level))
-    write_once(root/'statistics/EVIDENCE_LEVELS.json',canonical_json(evidence))
-    figures(root,metrics,alpha,paired,logs)
+    write_once(output/'statistics/EVIDENCE_LEVELS.json',canonical_json(evidence))
+    figures(output,metrics,alpha,paired,logs)
     if final:
         last=selections[-1]['variants'][final]
         lock=dict(selected_G_variant=final,gate_architecture=last['config']['architecture'],gate_features=reg['features'],
@@ -157,7 +167,7 @@ def report(root=ROOT):
             decision=decision[decision.model==final].to_dict('records'),
             source_selection_hashes={str(root/'configs'/f'fold{k}_selection.json'):sha256(root/'configs'/f'fold{k}_selection.json') for k in range(5)},
             lockbox_strategy_metric_access_count=0,lockbox_evaluated=False)
-        write_once(root/'FINAL_METHOD_CANDIDATE_LOCK.json',canonical_json(lock))
+        write_once(output/'FINAL_METHOD_CANDIDATE_LOCK.json',canonical_json(lock))
     all_completions=[p for area in ('expert_streams','validation','test') for p in (root/area).rglob('completion.json')]
     failures=[];checkpoints={};trainings=0;gates=0
     for receipt in all_completions:
@@ -168,14 +178,14 @@ def report(root=ROOT):
             if meta['model'] in ('DQN','AC'):trainings+=1
             else:gates+=1
     verdict='READY_FOR_FINAL_LOCKBOX' if final else 'NEGATIVE_RESULT' if all(e['evidence']=='NEGATIVE' for e in evidence) else 'NO_CANDIDATE_FOR_LOCKBOX'
-    receipt=dict(verdict=verdict,code_heads=sorted({RunRegistry.verify(Path(p))['git_sha'] for p in paths.values()}),
+    receipt=dict(verdict=verdict,source_statistics_hashes={str(p):sha256(p) for p in (root/'statistics').glob('*_vs_*.csv')},code_heads=sorted({RunRegistry.verify(Path(p))['git_sha'] for p in paths.values()}),
         authoritative_panel_hash=PANEL_HASH,preregistration_hash=sha256(root/'METAGATE_PREREGISTRATION.json'),
         folds=folds,seeds=SEEDS,expert_trainings=trainings,gate_trainings=gates,completed_test_runs=len(records),
         failed_runs=failures,replacements=[str(p) for p in root.rglob('replacement.json')],checkpoint_hashes=checkpoints,
         primary_cost=.001,lockbox_strategy_metric_access_count=0,lockbox_performance_inspected=False,
-        selected_final_candidate=final,final_candidate_hash=sha256(root/'FINAL_METHOD_CANDIDATE_LOCK.json') if final else None,
-        evidence=evidence,table_hashes={str(p):sha256(p) for p in (root/'tables').glob('*.csv')},G6_EVIDENCE_STATUS='BLOCKED_BY_OPTIONS_PROVENANCE')
-    write_once(root/'PHASE5_DEVELOPMENT_RECEIPT.json',canonical_json(receipt))
+        selected_final_candidate=final,final_candidate_hash=sha256(output/'FINAL_METHOD_CANDIDATE_LOCK.json') if final else None,
+        evidence=evidence,table_hashes={str(p):sha256(p) for p in (output/'tables').glob('*.csv')},G6_EVIDENCE_STATUS='BLOCKED_BY_OPTIONS_PROVENANCE')
+    write_once(output/'PHASE5_DEVELOPMENT_RECEIPT.json',canonical_json(receipt))
     print(canonical_json(dict(verdict=verdict,selected=final,test_runs=len(records),lockbox_access=0)))
 
 
