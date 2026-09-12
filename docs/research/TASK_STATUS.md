@@ -4,10 +4,10 @@
 
 State: `ADAPTIVE_META_READY`
 
-CURRENT_PHASE=GEN2_DESIGN_PREREGISTRATION
+CURRENT_PHASE=GEN2_SYNTHETIC_PRETRAINING_GATE
 
 PHASE5_STATUS=COMPLETE_NO_CANDIDATE
-GEN2_STATUS=DESIGN_PREREGISTRATION
+GEN2_STATUS=IMPLEMENTATION_SYNTHETIC_GATE_PASS
 GEN2_EXPERIMENTS=NOT_STARTED
 FINAL_LOCKBOX_2025=CLOSED
 
@@ -271,3 +271,11 @@ Primary bottleneck MULTIPLE_INTERACTING_LIMITATIONS; contribution INTERESTING_NE
 ## Generation 2 design freeze
 
 GEN2_DQN_DESIGN.md audits the actual eight-template DQN execution path, existing costs/turnover reward and unchanged observation. GEN2_DQN_PREREGISTRATION.md freezes two non-redundant target-gap candidates (lambda .0005/.001), validation-only selection, same folds/seeds, drawdown/classical guards and deterministic statistics. AC frozen; no adaptive gate. This task created documentation only, not a training adapter, scaffold, model run or new performance result. Required pretraining tests are specified, not run as research experiments. The next permissible review is implementation/synthetic-test authorization; no training or2025 access is implied. Phase5 conclusions/artifacts remain intact. No push.
+
+
+## Gen2 implementation gate
+
+GEN2_IMPLEMENTATION_STATUS=READY_FOR_TRAINING
+GEN2_RESEARCH_TRAINING_STARTED=NO
+
+NON_REDUNDANT_REGULARIZER proven by exact smoothing audit and9,616 synthetic cases. Scale audited without rescaling. Isolated replay adapter/registry implemented; existing V1 code unchanged.50 software tests PASS; all14 required gates covered. No research fits, fold experiments, new performance outcomes or candidate lock. Original Gen2 preregistration unchanged. See GEN2_DQN_IMPLEMENTATION_AUDIT.md and artifacts/upgrade_v1/gen2_dqn/synthetic_gate_20260912/. Final lockbox remains CLOSED/access0; no push.
