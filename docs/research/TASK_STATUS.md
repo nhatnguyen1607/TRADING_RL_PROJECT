@@ -4,7 +4,12 @@
 
 State: `ADAPTIVE_META_READY`
 
-CURRENT_PHASE=POST_DEVELOPMENT_DIAGNOSTIC
+CURRENT_PHASE=GEN2_DESIGN_PREREGISTRATION
+
+PHASE5_STATUS=COMPLETE_NO_CANDIDATE
+GEN2_STATUS=DESIGN_PREREGISTRATION
+GEN2_EXPERIMENTS=NOT_STARTED
+FINAL_LOCKBOX_2025=CLOSED
 
 Last updated: 2026-09-12
 Updated by: Codex
@@ -261,3 +266,8 @@ Verdict NO_CANDIDATE_FOR_LOCKBOX: G2-G5 each fail >=3 positive paired-median Sha
 Diagnostic only. 160 expert fits, 350 gate fits, 425 test runs, five folds, ten seeds and deterministic report hashes verify; no training or research implementation changed. POST_DEVELOPMENT_DIAGNOSTIC.md and ignored diagnostic_5a_20260912 CSVs/histograms document weak useful complementarity, actual diversification but weak classical competitiveness, G5 wins in2021/2022 only, and stateful clipping/persistent preference as the main saturation mechanism. G5 boundary occupancy49.65% versus extreme-logit incidence0.30%; longest upper streak223 sessions. Boundary economics are mixed, with adverse pooled paired next-return evidence. G4-G3 has five positive fold-median Sharpe deltas; G5-G4 only two. Phase5 remains NO_CANDIDATE_FOR_LOCKBOX.
 
 Primary bottleneck MULTIPLE_INTERACTING_LIMITATIONS; contribution INTERESTING_NEGATIVE_RESULT. Proposed Generation2 primary: expert-quality-first train-time target-change regularization; fallback: mean-reverting residual gate anchored at0.5. Neither implemented or automatically authorized.2020-2024 are already inspected; any new generation is POST-PHASE5 METHOD DEVELOPMENT, not independent confirmation.2025 remains CLOSED, strategy_metric_access_count=0. NEXT_GO_NO_GO=NO_GO_FOR_LOCKBOX. No push.
+
+
+## Generation 2 design freeze
+
+GEN2_DQN_DESIGN.md audits the actual eight-template DQN execution path, existing costs/turnover reward and unchanged observation. GEN2_DQN_PREREGISTRATION.md freezes two non-redundant target-gap candidates (lambda .0005/.001), validation-only selection, same folds/seeds, drawdown/classical guards and deterministic statistics. AC frozen; no adaptive gate. This task created documentation only, not a training adapter, scaffold, model run or new performance result. Required pretraining tests are specified, not run as research experiments. The next permissible review is implementation/synthetic-test authorization; no training or2025 access is implied. Phase5 conclusions/artifacts remain intact. No push.
