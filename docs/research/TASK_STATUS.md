@@ -279,3 +279,12 @@ GEN2_IMPLEMENTATION_STATUS=READY_FOR_TRAINING
 GEN2_RESEARCH_TRAINING_STARTED=NO
 
 NON_REDUNDANT_REGULARIZER proven by exact smoothing audit and9,616 synthetic cases. Scale audited without rescaling. Isolated replay adapter/registry implemented; existing V1 code unchanged.50 software tests PASS; all14 required gates covered. No research fits, fold experiments, new performance outcomes or candidate lock. Original Gen2 preregistration unchanged. See GEN2_DQN_IMPLEMENTATION_AUDIT.md and artifacts/upgrade_v1/gen2_dqn/synthetic_gate_20260912/. Final lockbox remains CLOSED/access0; no push.
+
+
+## Gen2 execution preparation - 2026-09-13
+
+Execution infrastructure extends the verified adapter (EXISTS_BUT_PARTIAL); frozen implementation remains2b33b3e783dda7e211fc991c3216aae7077960f5. Original preregistration unchanged. User-confirmed candidate eligibility: only A/B; lambda0 control only. No-feasible folds are diagnostic only and disqualify Generation2 success.50 DQN-V1 and50 AC sources pass exact reuse identity audit.
+
+Tracked status is recorded before training to keep run registration SHA-traceable. Live state and experiment commit/hash will be in artifacts/upgrade_v1/gen2_dqn/generation2_dqn_gap_v1/EXPERIMENT_MANIFEST.json and COORDINATOR_STATUS.json. No research training had started at this documentation commit. The separately authorized coordinator may start only after tests pass and the manifest is frozen; it then executes100 A/B fits, validation locks,225 logical development tests and two deterministic report passes. Completed source artifacts are reused read-only. Technical failures stop execution; no performance-driven retraining.2025 remains CLOSED/access0; no push. See D047 and GEN2_DQN_EXECUTION.md.
+
+Execution prelaunch validation:57 tests PASS. No method/preregistration change; only execution/reporting infrastructure and its synthetic coverage added.
