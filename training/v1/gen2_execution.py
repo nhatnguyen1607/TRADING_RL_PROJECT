@@ -1,5 +1,7 @@
 """Execution-only Gen2 runner helpers. Frozen learner and preregistration are untouched."""
 import json
+import inspect
+import platform
 import subprocess
 from dataclasses import asdict
 from pathlib import Path
@@ -39,6 +41,10 @@ def read(path):
 
 def git(*args):
     return subprocess.check_output(['git', *args], text=True).strip()
+
+
+def git_blob(revision, path):
+    return git('rev-parse', revision+':'+Path(path).as_posix())
 
 
 def source_receipt(path):
@@ -96,7 +102,7 @@ def freeze():
         'training/v1/statistics.py', 'training/v1/classical.py', 'training/v1/metagate.py',
         'envs/trading_env.py']
     for p in protected:
-        if git('rev-parse', FROZEN_SHA+':'+p) != git('rev-parse', 'HEAD:'+p):
+        if git_blob(FROZEN_SHA,p) != git_blob('HEAD',p):
             raise ValueError('Frozen method changed: '+p)
     experts = {}
     for r in audit['records']:
@@ -154,6 +160,10 @@ def freeze():
         frozen_files={p:sha256(p) for p in tracked}, dataset_hash=PANEL_HASH,
         dataset_manifest_hash=active['manifest_sha256'], folds=folds, seeds=SEEDS,
         environment=ENV, expert_config=asdict(ExpertConfig(episodes=100)), features=expert_features(panel),
+        dqn_architecture='EXISTING_GRU_64_DUELING_DOUBLE_DQN',
+        dqn_constructor_signature=str(inspect.signature(DQNAgent)),
+        dqn_optimizer=dict(name='AdamW',lr=.0003,weight_decay=.0001,replay_capacity=20000,target_tau=.01,gradient_clip=1.),
+        runtime_versions=dict(python=platform.python_version(),torch=torch.__version__,numpy=np.__version__,pandas=pd.__version__),
         candidates=CANDIDATES, selection_rule=RULE, expert_sources=experts, sources=sources,
         accounting_version='v1_causal', regularizer=REGULARIZER,
         reward='r_base - 100 * lambda * P; after base clip; training only',

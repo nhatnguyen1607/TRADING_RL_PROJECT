@@ -342,3 +342,10 @@ New runner owns only artifacts/upgrade_v1/gen2_dqn/generation2_dqn_gap_v1/. A cl
 Reports use existing deterministic statistics, round_trip saved-ledger reads, immutable versioned outputs, and two complete report passes. Full225 logical test matrix and all100 fits must verify. Diagnostic target-switch distance>.70 is descriptive only, frozen before outcomes, and never used for selection. Inference reward contribution is zero; potential training-shaping contribution on evaluation logs is explicitly labeled counterfactual, not a cash cost. Candidate lock requires both preregistered gates; classical competitiveness remains separate and prominent.2020-2024 are POST_PHASE5_DEVELOPMENT_EVIDENCE, not independent confirmation.
 
 Synthetic execution test exercises checkpoint serialization, completion reuse, validation, selected test and fixed ensemble with an untrained network. Initial fixture lacked an eligible technical feature name for the production feature selector; corrected the fixture only before any research run. No research failure or performance rerun. See GEN2_DQN_EXECUTION.md for launch and recovery.
+
+
+## D048 - Windows manifest Git path repair before training
+
+Manifest freeze at execution commit3a6c81c failed before writing a manifest or starting any fit: Windows Path string used backslashes inside Git revision:path, which requires repository forward slashes. Classified deterministic execution infrastructure bug, not a research failure. Normalize only Git blob paths with as_posix; add direct platform path regression. Preserve original failure receipt under generation2_dqn_gap_v1/receipts/manifest_preflight_windows_path_failure.json. No expert started/retrained, no data/config/selection/statistics change, no preregistration amendment. Resume manifest freeze only after narrow tests pass and this repair is committed.
+
+Eight narrow execution tests PASS after repair. Manifest also records the existing DQN constructor signature, optimizer constants and runtime versions explicitly; no constructor/config change.

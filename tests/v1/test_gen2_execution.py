@@ -19,6 +19,12 @@ def validation(sharpe=1.,turnover=.1,cost=10.,dd=-.1):
 
 
 class Gen2ExecutionTests(unittest.TestCase):
+    def test_git_blob_uses_repository_path_separator(self):
+        from training.v1.gen2_execution import git_blob, PREREG
+        with patch('training.v1.gen2_execution.git',return_value='hash') as command:
+            self.assertEqual(git_blob('HEAD',PREREG),'hash')
+            command.assert_called_once_with('rev-parse','HEAD:docs/research/GEN2_DQN_PREREGISTRATION.md')
+
     def test_selection_both_one_neither_and_tie(self):
         control=validation()
         cases=[(validation(1.1,.09,9),validation(1.2,.09,9),'B',True),
