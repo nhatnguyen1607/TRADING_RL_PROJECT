@@ -288,3 +288,23 @@ Execution infrastructure extends the verified adapter (EXISTS_BUT_PARTIAL); froz
 Tracked status is recorded before training to keep run registration SHA-traceable. Live state and experiment commit/hash will be in artifacts/upgrade_v1/gen2_dqn/generation2_dqn_gap_v1/EXPERIMENT_MANIFEST.json and COORDINATOR_STATUS.json. No research training had started at this documentation commit. The separately authorized coordinator may start only after tests pass and the manifest is frozen; it then executes100 A/B fits, validation locks,225 logical development tests and two deterministic report passes. Completed source artifacts are reused read-only. Technical failures stop execution; no performance-driven retraining.2025 remains CLOSED/access0; no push. See D047 and GEN2_DQN_EXECUTION.md.
 
 Execution prelaunch validation:57 tests PASS. No method/preregistration change; only execution/reporting infrastructure and its synthetic coverage added.
+
+
+## Current state ? Generation3 design freeze (2026-09-19)
+
+PHASE5_STATUS=COMPLETE_NO_CANDIDATE
+GEN2_STATUS=COMPLETE_NO_CANDIDATE
+GEN3_STATUS=DESIGN_PREREGISTRATION
+GEN3_EXPERIMENTS=NOT_STARTED
+GEN3_RESEARCH_TRAINING_STARTED=NO
+FINAL_LOCKBOX_2025=CLOSED
+strategy_metric_access_count=0
+
+This current entry supersedes older chronological status snapshots without rewriting historical records. Gen2 saved report: NO_GEN2_CANDIDATE / NO_MEANINGFUL_EXPERT_IMPROVEMENT;100 completed fits,5 folds,50 reused DQN/50 frozen AC,4 technical shutdown replacements,0 performance retrains. Saved report hashes verify and coordinator records byte-identical report repeat. No report/performance was recomputed in this task.
+
+HOLD action classification NEW_AND_JUSTIFIED; underlying causal state/accounting/DQN are EXISTS_AND_VERIFIED. State includes explicit cash/SPY/SH/TLT; PASS_FOR_HOLD_STATE_SUFFICIENCY with inherited partial-observation limitations. Future9-output primary uses inherited Gen2 lambdas, zero-margin greedy HOLD ties; diagnostic HOLD-ONLY cannot replace it. See D049 and the two Gen3 design/preregistration documents for exact gates, risks and22 required pretraining tests. Those tests are requirements, not implemented/passed in this documentation-only task.
+
+Validation performed: source/action/state/clock/replay/dueling inspection; existing Gen2 report and selection identity checks; documentation scope/consistency review. No new research code, model, training, evaluation, dataset or2025 access. Starting HEADb35ffb66fb2ddaf8fd4c28aecdced59916ff02c8; the documentation commit containing this entry is the ending/preregistration identity. Frozen Gen2 HEAD/manifest remain historical evidence; later documentation commits do not relabel its experiments. No push.
+
+GO_NO_GO_FOR_GEN3_IMPLEMENTATION=GO_ON_SEPARATE_AUTHORIZATION_FOR_IMPLEMENTATION_AND_SYNTHETIC_TESTS_ONLY
+GEN3_TRAINING_AUTHORIZATION=NOT_GRANTED_BY_THIS_TASK
