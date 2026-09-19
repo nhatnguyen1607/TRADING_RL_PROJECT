@@ -308,3 +308,15 @@ Validation performed: source/action/state/clock/replay/dueling inspection; exist
 
 GO_NO_GO_FOR_GEN3_IMPLEMENTATION=GO_ON_SEPARATE_AUTHORIZATION_FOR_IMPLEMENTATION_AND_SYNTHETIC_TESTS_ONLY
 GEN3_TRAINING_AUTHORIZATION=NOT_GRANTED_BY_THIS_TASK
+
+
+## Current Gen3 implementation gate ? 2026-09-19
+
+GEN3_STATUS=IMPLEMENTED_PRETRAINING_VERIFIED
+GEN3_EXPERIMENTS=NOT_STARTED
+GEN3_RESEARCH_TRAINING_STARTED=NO
+REAL_FOLD_PERFORMANCE_ACCESSED=NO
+FINAL_LOCKBOX_2025=CLOSED
+strategy_metric_access_count=0
+
+Preregistered explicit HOLD is implemented and software-verified; original8 actions and V1/Gen2 code unchanged.95 tests PASS (37 Gen3+58 existing); synthetic-only dry run constructs9-output model/environment and enumerates50 primary+50 diagnostic future fits without optimizer/research epochs. Inherited lambda mapping unchanged; HOLD_ONLY cannot replace primary. Audit/evidence: GEN3_HOLD_DQN_IMPLEMENTATION_AUDIT.md and artifacts/upgrade_v1/gen3_hold_dqn/synthetic_gate_20260919/. No new strategy result or candidate lock. Starting/preregistration SHA39dc2c2728f9c84e42fdb2116d61fcca9b27fb2f; this implementation commit is the code identity. Next: separately authorized research execution infrastructure/manifest and fixed-protocol training. No training authorization implied by software readiness. No push.
