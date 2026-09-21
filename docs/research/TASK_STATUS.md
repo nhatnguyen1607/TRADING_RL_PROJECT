@@ -320,3 +320,18 @@ FINAL_LOCKBOX_2025=CLOSED
 strategy_metric_access_count=0
 
 Preregistered explicit HOLD is implemented and software-verified; original8 actions and V1/Gen2 code unchanged.95 tests PASS (37 Gen3+58 existing); synthetic-only dry run constructs9-output model/environment and enumerates50 primary+50 diagnostic future fits without optimizer/research epochs. Inherited lambda mapping unchanged; HOLD_ONLY cannot replace primary. Audit/evidence: GEN3_HOLD_DQN_IMPLEMENTATION_AUDIT.md and artifacts/upgrade_v1/gen3_hold_dqn/synthetic_gate_20260919/. No new strategy result or candidate lock. Starting/preregistration SHA39dc2c2728f9c84e42fdb2116d61fcca9b27fb2f; this implementation commit is the code identity. Next: separately authorized research execution infrastructure/manifest and fixed-protocol training. No training authorization implied by software readiness. No push.
+
+## Current Gen3 execution authorization - 2026-09-21
+
+GEN3_STATUS=EXECUTION_INFRASTRUCTURE_PENDING_POSTCOMMIT_GATE
+GEN3_RESEARCH_TRAINING_AUTHORIZED=100_FITS_ONLY_FIXED_PROTOCOL_PLUS_DEVELOPMENT_REPORT
+GEN3_RESEARCH_TRAINING_STARTED=NO_AT_EXECUTION_COMMIT
+REAL_FOLD_PERFORMANCE_ACCESSED=NO_DURING_EXECUTION_IMPLEMENTATION
+FINAL_LOCKBOX_2025=CLOSED
+strategy_metric_access_count=0
+
+Existing Gen3 method is EXISTS_AND_VERIFIED; execution infrastructure was EXISTS_BUT_PARTIAL and is extended under explicit user authorization. Runner, manifest/reuse verification, recovery, reporting and synthetic tests are isolated from frozen method files. Read-only source probe verifies275 comparator references and150 expert references. Original research SHA remains40da5866d145765e2d21c0c2dbfde036a1bc9fff. See GEN3_EXECUTION_AUDIT.md and D051. Full test evidence: artifacts/upgrade_v1/gen3_hold_dqn/execution_preflight_20260921/.
+
+This commit records prelaunch state. After postcommit software PASS, the immutable experiment manifest and launch receipt in generation3_hold_dqn_v1 record exact execution SHA/start. COORDINATOR.json reports live stage/counts; TRAINING_COMPLETE.json certifies all100 fits; REPORT_REPRODUCIBILITY.json plus final receipts certify evaluation/report completion. These artifacts update runtime status without dirtying the frozen execution commit. Do not infer completion or scientific success from this authorization entry. No push.
+
+Precommit validation:107/107 PASS (95 existing +12 execution tests), synthetic dry run PASS,25 frozen method/document files unchanged. Postcommit validation remains mandatory before manifest freeze/start.
