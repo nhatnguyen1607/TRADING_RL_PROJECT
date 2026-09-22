@@ -1,12 +1,14 @@
-# Generation 4 anchored residual MetaGate: blocked preregistration draft
+# Generation 4 anchored residual MetaGate: amended preregistration
 
-VERDICT=BLOCKED_OOF_EXPERT_COVERAGE
-PREREGISTRATION_READY=NO
-GEN4_STATUS=DESIGN_PREREGISTRATION
+VERDICT=GEN4_OOF_CROSSFIT_PLAN_READY
+PREREGISTRATION_READY=YES_FOR_OOF_IMPLEMENTATION_PLAN
+GEN4_STATUS=PREREGISTRATION_AMENDED_OOF_PLAN_READY
 GEN4_EXPERIMENTS=NOT_STARTED
-GO_NO_GO_FOR_GEN4_IMPLEMENTATION=NO_GO
+GEN4_OOF_AUXILIARY_TRAINING=NOT_STARTED
+GO_NO_GO_FOR_AUXILIARY_OOF_IMPLEMENTATION=GO
+GEN4_GATE_TRAINING=NO_GO_UNTIL_COVERAGE_AND_SOFTWARE_GATES_PASS
 
-This document fixes the requested method choices and prospective evaluation conventions, but is NOT a complete executable preregistration or permission to train. The existing frozen experts cannot supply the required OOF training matrix. Do not substitute a different train partition, expert or new fit without a separately authorized scientific resolution and revised prerequisite record. Companion:GEN4_RESIDUAL_METAGATE_DESIGN.md. Starting HEAD31de1650b66c6d67c813b3537d23a67e57bbb1a8; original paper identity40da5866d145765e2d21c0c2dbfde036a1bc9fff.
+The 2026-09-22 pre-outcome amendment below resolves the coverage protocol; it does not authorize training in this documentation task. Starting amendment HEAD35ee3b472f3a9c516ade31e31a9810a1103fdbcb. Original paper identity40da5866d145765e2d21c0c2dbfde036a1bc9fff remains unchanged. The historical blocked finding is preserved below with its superseded scope explicitly identified.
 
 ## Question and hypothesis
 
@@ -14,7 +16,7 @@ Can limited causal market/risk-conditioned deviations from fixed50/50 preserve d
 
 ## Experts, portfolio and feature schema
 
-Use only frozen Gen3 PRIMARY DQN-V3 and frozen AC from the exact identity map below. DQN action_count9,HOLD index8,current-holdings copy,zero-advantage HOLD ties and inherited lambda mapping[.001,.0005,.001,.001,.0005] remain unchanged. Never promote HOLD_ONLY. No expert retraining,reward/action change or new lambda selection is authorized. Existing source config,dataset,seed,fold,scaler,checkpoint and completion hashes must match before later reuse.
+For outer validation/test use only frozen Gen3 PRIMARY DQN-V3 and frozen AC from the exact identity map below. DQN action_count9,HOLD index8,current-holdings copy,zero-advantage HOLD ties and inherited lambda mapping[.001,.0005,.001,.001,.0005] remain unchanged. Never promote HOLD_ONLY. No final/evaluation expert retraining, reward/action change or new lambda selection is authorized. Auxiliary exact-method historical crossfit fits are permitted prospectively only under the amendment below; none are trained in this task. Existing source config,dataset,seed,fold,scaler,checkpoint and completion hashes must match before later reuse.
 
     score_t = b + theta^T z_t
     delta_t = 0.10*tanh(score_t)
@@ -49,7 +51,7 @@ Fixed procedure, contingent on resolving OOF coverage:Adam lr.01,betas(.9,.999),
 
 StandardScaler fitted only to finite,complete7-column context rows of valid gate-training blocks,unique chronological dates; record means/scales/variance/fit rows/hash. No fitting on validation/test. Existing scaler uses population variance and scale1 for a constant feature. Missing/warmup context returns alpha.50; no future/back fill or silently dropping performance rows. No scaler or gate is fit in this task.
 
-## OOF contract and unresolved blocking dependency
+## OOF contract and historical blocking dependency (resolved by amendment below)
 
 Use the established strict contract:
 
@@ -68,9 +70,9 @@ Required prediction years:
 | 3/2023 | 2016..2021 | 2015..2020 |
 | 4/2024 | 2016..2022 | 2015..2021 |
 
-The verified Gen3 primary checkpoint set has only train ends2018-12-31,2019-12-31,2020-12-31,2021-12-31,2022-12-30 (10 seeds each), no2015-2017 fits and no registered OOF stream. Fold0 therefore has no causally valid gate-training samples from these frozen experts. Later-fold subset coverage cannot repair the mandatory first fold/three-block contract. Old Phase5 DQN OOF records are8-action V1 and cannot stand in for9-action primary V3. Using2019 validation or2020 test data for fold0 training would alter the frozen chronology. Creating new V3 prefix experts violates the no-retraining scope. A future solution must also address when the inherited,validation-selected Gen3 lambda was known; a weight-training timestamp alone does not establish all configuration-selection provenance.
+The verified Gen3 primary checkpoint set has only train ends2018-12-31,2019-12-31,2020-12-31,2021-12-31,2022-12-30 (10 seeds each), no2015-2017 fits and no registered OOF stream. Fold0 therefore has no causally valid gate-training samples from these frozen experts. Later-fold subset coverage cannot repair the mandatory first fold/three-block contract. Old Phase5 DQN OOF records are8-action V1 and cannot stand in for9-action primary V3. Using2019 validation or2020 test data for fold0 training would alter the frozen chronology. Creating new V3 prefix experts violated the prior task scope. The amendment below now permits auxiliary-only fits and explicitly records the inherited lambda selection timing limitation; weight-training dates alone do not establish historical configuration availability.
 
-OOF_PROTOCOL_STATUS=BLOCKED;IMPLEMENTATION_AND_TRAINING_MUST_NOT_START. The missing expert coverage is a design stop condition,not a reason to invent a new split or waive provenance. Gate fit count is only a prospective50 fold/seed pairings if this dependency is separately resolved; no valid runnable matrix or new-expert-fit authorization exists now.
+Prior OOF_PROTOCOL_STATUS=BLOCKED is superseded by OOF_PROTOCOL_STATUS=PLAN_READY_COVERAGE_NOT_YET_COMPLETE. The planned gate count remains50 fold/seed pairs. Auxiliary implementation can follow this plan in a separate task; gate training remains blocked until all required coverage and software checks pass.
 
 ## Development folds and seeds
 
@@ -268,3 +270,57 @@ Paths resolve through the frozen identity maps described above; each row was ver
 | AC | 4 | 89 | 789d0f5439656cf793df4875b6d5d4414e8ea9123bb697f581754a4ee10cf3fc | fb565d3a8f6c13d0a9f8ece0cd747c527c46a5c34b9995cae0826baaaf34e65d |
 | AC | 4 | 101 | eb6daf6d1243cc213bfef07621fd0f3a7065fdf35a5f2f421d866a5f87666b2c | 320fc94e7a526a2e713c6a624414c2e00131347f5e716435abffce70141f57eb |
 | AC | 4 | 137 | 316e8b785eb614983f6250e428f49966189946400487d2d68ec775217f0f88e4 | 8ed878d7a1e3b9551c2bbca0ba2c9561132a81f5771a3c640e6da5486e5b06df |
+
+## PRE_OUTCOME_PREREGISTRATION_AMENDMENT: AUXILIARY OOF EXPERT CROSSFITTING
+
+Date: 2026-09-22. Classification: PRE_OUTCOME_PROTOCOL_COMPLETION, not PERFORMANCE_DRIVEN_METHOD_CHANGE. Prior state: BLOCKED_OOF_EXPERT_COVERAGE at35ee3b472f3a9c516ade31e31a9810a1103fdbcb. The incorrect assumption was that frozen final checkpoints alone could cover historical OOF gate training. Earliest final V3 train end2018-12-31 cannot supply fold0's2016-2018 predictions. No Gen4 outcome was generated, inspected or used to make this amendment.
+
+### Final experts versus auxiliary artifacts
+
+Final/evaluation experts remain the50 PRIMARY DQN-V3 and50 AC checkpoints in the identity appendix, unchanged and hash verified. No retraining, replacement, reselection or HOLD_ONLY promotion. Their validation/test roles stay frozen. Auxiliary historical prefix clones serve only OOF meta-training; they are not new candidates, final experts, a search or a test-time replacement. Exact compatible existing final fits may also be referenced read-only for a later OOF block; their identities and original eligibility are not rewritten. Auxiliary-role references are ineligible for final selection.
+
+DQN auxiliary clones inherit the complete Gen3 PRIMARY method from frozen experiment manifest355681f438bf346a3bbd112318e446e20a8f6f9d8b79dd9277e7182f2e4022ee and code984e2196b7d35d85faccdd9bbbeecf80aed0ebfc:9 actions, explicit current-holdings HOLD8, HOLD-favoring zero-advantage ties, unchanged GRU/dueling DoubleDQN architecture, reward/base clipping and target-gap regularizer placement/scale, optimizer,100 fixed-final episodes, replay/batch/update schedule, exploration,48 expert features, train-prefix StandardScaler, seeds, accounting, .001 transaction cost and execution semantics. Only prefix dates and provenance role change. Do not reuse the8-action V1 or HOLD_ONLY as V3 PRIMARY.
+
+Outer-fold lambda is mandatory:fold0=.001,fold1=.0005,fold2=.001,fold3=.001,fold4=.0005. Every DQN prefix clone serving fold f uses lambda_f, regardless of the prefix year. No lambda sweep, validation reselection or substitution across lambdas. AC lambda is not applicable (blank in CSV); it has no added regularizer. Its unchanged Phase5 GRU/online-TD method and100-episode fixed-final training are reused.
+
+**Selection-timing limitation:** these are retrospective weight/scaler-OOF predictions conditional on a frozen outer-fold method. Inherited lambdas were selected on the subsequent Gen2 validation year, not known at the historical inner prediction dates. This amendment explicitly freezes those choices rather than pretending they were historically available or nested-inner-selected. Strict causality applies to learned weights, scaler fitting, input availability and predictions; full historical hyperparameter-selection independence is NOT claimed. Outer validation is not moved into gate training and no new selection is performed there. All later2020-2024 evidence remains POST_DEVELOPMENT_EXPLORATORY_EVIDENCE, not independent confirmation.
+
+### Exact coverage, timing and deduplication
+
+GEN4_OOF_EXPERT_COVERAGE_MATRIX.csv contains500 logical requirements:25 annual blocks x10 seeds x2 experts. All prefixes begin2015-03-31. Existing oof_blocks chronology is unchanged:fold0 years2016..2018;fold1 2016..2019;fold2 2016..2020;fold3 2016..2021;fold4 2016..2022. Keep all five test folds2020..2024 and >=4/5 favorable-fold criterion. Fold0 keeps all three blocks; no outer-validation-only shortcut or in-sample predictions.
+
+CSV oof_prediction_start/end mean decision_cutoff, not execution. Drop the first yearly stream row exactly as the existing OOF protocol does: that row's cutoff equals the training endpoint. Additional execution columns disambiguate timing. Exact dates derived from authoritative development Panel A and cross-checked against existing Phase5 OOF provenance:
+
+| Prediction year | Required train end | First/last prediction cutoff | First/last retained execution |
+| --- | --- | --- | --- |
+|2016|2015-12-31|2016-01-04 / 2016-12-29|2016-01-05 / 2016-12-30|
+|2017|2016-12-30|2017-01-03 / 2017-12-28|2017-01-04 / 2017-12-29|
+|2018|2017-12-29|2018-01-02 / 2018-12-28|2018-01-03 / 2018-12-31|
+|2019|2018-12-31|2019-01-02 / 2019-12-30|2019-01-03 / 2019-12-31|
+|2020|2019-12-31|2020-01-02 / 2020-12-30|2020-01-03 / 2020-12-31|
+|2021|2020-12-31|2021-01-04 / 2021-12-30|2021-01-05 / 2021-12-31|
+|2022|2021-12-31|2022-01-03 / 2022-12-29|2022-01-04 / 2022-12-30|
+
+Logical key=(outer_fold,prefix_train_end,seed,lambda,expert_method). CSV physical_fit_key is SHA256 of canonical sorted JSON with indent=2, allow_nan=False and trailing newline (existing digest): method,lambda_change,prefix_start,prefix_end,seed,data manifest hash,panel hash,expert config,environment,ordered features,semantic preprocessing snapshot and frozen_method_manifest. Preprocessing snapshot excludes only run_id and fold bookkeeping. Full source config/scaler/completion hashes are separately preserved in CSV. Source-stage/outer-fold/path/eligibility metadata differ between roles but do not change learner math; only these provenance fields may differ. Preserve original source receipt and record the outer-fold aliases separately. Every different lambda,prefix,seed,data,preprocessing or learner setting requires a distinct physical key. All rows sharing a key are its explicit outer-fold/prediction-block aliases; no duplicate physical fit may be created.
+
+| Expert | Unique required | Exact reusable | Missing new fits |
+| --- | ---: | ---: | ---: |
+|DQN-V3 PRIMARY|130|30|100|
+|AC|70|70|0|
+|Total|200|100|100|
+
+DQN .001 requirements are6 prefixes2015..2020 x10=60; .0005 requirements7 prefixes2015..2021 x10=70. Reusable V3 identities:prefix2018/.001,2019/.0005,2020/.001,10 seeds each. Prefix2021/.001 has no matching .001 requirement; the required2021/.0005 cannot reuse it. Prefix2022/.0005 lies outside required OOF training prefixes. Missing .001 prefixes2015,2016,2017,2019=40 fits; missing .0005 prefixes2015,2016,2017,2018,2020,2021=60. AC2015..2021 x10 all reusable. Logical cells:290 REUSABLE,210 MISSING_AUXILIARY_FIT; do not confuse these with unique fit counts.
+
+REUSABLE means exact compatible COMPLETE registry artifact verified; MISSING_AUXILIARY_FIT means no exact semantic fit, including when a different lambda or expert generation exists. INCOMPATIBLE would flag a purported matching artifact whose identity fails; AMBIGUOUS would flag unresolved multiple identities. Neither was found. No exact AC coverage is missing; otherwise explicitly report MISSING_AUXILIARY_AC_OOF_COVERAGE and prohibit gate training.
+
+Audit checked registry completion and all receipt hashes for70 AC prefixes and50 final primary V3/50 final AC identities; expert config,48 features,environment,data manifest,seed,100 episodes,train bounds and scaler identity agree. AC preprocessing snapshots match across seeds for each prefix; reused V3 scaler values/schema/fit rows/index match the corresponding AC prefix after removing only run_id/fold labels. All Gen3 frozen file hashes still match; AC learner,training,accounting,environment,feature-scaler and seed code are unchanged from Phase5a556cb97b34f5145f3dd164dd45c943c13480b65. Registry verification, metadata/calendar/hash checks only: no training, metric calculation, gate fitting or new predictions.
+
+### Future namespace and mandatory pretraining gate
+
+New fits only under artifacts/upgrade_v1/gen4_residual_metagate/oof_experts/, immutable run directories and semantic-key locking. Each fit must record purpose=GEN4_OOF_CROSSFIT_ONLY,eligible_for_final_expert=NO,eligible_for_candidate_selection=NO,outer_fold/outer_folds aliases,prefix_train_start/end,prediction_block(s),lambda,seed,expert_method,Git SHA,data manifest/panel hashes,config hash,preprocessing/scaler hashes,checkpoint hash and COMPLETE registry receipt. Existing reusable fits stay in place, referenced read-only; never overwrite Gen3/Gen2/Phase5 checkpoints or edit their manifests. Newly trained clones use final epoch100 only; no best prefix/seed/lambda/checkpoint/history performance ranking. Preserve every completed artifact, including weak ones.
+
+Every future emitted OOF row must pass expert_training_end < prediction_date = decision_cutoff < execution_date <= outer_train_end, strictly < not <=. No train-period predictions may enter gate fitting. Gate training consumes only the7 causal market/risk fields,OOF DQN-V3 and AC proposals,and subsequent realized training-period returns required for the frozen objective. Outcomes are targets for that objective, never decision-time features.
+
+Before later gate training: (A) no missing required coverage cells in a versioned realized-coverage receipt linked to this immutable planning matrix; (B) every required source fit COMPLETE and registry verified; (C) strict inequality on every OOF row; (D) no duplicate semantic fit keys; (E) all final expert checkpoint hashes unchanged; (F) no Gen4 metric used for tuning; (G)2025 CLOSED/access0. All original software tests also remain mandatory. The planning CSV is evidence of today's missing coverage and must not be silently rewritten as completed.
+
+No change to alpha=.50+.10*tanh(b+theta^T*z),range[.40,.60],linear7-feature architecture,no expert history/relation/stateful alpha,no extra penalties,canonical net log-growth,optimizer,success criteria,folds,seeds or2025 policy. Auxiliary implementation is scientifically unblocked; actual auxiliary and gate training are NOT started or authorized by this documentation-only task.

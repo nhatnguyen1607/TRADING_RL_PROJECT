@@ -374,3 +374,19 @@ strategy_metric_access_count=0
 Documentation only:GEN4_RESIDUAL_METAGATE_DESIGN.md and blocked GEN4_RESIDUAL_METAGATE_PREREGISTRATION.md;D053 records the stop condition. Idea classification EXISTS_BUT_PARTIAL,with the requested prospective structural delta explicitly documented. No Gen4 implementation,synthetic training,development experiment,performance calculation or research manifest.50 primaryV3/50 AC/50 G0 identities verified;12580 existing G0 accounting rows reconciled;7-feature modeled causality checked on development data only. No software tests claimed:22+ tests are future pretraining requirements. Existing Gen3 prefix coverage cannot supply fold0 OOF under the unchanged chronology/no-retraining rule. Separate scientific/user resolution is needed; no new data split or expert is assumed.
 
 Starting HEAD31de1650b66c6d67c813b3537d23a67e57bbb1a8; the documentation commit containing this entry records the blocked design. Original research SHA40da5866d145765e2d21c0c2dbfde036a1bc9fff and frozen Gen3 experiment SHA984e2196b7d35d85faccdd9bbbeecf80aed0ebfc remain separate and unchanged. All future2020-2024 evidence is POST_DEVELOPMENT_EXPLORATORY_EVIDENCE. Only fallback HOLD_EXPOSURE_PERSISTENCE_RISK_STUDY,DEFERRED. No push.
+
+## Current Gen4 OOF amendment - 2026-09-22 (supersedes prior coverage block)
+
+GEN4_STATUS=PREREGISTRATION_AMENDED_OOF_PLAN_READY
+GEN4_VERDICT=GEN4_OOF_CROSSFIT_PLAN_READY
+GEN4_PREREGISTRATION_READY=YES_FOR_OOF_IMPLEMENTATION_PLAN
+GEN4_BLOCKER=NONE_FOR_AUXILIARY_IMPLEMENTATION_PLAN
+GEN4_EXPERIMENTS=NOT_STARTED
+GEN4_OOF_AUXILIARY_TRAINING=NOT_STARTED
+GEN4_RESEARCH_TRAINING_STARTED=NO
+GO_NO_GO_FOR_AUXILIARY_OOF_IMPLEMENTATION=GO
+GEN4_GATE_TRAINING=NO_GO_UNTIL_COVERAGE_AND_SOFTWARE_GATES_PASS
+FINAL_LOCKBOX_2025=CLOSED
+strategy_metric_access_count=0
+
+Idea classification EXISTS_BUT_PARTIAL: reuse chronological crossfitting with exact Gen3-primary auxiliary identity, not a new expert search. PRE_OUTCOME_PROTOCOL_COMPLETION authorized before any Gen4 outcome. Matrix500 rows/200 semantic fits: DQN130 required/30 reusable/100 missing; AC70/70/0. All final V3/AC hashes preserved; COMPLETE registry/config/scaler/code/calendar audit passed; no model/software training tests claimed. Seven-year schedule matches existing OOF provenance. Validation/test boundaries,5 folds,10 seeds,lambda mapping,gate/objective/success rules unchanged. Retrospective inherited-lambda limitation documented. Next: separately authorized auxiliary OOF implementation and software gate;100 missing fits remain future work. Planning matrix is not completed coverage. Original research SHA40da5866d145765e2d21c0c2dbfde036a1bc9fff unchanged. Starting HEAD35ee3b472f3a9c516ade31e31a9810a1103fdbcb; this entry's commit identifies the amendment. No push.
