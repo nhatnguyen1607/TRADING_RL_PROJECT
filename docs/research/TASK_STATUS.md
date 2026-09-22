@@ -335,3 +335,23 @@ Existing Gen3 method is EXISTS_AND_VERIFIED; execution infrastructure was EXISTS
 This commit records prelaunch state. After postcommit software PASS, the immutable experiment manifest and launch receipt in generation3_hold_dqn_v1 record exact execution SHA/start. COORDINATOR.json reports live stage/counts; TRAINING_COMPLETE.json certifies all100 fits; REPORT_REPRODUCIBILITY.json plus final receipts certify evaluation/report completion. These artifacts update runtime status without dirtying the frozen execution commit. Do not infer completion or scientific success from this authorization entry. No push.
 
 Precommit validation:107/107 PASS (95 existing +12 execution tests), synthetic dry run PASS,25 frozen method/document files unchanged. Postcommit validation remains mandatory before manifest freeze/start.
+
+## Current Gen3 post-development diagnosis - 2026-09-22
+
+GEN3_STATUS=DEVELOPMENT_COMPLETE_DIAGNOSTIC_COMPLETE_NO_CANDIDATE
+GEN3_PRIMARY_FITS=50/50
+GEN3_HOLD_ONLY_FITS=50/50
+GEN3_DEVELOPMENT_FOLDS=5/5
+GEN3_EXPERT_GATE=PASS
+GEN3_ENSEMBLE_GATE=FAIL
+GEN3_FINAL_VERDICT=NO_GEN3_CANDIDATE
+TECHNICAL_RERUNS=2
+RETRAINS_DUE_TO_PERFORMANCE=0
+DRAWDOWN_GATE_AUDIT=ESTIMAND_DIFFERENCE
+WOULD_GEN3_VERDICT_CHANGE=NO
+FINAL_LOCKBOX_2025=CLOSED
+strategy_metric_access_count=0
+
+Existing results and immutable registries verified, including100 complete fits,375 evaluation records plus50 AC streams and25 report hashes matching independently generated copies. Numerical audit recomputed ledger metrics and gate criteria without retraining, rerunning bootstrap, changing allocations or modifying outputs. Complete diagnostic:GEN3_POST_DEVELOPMENT_DIAGNOSTIC.md; decision D052. This supersedes the earlier prelaunch status, not the frozen research identity or verdict. Gen3 manifest355681f438bf346a3bbd112318e446e20a8f6f9d8b79dd9277e7182f2e4022ee stays tied to984e2196b7d35d85faccdd9bbbeecf80aed0ebfc; original paper SHA40da5866d145765e2d21c0c2dbfde036a1bc9fff unchanged.
+
+Method idea inventory:residual shrinkage gate EXISTS_BUT_PARTIAL (already proposed in Phase5 diagnosis; not implemented here). Primary bottleneck MULTIPLE_INTERACTING_LIMITATIONS; complementarity MIXED; seed dispersion INTERACTION_OF_FOLD_AND_SEED. Next possible step is separately authorized design/preregistration only for SHRINKAGE_RESIDUAL_METAGATE, with one fallback HOLD_EXPOSURE_PERSISTENCE_RISK_STUDY. No Gen4 training/implementation or lockbox opening authorized. All2020-2024 evidence remains exploratory/post-development. No push.
