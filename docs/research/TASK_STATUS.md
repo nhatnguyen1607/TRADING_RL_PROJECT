@@ -355,3 +355,22 @@ strategy_metric_access_count=0
 Existing results and immutable registries verified, including100 complete fits,375 evaluation records plus50 AC streams and25 report hashes matching independently generated copies. Numerical audit recomputed ledger metrics and gate criteria without retraining, rerunning bootstrap, changing allocations or modifying outputs. Complete diagnostic:GEN3_POST_DEVELOPMENT_DIAGNOSTIC.md; decision D052. This supersedes the earlier prelaunch status, not the frozen research identity or verdict. Gen3 manifest355681f438bf346a3bbd112318e446e20a8f6f9d8b79dd9277e7182f2e4022ee stays tied to984e2196b7d35d85faccdd9bbbeecf80aed0ebfc; original paper SHA40da5866d145765e2d21c0c2dbfde036a1bc9fff unchanged.
 
 Method idea inventory:residual shrinkage gate EXISTS_BUT_PARTIAL (already proposed in Phase5 diagnosis; not implemented here). Primary bottleneck MULTIPLE_INTERACTING_LIMITATIONS; complementarity MIXED; seed dispersion INTERACTION_OF_FOLD_AND_SEED. Next possible step is separately authorized design/preregistration only for SHRINKAGE_RESIDUAL_METAGATE, with one fallback HOLD_EXPOSURE_PERSISTENCE_RISK_STUDY. No Gen4 training/implementation or lockbox opening authorized. All2020-2024 evidence remains exploratory/post-development. No push.
+
+## Current Gen4 design/preregistration audit - 2026-09-22
+
+PHASE5_STATUS=COMPLETE_NO_CANDIDATE
+GEN2_STATUS=COMPLETE_NO_CANDIDATE
+GEN3_STATUS=COMPLETE_NO_CANDIDATE
+GEN4_STATUS=DESIGN_PREREGISTRATION
+GEN4_PREREGISTRATION_READY=NO
+GEN4_BLOCKER=OOF_EXPERT_COVERAGE_INCOMPATIBLE_WITH_FROZEN_EXPERT_ONLY_SCOPE
+GEN4_VERDICT=BLOCKED_OOF_EXPERT_COVERAGE
+GEN4_EXPERIMENTS=NOT_STARTED
+GEN4_RESEARCH_TRAINING_STARTED=NO
+GO_NO_GO_FOR_GEN4_IMPLEMENTATION=NO_GO
+FINAL_LOCKBOX_2025=CLOSED
+strategy_metric_access_count=0
+
+Documentation only:GEN4_RESIDUAL_METAGATE_DESIGN.md and blocked GEN4_RESIDUAL_METAGATE_PREREGISTRATION.md;D053 records the stop condition. Idea classification EXISTS_BUT_PARTIAL,with the requested prospective structural delta explicitly documented. No Gen4 implementation,synthetic training,development experiment,performance calculation or research manifest.50 primaryV3/50 AC/50 G0 identities verified;12580 existing G0 accounting rows reconciled;7-feature modeled causality checked on development data only. No software tests claimed:22+ tests are future pretraining requirements. Existing Gen3 prefix coverage cannot supply fold0 OOF under the unchanged chronology/no-retraining rule. Separate scientific/user resolution is needed; no new data split or expert is assumed.
+
+Starting HEAD31de1650b66c6d67c813b3537d23a67e57bbb1a8; the documentation commit containing this entry records the blocked design. Original research SHA40da5866d145765e2d21c0c2dbfde036a1bc9fff and frozen Gen3 experiment SHA984e2196b7d35d85faccdd9bbbeecf80aed0ebfc remain separate and unchanged. All future2020-2024 evidence is POST_DEVELOPMENT_EXPLORATORY_EVIDENCE. Only fallback HOLD_EXPOSURE_PERSISTENCE_RISK_STUDY,DEFERRED. No push.
