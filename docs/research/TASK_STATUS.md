@@ -401,3 +401,27 @@ FINAL_LOCKBOX_2025=CLOSED
 strategy_metric_access_count=0
 
 User authorized100 missing DQN-V3 auxiliary fits plus OOF materialization only.30 DQN/70 AC sources verified for reuse;500 logical/200 physical identities.131 precommit tests PASS; postcommit full regression,immutable execution manifest and closed-lockbox check required before launch. Dynamic execution status is COORDINATOR.json under artifacts/upgrade_v1/gen4_residual_metagate/oof_experts/; stdout/stderr in timestamped receipts. Completion requires all predictions,strict timestamps,500/500 coverage,unique completions and unchanged100 final hashes, then writes GEN4_OOF_COVERAGE_COMPLETION.md. No Gen4 performance,gate or push. Starting HEADcdf1d2ff1837a158d4a21463e7fb49c64bc5404b; this execution-only commit supplies the frozen code SHA. Original research identity unchanged.
+
+## Gen4 auxiliary coverage completed
+
+GEN4_STATUS=OOF_COVERAGE_COMPLETE_GATE_NOT_IMPLEMENTED
+GEN4_OOF_AUXILIARY_TRAINING=COMPLETE
+GEN4_GATE_IMPLEMENTATION=NOT_STARTED
+GEN4_GATE_TRAINING=NOT_STARTED
+FINAL_LOCKBOX_2025=CLOSED
+strategy_metric_access_count=0
+
+See GEN4_OOF_COVERAGE_COMPLETION.md and the immutable coverage receipt. Execution SHA=024e52c489112f995d772f0ec4ed7e0bbad36237. No push.
+
+## Current Gen4 anchored gate software status - 2026-09-23
+
+GEN4_STATUS=IMPLEMENTATION_READY_FOR_TRAINING
+GEN4_OOF_AUXILIARY_TRAINING=COMPLETE
+GEN4_GATE_IMPLEMENTATION=SOFTWARE_VALIDATED
+GEN4_GATE_TRAINING=NOT_STARTED
+GEN4_RESEARCH_TRAINING_STARTED=NO
+GEN4_REAL_PERFORMANCE_ACCESSED=NO
+FINAL_LOCKBOX_2025=CLOSED
+strategy_metric_access_count=0
+
+EXISTS_BUT_PARTIAL extended to the exact preregistered stateless affine residual gate,OOF assembly,causal scaler,pure canonical objective,deterministic fitting and future reporting/gates.183 tests PASS; synthetic only for fitting/performance. Actual500/500 logical OOF/200 fits and100 final expert hashes verified;no in-sample rows. Equation,features,bounds,optimizer,folds,seeds,success criteria unchanged. GATE_STOCHASTICITY=DETERMINISTIC_SINGLE_FIT per expert stream;50 fold/seed fits remain planned. Audit:GEN4_RESIDUAL_METAGATE_IMPLEMENTATION_AUDIT.md. Starting HEAD024e52c489112f995d772f0ec4ed7e0bbad36237 remains OOF execution identity; this implementation commit is separate. Original research SHA40da5866d145765e2d21c0c2dbfde036a1bc9fff unchanged. GO for separately authorized research execution preparation; no research training started and no push.
