@@ -390,3 +390,14 @@ FINAL_LOCKBOX_2025=CLOSED
 strategy_metric_access_count=0
 
 Idea classification EXISTS_BUT_PARTIAL: reuse chronological crossfitting with exact Gen3-primary auxiliary identity, not a new expert search. PRE_OUTCOME_PROTOCOL_COMPLETION authorized before any Gen4 outcome. Matrix500 rows/200 semantic fits: DQN130 required/30 reusable/100 missing; AC70/70/0. All final V3/AC hashes preserved; COMPLETE registry/config/scaler/code/calendar audit passed; no model/software training tests claimed. Seven-year schedule matches existing OOF provenance. Validation/test boundaries,5 folds,10 seeds,lambda mapping,gate/objective/success rules unchanged. Retrospective inherited-lambda limitation documented. Next: separately authorized auxiliary OOF implementation and software gate;100 missing fits remain future work. Planning matrix is not completed coverage. Original research SHA40da5866d145765e2d21c0c2dbfde036a1bc9fff unchanged. Starting HEAD35ee3b472f3a9c516ade31e31a9810a1103fdbcb; this entry's commit identifies the amendment. No push.
+
+## Current Gen4 auxiliary execution authorization - 2026-09-23
+
+GEN4_STATUS=OOF_EXECUTION_INFRASTRUCTURE_PENDING_POSTCOMMIT_GATE
+GEN4_OOF_AUXILIARY_TRAINING=NOT_STARTED_AT_COMMIT
+GEN4_GATE_IMPLEMENTATION=NOT_STARTED
+GEN4_GATE_TRAINING=NOT_STARTED
+FINAL_LOCKBOX_2025=CLOSED
+strategy_metric_access_count=0
+
+User authorized100 missing DQN-V3 auxiliary fits plus OOF materialization only.30 DQN/70 AC sources verified for reuse;500 logical/200 physical identities.131 precommit tests PASS; postcommit full regression,immutable execution manifest and closed-lockbox check required before launch. Dynamic execution status is COORDINATOR.json under artifacts/upgrade_v1/gen4_residual_metagate/oof_experts/; stdout/stderr in timestamped receipts. Completion requires all predictions,strict timestamps,500/500 coverage,unique completions and unchanged100 final hashes, then writes GEN4_OOF_COVERAGE_COMPLETION.md. No Gen4 performance,gate or push. Starting HEADcdf1d2ff1837a158d4a21463e7fb49c64bc5404b; this execution-only commit supplies the frozen code SHA. Original research identity unchanged.
