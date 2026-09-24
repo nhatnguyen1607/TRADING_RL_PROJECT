@@ -22,8 +22,21 @@ IMPLEMENTATION_SHA='ba41b917c21f584dac3f30cb68b101f432af5984'
 METHOD_FILES=['training/v1/gen4_metagate.py','training/v1/gen4_reporting.py','tests/v1/test_gen4_metagate.py','docs/research/GEN4_RESIDUAL_METAGATE_PREREGISTRATION.md','docs/research/GEN4_RESIDUAL_METAGATE_DESIGN.md','docs/research/GEN4_RESIDUAL_METAGATE_IMPLEMENTATION_AUDIT.md']
 read=o.read
 file_lock=o.file_lock
+STEP_RECEIPT='STEP1.json'
+PATCH_FILES=('training/v1/gen4_execution.py','tests/v1/test_gen4_execution.py')
+
+
+def same_identity(meta,model,config,fold,seed,m):
+    allowed=m.get('technical_code_lineage',[m['git_sha']])
+    if meta['git_sha'] not in allowed:raise ValueError('Unapproved execution code lineage')
+    o.prior.same_identity(dict(meta,git_sha=m['git_sha']),model,config,fold,seed,m)
+
+
+class _ExecutionPrior:
+    def __getattr__(self,name):return same_identity if name=='same_identity' else getattr(o.prior,name)
+
 # Bind the tested registry functions to a new namespace; never mutate OOF globals.
-_registry=dict(o.begin.__globals__,ROOT=ROOT,PURPOSE='GEN4_RESEARCH_GATE_ONLY')
+_registry=dict(o.begin.__globals__,ROOT=ROOT,PURPOSE='GEN4_RESEARCH_GATE_ONLY',prior=_ExecutionPrior())
 for _name in ('isolated','complete','begin','fail'):
     _fn=getattr(o,_name);_registry[_name]=FunctionType(_fn.__code__,_registry,_name,_fn.__defaults__)
 complete=_registry['complete'];begin=_registry['begin'];fail=_registry['fail']
@@ -90,12 +103,23 @@ def freeze():
 def frozen():
     m=read(MANIFEST)
     if sha256(MANIFEST)!=MANIFEST.with_suffix('.sha256').read_text().strip():raise ValueError('Training manifest changed')
-    if o.prior.git('rev-parse','HEAD')!=m['git_sha'] or o.prior.git('status','--porcelain'):raise ValueError('Exact clean research code required')
+    head=o.prior.git('rev-parse','HEAD')
+    if o.prior.git('status','--porcelain'):raise ValueError('Exact clean research code required')
+    overrides={}
+    if head!=m['git_sha']:
+        patch_path=ROOT/'WINDOWS_RECEIPT_EXECUTION_PATCH.json';patch=read(patch_path)
+        if patch['reason']!='WINDOWS_MAX_PATH_PROGRESS_RECEIPT' or patch['training_manifest_sha']!=sha256(MANIFEST):raise ValueError('Unapproved technical patch')
+        if patch['original_code_sha']!=m['git_sha'] or patch['execution_code_sha']!=head or o.prior.git('rev-parse','HEAD^')!=m['git_sha']:raise ValueError('Wrong technical code lineage')
+        if set(patch['files'])!=set(PATCH_FILES):raise ValueError('Technical patch scope changed')
+        for name,record in patch['files'].items():
+            if record['original_sha256']!=m['frozen_files'][name] or record['patched_sha256']!=sha256(name):raise ValueError('Technical patch hash mismatch')
+            overrides[name]=record['patched_sha256']
+        m=dict(m,original_code_sha=m['git_sha'],git_sha=head,technical_code_lineage=[m['git_sha'],head],technical_patch_sha=sha256(patch_path))
     if o.prior.git('branch','--show-current')!='research/adaptive-meta-upgrade-v1':raise ValueError('Wrong branch')
     if o.runtime_versions()!=m['runtime_versions']:raise ValueError('Runtime changed')
     if sha256(o.MANIFEST)!=m['OOF_manifest_sha'] or sha256(o.ROOT/'receipts/OOF_COVERAGE_COMPLETE.json')!=m['OOF_receipt_sha']:raise ValueError('OOF identity changed')
     for p,h in m['frozen_files'].items():
-        if sha256(p)!=h:raise ValueError('Frozen file changed: '+p)
+        if sha256(p)!=overrides.get(p,h):raise ValueError('Frozen file changed: '+p)
     if m['FINAL_LOCKBOX_2025']!='CLOSED' or m['strategy_metric_access_count']!=0:raise ValueError('Lockbox violation')
     return m
 
@@ -110,7 +134,7 @@ def fit_key(k,seed,m):return 'fit_'+digest(identity(k,seed,m))
 
 def fit_path(k,seed,m):
     p=complete(ROOT/fit_key(k,seed,m))
-    if p is not None:o.prior.same_identity(RunRegistry.verify(p),'GEN4_GATE',identity(k,seed,m),m['folds'][k],seed,m)
+    if p is not None:same_identity(RunRegistry.verify(p),'GEN4_GATE',identity(k,seed,m),m['folds'][k],seed,m)
     return p
 
 
@@ -128,7 +152,7 @@ def operational_progress(k,seed,run):
     def observed(optimizer,args,kwargs):
         nonlocal count
         count+=1
-        if count==1:run.write_json('FIRST_OPTIMIZER_STEP.json',dict(fold=k,expert_seed=seed,epoch=1,PERFORMANCE_SUMMARY_ACCESSED_DURING_FIT='NO'))
+        if count==1:run.write_json(STEP_RECEIPT,dict(fold=k,expert_seed=seed,epoch=1,PERFORMANCE_SUMMARY_ACCESSED_DURING_FIT='NO'))
         if count==1 or count%5==0:print(f'gate fold={k} expert_seed={seed} epoch={count}/20 elapsed={time.monotonic()-started:.1f}s',flush=True)
     handle=register_optimizer_step_post_hook(observed)
     try:yield
@@ -194,4 +218,4 @@ def test_path(k,seed,m):
     if fit is None:raise ValueError('Missing gate fit')
     cfg=dict(identity(k,seed,m),stage='DEVELOPMENT_TEST',gate_checkpoint_hash=sha256(fit/'gate.pt'));p=complete(ROOT/('test_'+digest(cfg)))
     if p is None:raise ValueError('Missing development evaluation')
-    o.prior.same_identity(RunRegistry.verify(p),'GEN4_TEST',cfg,m['folds'][k],seed,m);return p
+    same_identity(RunRegistry.verify(p),'GEN4_TEST',cfg,m['folds'][k],seed,m);return p

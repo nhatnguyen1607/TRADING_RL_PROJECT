@@ -436,3 +436,15 @@ FINAL_LOCKBOX_2025=CLOSED
 strategy_metric_access_count=0
 
 EXISTS_BUT_PARTIAL orchestration only. Frozen method remains ba41b917c21f584dac3f30cb68b101f432af5984; original research SHA40da5866d145765e2d21c0c2dbfde036a1bc9fff unchanged. Precommit199 tests PASS. Require full software gate after this commit,500/500 OOF/final-source verification and immutable training manifest before actual fitting. Dynamic status: artifacts/upgrade_v1/gen4_residual_metagate/generation4_anchored_residual_v1/COORDINATOR.json; timestamped logs under receipts. All50 fits before automatic evaluation/report; no expert retraining,method change,2025 access or push. See GEN4_RESEARCH_EXECUTION_AUDIT.md. Completion must preserve negative results and POST_DEVELOPMENT_EXPLORATORY_EVIDENCE labeling.
+
+## Gen4 execution-only technical recovery - 2026-09-24
+
+GEN4_STATUS=WINDOWS_RECEIPT_REPAIR_PENDING_POSTCOMMIT_GATE
+GEN4_GATE_FITS_COMPLETE=0
+GEN4_FAILED_ATTEMPTS_PRESERVED=20
+GEN4_RESEARCH_OPTIMIZER_STARTED=YES_FIRST_STEP_BEFORE_RECEIPT_FAILURE
+GEN4_PERFORMANCE_SUMMARY_ACCESSED=NO
+FINAL_LOCKBOX_2025=CLOSED
+strategy_metric_access_count=0
+
+Frozen manifest remains389c50e48a4ebd34dc0d219c0bb6c6cfffbf237604d49f065a1278d2a8473444. Minimal filename/technical-lineage repair, no method amendment. Original research40da5866d145765e2d21c0c2dbfde036a1bc9fff unchanged. Runtime uses actual patch commit SHA with explicit original-code lineage. After postcommit full tests and immutable patch receipt, resume same50 semantic fits from D:/trading_rl_project with one coordinator/four workers. All failed attempts preserved; technical reruns counted,performance retrains0. See GEN4_WINDOWS_EXECUTION_RECOVERY.md and timestamped receipts. No push.

@@ -70,7 +70,7 @@ class ExecutionTests(unittest.TestCase):
             path=Path(ex.train(0,42));h=ex.sha256(path/'gate.pt');self.assertEqual(RunRegistry.verify(path)['status'],'COMPLETE')
             self.assertEqual(ex.train(0,42),str(path));self.assertEqual(ex.sha256(path/'gate.pt'),h)
             ck=torch.load(path/'gate.pt',weights_only=True);self.assertEqual(ck['expert_seed'],42)
-            self.assertTrue((path/'FIRST_OPTIMIZER_STEP.json').exists());self.assertEqual(len(ex.read(path/'history.json')),20)
+            self.assertTrue((path/ex.STEP_RECEIPT).exists());self.assertEqual(len(ex.read(path/'history.json')),20)
             self.assertEqual(g.ContextScaler.load(path/'scaler.json').snapshot['feature_names'],list(g.FEATURES))
 
     def test_interrupted_gate_preserved_identical_retry(self):
@@ -135,6 +135,44 @@ class ExecutionTests(unittest.TestCase):
             self.assertEqual(saved.net_return.tolist(),expected.net_return.tolist())
             self.assertTrue((saved.alpha_DQN==.5).all())
             self.assertEqual(ex.evaluate(0,42),str(path))
+
+    def test_short_receipt_respects_windows_path_and_registry_guard(self):
+        from training.v1.registry import RunRegistry
+        with tempfile.TemporaryDirectory() as tmp:
+            prefix=Path(tmp)
+            runpath=prefix/('x'*(239-len(str(prefix))-1))
+            runpath.mkdir()
+            run=object.__new__(RunRegistry);run.path=runpath
+            self.assertGreater(len(str(runpath/'FIRST_OPTIMIZER_STEP.json')),260)
+            self.assertLess(len(str(runpath/ex.STEP_RECEIPT)),260)
+            with patch('sys.stdout',new=io.StringIO()),ex.operational_progress(0,137,run):
+                v=torch.nn.Parameter(torch.tensor(1.));opt=torch.optim.Adam([v]);v.square().backward();opt.step()
+            self.assertEqual(ex.read(runpath/ex.STEP_RECEIPT)['epoch'],1)
+
+    def test_execution_patch_lineage_preserves_semantic_checks(self):
+        _,f,m=self.fixture();m['technical_code_lineage']=['b'*40,m['git_sha']]
+        cfg={'frozen':True};meta=dict(model='GEN4_GATE',config=cfg,fold=f,seed=42,dataset_manifest_hash=m['dataset_manifest_hash'],git_sha='b'*40)
+        ex.same_identity(meta,'GEN4_GATE',cfg,f,42,m)
+        for change in ({'git_sha':'d'*40},{'seed':7},{'config':{'frozen':False}}):
+            with self.assertRaises(ValueError):ex.same_identity(dict(meta,**change),'GEN4_GATE',cfg,f,42,m)
+
+    def test_patch_receipt_cannot_override_method_or_manifest(self):
+        with tempfile.TemporaryDirectory() as tmp,ExitStack() as stack:
+            root=Path(tmp);manifest=root/'manifest.json';manifest.with_suffix('.sha256').write_text('manifest-hash')
+            old='b'*40;new='c'*40
+            files={name:'old-'+name for name in ex.PATCH_FILES};files['method.py']='immutable'
+            m=dict(git_sha=old,frozen_files=files,runtime_versions={},OOF_manifest_sha='oof',OOF_receipt_sha='receipt',FINAL_LOCKBOX_2025='CLOSED',strategy_metric_access_count=0)
+            evidence=dict(reason='WINDOWS_MAX_PATH_PROGRESS_RECEIPT',training_manifest_sha='manifest-hash',original_code_sha=old,execution_code_sha=new,files={name:dict(original_sha256=files[name],patched_sha256='new-'+name) for name in ex.PATCH_FILES})
+            hashes={str(manifest):'manifest-hash',str(ex.o.MANIFEST):'oof',str(ex.o.ROOT/'receipts/OOF_COVERAGE_COMPLETE.json'):'receipt','method.py':'immutable',**{name:'new-'+name for name in ex.PATCH_FILES}}
+            def git(*args):return {('rev-parse','HEAD'):new,('rev-parse','HEAD^'):old,('status','--porcelain'):'',('branch','--show-current'):'research/adaptive-meta-upgrade-v1'}[args]
+            for mock in (patch.object(ex,'ROOT',root),patch.object(ex,'MANIFEST',manifest),patch.object(ex,'read',side_effect=lambda p:m if Path(p)==manifest else evidence),patch.object(ex,'sha256',side_effect=lambda p:hashes.get(str(p),'patch-hash')),patch.object(ex.o.prior,'git',side_effect=git),patch.object(ex.o,'runtime_versions',return_value={})):stack.enter_context(mock)
+            result=ex.frozen();self.assertEqual(result['git_sha'],new);self.assertEqual(m['git_sha'],old)
+            evidence['files']['method.py']=dict(original_sha256='immutable',patched_sha256='changed')
+            with self.assertRaisesRegex(ValueError,'scope'):ex.frozen()
+            del evidence['files']['method.py'];hashes['method.py']='changed'
+            with self.assertRaisesRegex(ValueError,'Frozen file'):ex.frozen()
+            hashes['method.py']='immutable';hashes[str(manifest)]='changed'
+            with self.assertRaisesRegex(ValueError,'manifest changed'):ex.frozen()
 
     def test_full_synthetic_report_build_and_repeat(self):
         fixture=gate_fixtures.ResidualTests()
