@@ -247,7 +247,7 @@ Phase0 exit was GO_FOR_REPO_CAPABILITY_AUDIT; Phase1 audit is now recorded above
 | Explicit cash | EXISTS_BUT_PARTIAL | Cash template0/mixture; no independent coordinate | NO_NEW_CASH_COORDINATE_IN_V1 |
 | Enhanced friction scenarios | NEW_AND_JUSTIFIED | Proportional costs only | Add labeled spread/slippage scenarios later |
 
-## Phase 5 execution repair — 2026-09-12
+## Phase 5 execution repair â€” 2026-09-12
 
 State remains ADAPTIVE_META_READY; development evidence is incomplete. Shared prediction materialization now precedes downstream parallel jobs, resolving the audited concurrency race without changing research configuration. Eight focused tests pass. All 160 expert fits and 85 fold-0 tests verify; fold-1 G2-G5 selections and source artifacts remain frozen. See D042 and concurrency_repair_20260912_audit.json for preservation hashes. Resume development/report only, no expert retraining. Final lockbox remains closed.
 
@@ -425,3 +425,14 @@ FINAL_LOCKBOX_2025=CLOSED
 strategy_metric_access_count=0
 
 EXISTS_BUT_PARTIAL extended to the exact preregistered stateless affine residual gate,OOF assembly,causal scaler,pure canonical objective,deterministic fitting and future reporting/gates.183 tests PASS; synthetic only for fitting/performance. Actual500/500 logical OOF/200 fits and100 final expert hashes verified;no in-sample rows. Equation,features,bounds,optimizer,folds,seeds,success criteria unchanged. GATE_STOCHASTICITY=DETERMINISTIC_SINGLE_FIT per expert stream;50 fold/seed fits remain planned. Audit:GEN4_RESIDUAL_METAGATE_IMPLEMENTATION_AUDIT.md. Starting HEAD024e52c489112f995d772f0ec4ed7e0bbad36237 remains OOF execution identity; this implementation commit is separate. Original research SHA40da5866d145765e2d21c0c2dbfde036a1bc9fff unchanged. GO for separately authorized research execution preparation; no research training started and no push.
+
+## Current Gen4 research execution authorization - 2026-09-24
+
+GEN4_STATUS=EXECUTION_INFRASTRUCTURE_PENDING_POSTCOMMIT_GATE
+GEN4_GATE_TRAINING=NOT_STARTED_AT_COMMIT
+GEN4_EXPECTED_GATE_FITS=50
+GEN4_REAL_PERFORMANCE_ACCESSED=NO
+FINAL_LOCKBOX_2025=CLOSED
+strategy_metric_access_count=0
+
+EXISTS_BUT_PARTIAL orchestration only. Frozen method remains ba41b917c21f584dac3f30cb68b101f432af5984; original research SHA40da5866d145765e2d21c0c2dbfde036a1bc9fff unchanged. Precommit199 tests PASS. Require full software gate after this commit,500/500 OOF/final-source verification and immutable training manifest before actual fitting. Dynamic status: artifacts/upgrade_v1/gen4_residual_metagate/generation4_anchored_residual_v1/COORDINATOR.json; timestamped logs under receipts. All50 fits before automatic evaluation/report; no expert retraining,method change,2025 access or push. See GEN4_RESEARCH_EXECUTION_AUDIT.md. Completion must preserve negative results and POST_DEVELOPMENT_EXPLORATORY_EVIDENCE labeling.
