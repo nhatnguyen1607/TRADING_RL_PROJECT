@@ -1,5 +1,24 @@
 # DECISION_LOG.md
 
+## D060 — Prospective core-panel repair authorized (2026-09-30)
+Status: `PREREGISTERED_IMPLEMENTATION_PENDING_EXECUTION_GATE`
+
+User explicitly authorizes complete repairs and feasible experiments with excluded
+unverified features under a new name. CORE48_REPAIR_20260929 uses authentic frozen
+raw Yahoo SPY/SH/TLT, 48 technical features, published daily availability assumptions,
+train-only scaling, train through 2019, validation through 2021-07-27, and the known
+360-session exploratory window. No options, VIX or macro substitute is fabricated.
+Architecture/agents/accounting/bootstrap are reused; the orchestration and causal
+SAC/PPO adapter plus chunk-invariant options builder are isolated from old code.
+
+Five seeds 11/22/33/44/55, fresh DQN/online-TD AC/SAC, 20 complete episodes selected
+by validation Sharpe; identical core constraints, no teacher; all 15 checkpoints
+locked before test. This resource-bounded design is not a convergence claim or a
+reproduction of historical 100/120-episode fits. One-epoch TRAIN-only pilot measures
+runtime without changing the design. Fixed/adaptive core portfolios cannot be
+called Meta+Options. Options observations without verified availability fail closed.
+No 2025 access, external push, historical rewrite or performance-driven rerun.
+
 ## D059 — Historical manuscript audit; preserve evidentiary boundaries (2026-09-29)
 Status: `DECIDED_WITH_RETRAIN_BLOCKERS`
 

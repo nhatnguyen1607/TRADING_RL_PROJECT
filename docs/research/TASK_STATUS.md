@@ -1,5 +1,27 @@
 # TASK_STATUS.md
 
+## Prospective manuscript repair — implementation gate (2026-09-30)
+
+REPAIR_BRANCH=repair/prospective-paper-pipeline-20260929
+REPAIR_START_SHA=859ea40b5e37bfc845617bdb766eb7a2b2fbc9e7
+REPAIR_PROTOCOL=CORE48_REPAIR_20260929
+REPAIR_STAGE=IMPLEMENTED_PENDING_COMMITTED_SOFTWARE_GATE
+RESEARCH_TRAINING=NOT_STARTED_AT_IMPLEMENTATION_COMMIT
+FINAL_LOCKBOX_2025=CLOSED
+
+Explicit user authorization expands the prior audit into repaired prospective
+experiments. See PROSPECTIVE_REPAIR_PROTOCOL.md for classifications and frozen
+20-episode five-seed design; PROSPECTIVE_REPAIR_RERUN.ps1 for phase commands.
+Source/data adapters and new orchestration are isolated in training/repair;
+historical code/config/results and all 373 matched paths remain immutable.
+Precommit 34 tests passed; after the stricter release-evidence check, its targeted
+test passed. Full same-SHA postcommit gate is mandatory before real fits.
+Options builder corrected in a new module, not the old script. Actual options
+receipt/short-interest provenance remains UNKNOWN, so CORE48 excludes them.
+Fresh DQN/AC_TD/SAC fits and five same-seed fixed/adaptive core pairs are authorized
+only after that gate. Actual completion and test-opening receipts will be in
+artifacts/prospective_repair/core48_20260930. Historical Table 2 is never replaced.
+
 ## Manuscript audit — 2026-09-29 (separate branch)
 
 MANUSCRIPT_AUDIT_STATUS=PARTIAL_RETRAIN_BLOCKED
