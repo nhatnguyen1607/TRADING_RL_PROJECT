@@ -1,0 +1,13 @@
+{
+  "source": "data\\v1_external_raw\\phase4_2015_2025_attempt2\\yahoo\\SPY\\response.json",
+  "sha256": "223e9cb8c6b0a249a7d0f02614ff040c14cf98672e3629fd7cf33e762d77a780",
+  "receipt": "data\\v1_external_raw\\phase4_2015_2025_attempt2\\yahoo\\SPY\\receipt.json",
+  "receipt_sha256": "9823b25f354aa4da026e39dbcf63a7a5d2405512cdb541b7d3e4df91810332b1",
+  "dates_only": true,
+  "calendar": "OBSERVED_SPY_YAHOO_SESSIONS_NOT_EXCHANGE_OFFICIAL_CALENDAR",
+  "test_sessions": 360,
+  "start": "2021-07-28 00:00:00",
+  "end": "2022-12-29 00:00:00",
+  "historical_prices_replaced": false,
+  "lockbox_strategy_access": false
+}

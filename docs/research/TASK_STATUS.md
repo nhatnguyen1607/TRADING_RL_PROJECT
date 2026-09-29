@@ -1,5 +1,37 @@
 # TASK_STATUS.md
 
+## Manuscript audit — 2026-09-29 (separate branch)
+
+MANUSCRIPT_AUDIT_STATUS=PARTIAL_RETRAIN_BLOCKED
+MANUSCRIPT_AUDIT_BRANCH=audit/manuscript-reproducibility-20260929
+AUDIT_START_SHA=9d0b7fa3de3c6a315cba2fef351f272af29eeeb8
+AUDIT_IMPLEMENTATION_AND_TIMING_SHA=347bf85a473dd95a62c82618eb4313de3dc2701e
+ORIGINAL_RESEARCH_HEAD_SHA=40da5866d145765e2d21c0c2dbfde036a1bc9fff
+FINAL_LOCKBOX_2025=CLOSED
+
+This entry concerns the historical manuscript only; it does not change Gen4's
+runtime status or advance the research state. Scope/classification:
+MANUSCRIPT_AUDIT_SCOPE.md. Results: manuscript_audit_20260929/REPORT.md and ADDENDUM.md.
+Five surviving primary logs verify 360 identical observed SPY-session dates,
+2021-07-28..2022-12-29; SAC report only. 373/375 historical hashes match; two
+pre-existing governance differences documented. All inventoried paths remained
+unchanged during the audit; this closing governance update is intentional.
+
+21/21 tests PASS, including three legacy portfolio replays, causal features/actions,
+availability, accounting and probes reproducing known scaler/backfill defects.
+Config/feature/template/lineage/leakage/checksum exports and paired historical
+moving-block diagnostic complete. Sharpe delta ~.00922 with 95% CI [-.19250,.20349]
+(20-session blocks, 2000 replicates, seed 11; equity-consistent historical diagnostic,
+not new multiseed evidence). No superiority claim.
+
+Two TRAIN-only engineering fits (seed 11, one DQN/AC episode, 916 steps each) provide
+runtime receipts and checkpoints. They are not paper seeds. No historical models
+or configs changed. Requested 30 model/seed results remain BLOCKED_NOT_RUN:
+options receipt/release/vintage and original run/scaler/panel/checkpoint identity
+missing; validation-only historical selection unrecovered. No existing Gen1–4
+result substituted. Completion SHA is the commit containing this entry/report.
+No push; no full historical retraining or manuscript DOCX overwrite.
+
 ## Current research state
 
 State: `ADAPTIVE_META_READY`

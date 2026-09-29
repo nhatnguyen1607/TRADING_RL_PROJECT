@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:\\Users\\ADMIN\\anaconda3\\python.exe",
+    "-m",
+    "unittest",
+    "tests.v1.test_manuscript_audit",
+    "tests.v1.test_core",
+    "tests.v1.test_legacy",
+    "tests.v1.test_registry_stats",
+    "-v"
+  ],
+  "exit_code": 0,
+  "stdout": "artifacts\\manuscript_audit_20260929_run2\\tests.stdout.txt",
+  "stderr": "artifacts\\manuscript_audit_20260929_run2\\tests.stderr.txt",
+  "stdout_sha256": "eb99c4fab6de59fc3db8fe76fc399b05dd6a2ac320ab05bdb2f36055c50ecee1",
+  "stderr_sha256": "1f5dc828695b025016e597d54ff124714972b0f759223541a5a17bcaca8babcb"
+}

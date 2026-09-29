@@ -1,0 +1,10 @@
+{
+  "packages": {
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "torch": "2.9.1",
+    "scikit-learn": "1.6.1",
+    "pyarrow": "19.0.0"
+  },
+  "label": "AUDIT_RUNTIME_NOT_HISTORICAL_ENVIRONMENT"
+}

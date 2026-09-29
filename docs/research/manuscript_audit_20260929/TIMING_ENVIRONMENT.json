@@ -1,0 +1,32 @@
+{
+  "rows": [
+    {
+      "model": "DQN",
+      "seed": 11,
+      "episodes": 1,
+      "elapsed_seconds": 10.415528300000005,
+      "steps": 916,
+      "artifact": "artifacts\\manuscript_audit_20260929_run2\\timing_pilot\\expert_streams\\DQN_prefix2018_seed11\\DQN__v1_causal__fold2018__seed11__20260929T133245861556Z_efd36fd2",
+      "scope": "ENGINEERING_ONLY_NEW_PANEL_NO_OPTIONS_NO_TEST",
+      "extrapolated_100_epochs_seconds": 1041.5528300000005
+    },
+    {
+      "model": "AC",
+      "seed": 11,
+      "episodes": 1,
+      "elapsed_seconds": 10.84960250000222,
+      "steps": 916,
+      "artifact": "artifacts\\manuscript_audit_20260929_run2\\timing_pilot\\expert_streams\\AC_prefix2018_seed11\\AC__v1_causal__fold2018__seed11__20260929T133256469343Z_ea68beee",
+      "scope": "ENGINEERING_ONLY_NEW_PANEL_NO_OPTIONS_NO_TEST",
+      "extrapolated_100_epochs_seconds": 1084.960250000222
+    }
+  ],
+  "wall_seconds": 21.79347770000095,
+  "torch_version": "2.9.1+cpu",
+  "threads": 1,
+  "cuda_available": false,
+  "full_six_model_seed_estimate": "UNKNOWN: historical options/PPO/SAC pipeline not causally locked",
+  "historical_hardware": "UNKNOWN",
+  "current_machine": "Windows-11-10.0.22631-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel"
+}

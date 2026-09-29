@@ -1,0 +1,17 @@
+branch,action_index,raw_vector,capped_before_hedge_smoothing,evidence
+DQN,0,"[0, 0, 0]","[0, 0, 0]",envs/trading_env.py:346
+DQN,1,"[0.7, 0, 0]","[0.7, 0.0, 0.0]",envs/trading_env.py:346
+DQN,2,"[0, 0.7, 0]","[0.0, 0.7, 0.0]",envs/trading_env.py:346
+DQN,3,"[0, 0, 0.7]","[0.0, 0.0, 0.7]",envs/trading_env.py:346
+DQN,4,"[0.45, 0, 0.25]","[0.45, 0.0, 0.25]",envs/trading_env.py:346
+DQN,5,"[0.2, 0.25, 0.25]","[0.2, 0.25, 0.25]",envs/trading_env.py:346
+DQN,6,"[0, 0.4, 0.3]","[0.0, 0.4, 0.3]",envs/trading_env.py:346
+DQN,7,"[0.3, 0.2, 0.2]","[0.3, 0.2, 0.2]",envs/trading_env.py:346
+AC,0,"[0, 0, 0]","[0, 0, 0]",envs/trading_env.py:346
+AC,1,"[0.6, 0, 0]","[0.6, 0.0, 0.0]",envs/trading_env.py:346
+AC,2,"[0, 0.6, 0]","[0.0, 0.6, 0.0]",envs/trading_env.py:346
+AC,3,"[0, 0, 0.6]","[0.0, 0.0, 0.6]",envs/trading_env.py:346
+AC,4,"[0.45, 0, 0.25]","[0.38571428571428573, 0.0, 0.2142857142857143]",envs/trading_env.py:346
+AC,5,"[0.2, 0.25, 0.25]","[0.17142857142857146, 0.2142857142857143, 0.2142857142857143]",envs/trading_env.py:346
+AC,6,"[0, 0.4, 0.3]","[0.0, 0.3428571428571429, 0.2571428571428572]",envs/trading_env.py:346
+AC,7,"[0.3, 0.2, 0.2]","[0.2571428571428572, 0.17142857142857146, 0.17142857142857146]",envs/trading_env.py:346

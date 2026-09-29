@@ -1,5 +1,31 @@
 # DECISION_LOG.md
 
+## D059 — Historical manuscript audit; preserve evidentiary boundaries (2026-09-29)
+Status: `DECIDED_WITH_RETRAIN_BLOCKERS`
+
+Under the user's explicit audit request, a separate branch rechecks the supplied
+DOCX against frozen artifacts. Reuse existing replay, causal adapter and paired
+bootstrap infrastructure; add per-field/feature exports and six targeted source
+and future-perturbation probes. See MANUSCRIPT_AUDIT_SCOPE.md and
+manuscript_audit_20260929/REPORT.md plus ADDENDUM.md.
+
+Five retained logs share 360 observed SPY sessions; SAC lineage cannot be completed.
+Source/config dimensions are 54/62 plus 4 account fields. Selected AC uses categorical
+template selection; manuscript convex-mixture language must change. Historical
+validation-scaler contamination, fallback future fill and holdout-informed selection
+remain limitations, not repaired history. Outer beta matches explicit .15 report
+override; CLI default .40 is not the historical selected value.
+
+Options delivery and short-interest publication/vintage remain unverified even
+though raw SPY quote clocks match America/New_York. An arbitrary one-day lag cannot
+establish causality. Do not launch or label five-seed Table 2 as completed without
+causal inputs and validation-only locks. Thirty requested records are UNKNOWN.
+Two seed 11 TRAIN-only timing fits use the existing V1 adapter and must never be
+mixed with historical Table 2. Historical paired diagnostics are conditional and
+do not resolve seed uncertainty or post-selection bias. User authorization for
+training exists; the stop is an input/protocol evidence blocker, not a permission gate.
+Original SHA 40da5866d145765e2d21c0c2dbfde036a1bc9fff remains unchanged; 2025 stays closed.
+
 This file records durable research decisions so future agents do not repeatedly “rediscover” rejected or already-tested ideas.
 
 ## Status vocabulary

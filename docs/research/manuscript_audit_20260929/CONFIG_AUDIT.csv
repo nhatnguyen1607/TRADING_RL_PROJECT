@@ -1,0 +1,126 @@
+branch,field,value,status,evidence
+Options experts,mode_name,options_research,SAVED_RUN_CONFIG,results/options_current/run_config.txt:3
+Options experts,tickers,"('SPY', 'SH', 'TLT')",SAVED_RUN_CONFIG,results/options_current/run_config.txt:4
+Options experts,start,2015-01-01,SAVED_RUN_CONFIG,results/options_current/run_config.txt:5
+Options experts,end,2023-01-01,SAVED_RUN_CONFIG,results/options_current/run_config.txt:6
+Options experts,window_size,30,SAVED_RUN_CONFIG,results/options_current/run_config.txt:7
+Options experts,dqn_episodes,120,SAVED_RUN_CONFIG,results/options_current/run_config.txt:8
+Options experts,ac_episodes,120,SAVED_RUN_CONFIG,results/options_current/run_config.txt:9
+Options experts,validation_interval,5,SAVED_RUN_CONFIG,results/options_current/run_config.txt:10
+Options experts,seed,42,SAVED_RUN_CONFIG,results/options_current/run_config.txt:11
+Options experts,encoder_type,gru,SAVED_RUN_CONFIG,results/options_current/run_config.txt:12
+Options experts,asset_feature_dim,18,SAVED_RUN_CONFIG,results/options_current/run_config.txt:13
+Options experts,reward_mode,heuristic,SAVED_RUN_CONFIG,results/options_current/run_config.txt:14
+Options experts,include_macro,False,SAVED_RUN_CONFIG,results/options_current/run_config.txt:15
+Options experts,sentiment_path,None,SAVED_RUN_CONFIG,results/options_current/run_config.txt:16
+Options experts,options_path,data/external/options_features_daily.csv,SAVED_RUN_CONFIG,results/options_current/run_config.txt:17
+Options experts,options_feature_mode,compact,SAVED_RUN_CONFIG,results/options_current/run_config.txt:18
+Options experts,results_dir,results/options_current,SAVED_RUN_CONFIG,results/options_current/run_config.txt:19
+Options experts,dqn_batch_size,64,SAVED_RUN_CONFIG,results/options_current/run_config.txt:20
+Options experts,dqn_train_every,4,SAVED_RUN_CONFIG,results/options_current/run_config.txt:21
+Options experts,dqn_concentration_penalty_coef,0.0,SAVED_RUN_CONFIG,results/options_current/run_config.txt:22
+Options experts,dqn_dominance_threshold,0.35,SAVED_RUN_CONFIG,results/options_current/run_config.txt:23
+Options experts,ac_update_every,4,SAVED_RUN_CONFIG,results/options_current/run_config.txt:24
+Options experts,ac_algorithm,ppo,SAVED_RUN_CONFIG,results/options_current/run_config.txt:25
+Options experts,ppo_epochs,4,SAVED_RUN_CONFIG,results/options_current/run_config.txt:26
+Options experts,ppo_minibatch_size,128,SAVED_RUN_CONFIG,results/options_current/run_config.txt:27
+Options experts,teacher_pretrain_epochs,6,SAVED_RUN_CONFIG,results/options_current/run_config.txt:28
+Options experts,dqn_max_weight_delta,0.08,SAVED_RUN_CONFIG,results/options_current/run_config.txt:29
+Options experts,dqn_max_total_allocation,0.7,SAVED_RUN_CONFIG,results/options_current/run_config.txt:30
+Options experts,dqn_turnover_penalty_coef,0.005,SAVED_RUN_CONFIG,results/options_current/run_config.txt:31
+Options experts,dqn_drawdown_penalty_coef,0.003,SAVED_RUN_CONFIG,results/options_current/run_config.txt:32
+Options experts,dqn_target_portfolio_vol,None,SAVED_RUN_CONFIG,results/options_current/run_config.txt:33
+Options experts,ac_max_weight_delta,0.06,SAVED_RUN_CONFIG,results/options_current/run_config.txt:34
+Options experts,ac_max_total_allocation,0.6,SAVED_RUN_CONFIG,results/options_current/run_config.txt:35
+Options experts,ac_cash_logit_bias,0.9,SAVED_RUN_CONFIG,results/options_current/run_config.txt:36
+Options experts,ac_turnover_penalty_coef,0.0055,SAVED_RUN_CONFIG,results/options_current/run_config.txt:37
+Options experts,ac_drawdown_penalty_coef,0.0035,SAVED_RUN_CONFIG,results/options_current/run_config.txt:38
+Options experts,ac_concentration_penalty_coef,0.005,SAVED_RUN_CONFIG,results/options_current/run_config.txt:39
+Options experts,ac_target_portfolio_vol,None,SAVED_RUN_CONFIG,results/options_current/run_config.txt:40
+Options experts,ac_dominance_threshold,0.3,SAVED_RUN_CONFIG,results/options_current/run_config.txt:41
+Options experts,critic_target_mode,td,SAVED_RUN_CONFIG,results/options_current/run_config.txt:42
+Options experts,ez_risk_aversion,6.0,SAVED_RUN_CONFIG,results/options_current/run_config.txt:43
+Options experts,ez_eis,1.5,SAVED_RUN_CONFIG,results/options_current/run_config.txt:44
+Options experts,ac_imitation_coef,0.0,SAVED_RUN_CONFIG,results/options_current/run_config.txt:45
+Options experts,ac_entropy_coef,0.004,SAVED_RUN_CONFIG,results/options_current/run_config.txt:46
+Options experts,ac_teacher_smoothing,0.35,SAVED_RUN_CONFIG,results/options_current/run_config.txt:47
+Options experts,ac_online_teacher,False,SAVED_RUN_CONFIG,results/options_current/run_config.txt:48
+Options experts,ac_regime_hedge_weight,0.35,SAVED_RUN_CONFIG,results/options_current/run_config.txt:49
+Options experts,ac_macro_hedge_weight,0.0,SAVED_RUN_CONFIG,results/options_current/run_config.txt:50
+Options experts,dqn_options_hedge_weight,0.28,SAVED_RUN_CONFIG,results/options_current/run_config.txt:51
+Options experts,ac_options_hedge_weight,0.24,SAVED_RUN_CONFIG,results/options_current/run_config.txt:52
+Options experts,sac_options_hedge_weight,0.0,SAVED_RUN_CONFIG,results/options_current/run_config.txt:53
+Options experts,options_hedge_trigger,0.55,SAVED_RUN_CONFIG,results/options_current/run_config.txt:54
+Options experts,ac_regime_ma_window,80,SAVED_RUN_CONFIG,results/options_current/run_config.txt:55
+Options experts,run_dqn,True,SAVED_RUN_CONFIG,results/options_current/run_config.txt:56
+Options experts,run_ac,True,SAVED_RUN_CONFIG,results/options_current/run_config.txt:57
+Options experts,run_sac,False,SAVED_RUN_CONFIG,results/options_current/run_config.txt:58
+Options experts,sac_episodes,120,SAVED_RUN_CONFIG,results/options_current/run_config.txt:59
+Options experts,sac_alpha,0.05,SAVED_RUN_CONFIG,results/options_current/run_config.txt:60
+Options experts,sac_batch_size,128,SAVED_RUN_CONFIG,results/options_current/run_config.txt:61
+Options experts,sac_teacher_pretrain_epochs,0,SAVED_RUN_CONFIG,results/options_current/run_config.txt:62
+Options experts,sac_teacher_smoothing,0.25,SAVED_RUN_CONFIG,results/options_current/run_config.txt:63
+Options experts,sac_turnover_penalty_coef,0.005,SAVED_RUN_CONFIG,results/options_current/run_config.txt:64
+Options experts,sac_drawdown_penalty_coef,0.003,SAVED_RUN_CONFIG,results/options_current/run_config.txt:65
+Options experts,sac_regime_hedge_weight,0.0,SAVED_RUN_CONFIG,results/options_current/run_config.txt:66
+Options experts,sac_regime_ma_window,80,SAVED_RUN_CONFIG,results/options_current/run_config.txt:67
+Options experts,run_hedge_graph_dqn,False,SAVED_RUN_CONFIG,results/options_current/run_config.txt:68
+Options experts,hedge_graph_episodes,120,SAVED_RUN_CONFIG,results/options_current/run_config.txt:69
+Options experts,hedge_graph_max_total_allocation,0.45,SAVED_RUN_CONFIG,results/options_current/run_config.txt:70
+Options experts,hedge_graph_max_weight_delta,0.06,SAVED_RUN_CONFIG,results/options_current/run_config.txt:71
+Options experts,hedge_prior_strength,1.25,SAVED_RUN_CONFIG,results/options_current/run_config.txt:72
+Options experts,hedge_risk_off_threshold,0.76,SAVED_RUN_CONFIG,results/options_current/run_config.txt:73
+Options experts,hedge_risk_on_threshold,0.38,SAVED_RUN_CONFIG,results/options_current/run_config.txt:74
+Options experts,hedge_hard_mask_strength,1.5,SAVED_RUN_CONFIG,results/options_current/run_config.txt:75
+Options experts,hedge_transition_de_risk_strength,0.8,SAVED_RUN_CONFIG,results/options_current/run_config.txt:76
+Options experts,hedge_recovery_strength,0.8,SAVED_RUN_CONFIG,results/options_current/run_config.txt:77
+Options experts,hedge_use_regime_action_shield,False,SAVED_RUN_CONFIG,results/options_current/run_config.txt:78
+Options experts,hedge_shield_penalty_strength,0.75,SAVED_RUN_CONFIG,results/options_current/run_config.txt:79
+Options experts,hedge_graph_portfolio_templates,"((0.0, 0.0, 0.0), (0.2, 0.0, 0.1), (0.35, 0.0, 0.1), (0.25, 0.05, 0.1), (0.1, 0.12, 0.1), (0.05, 0.18, 0.1), (0.0, 0.22, 0.1), (0.0, 0.32, 0.08), (0.0, 0.2, 0.0), (0.0, 0.0, 0.25))",SAVED_RUN_CONFIG,results/options_current/run_config.txt:80
+Positive AC/DQN,X_dimension,54,SOURCE_INFERRED_NOT_RUN_ATTESTED,archived_runs/positive_baseline_8a2018b/utils/data_loader.py:150
+Positive AC/DQN,state_shape,"(30,58); X then cash,SPY,SH,TLT weights",SOURCE_INFERRED_NOT_RUN_ATTESTED,envs/trading_env.py:335
+Options AC/DQN,X_dimension,62,SOURCE_INFERRED_NOT_RUN_ATTESTED,utils/data_loader.py:442
+Options AC/DQN,state_shape,"(30,66); X then cash,SPY,SH,TLT weights",SOURCE_INFERRED_NOT_RUN_ATTESTED,envs/trading_env.py:335
+SAC,X_dimension_and_order,UNKNOWN; no saved run config/panel,UNKNOWN,artifacts/baseline_pre_upgrade/configs/EXECUTION_PROVENANCE.md:34
+Fixed/Meta/Options ensembles,X_dimension,N/A: consume logged 3-asset weights and prices; no neural X,SOURCE_INFERRED_NOT_RUN_ATTESTED,scripts/run_meta_ensemble.py:110
+All historical neural branches,scaler,"StandardScaler per feature; fit first floor(.8*N), INCLUDING validation; model train floor(.85*floor(.8*N))",SOURCE_INFERRED_NOT_RUN_ATTESTED,training/pipeline.py:101
+All historical neural branches,normalization,Feature scaling plus learned LayerNorm; account features unscaled,SOURCE_INFERRED_NOT_RUN_ATTESTED,models/dqn_net.py:19
+Positive AC/DQN,lookback_selection,30 hardcoded; evidence of prespecification vs validation selection UNKNOWN,SOURCE_VALUE; SELECTION_UNKNOWN,archived_runs/positive_baseline_8a2018b/main.py:18
+Positive DQN,architecture,"GRU 1 layer, hidden 64; LayerNorm; shared Linear64/ReLU; two heads 64->64->output",SOURCE_INFERRED_NOT_RUN_ATTESTED,archived_runs/positive_baseline_8a2018b/models/dqn_net.py:17
+Positive AC,architecture,"GRU 1 layer, hidden 64; LayerNorm; shared Linear64/ReLU; two heads 64->64->output",SOURCE_INFERRED_NOT_RUN_ATTESTED,archived_runs/positive_baseline_8a2018b/models/ac_net.py:20
+Positive DQN,optimizer,AdamW lr=0.0003 weight_decay=0.0001,SOURCE_INFERRED_NOT_RUN_ATTESTED,archived_runs/positive_baseline_8a2018b/agents/dqn_agent.py:35
+Positive DQN,gamma,0.995,SOURCE_INFERRED_NOT_RUN_ATTESTED,archived_runs/positive_baseline_8a2018b/agents/dqn_agent.py:18
+Positive AC,optimizer,AdamW lr=0.0003 weight_decay=0.0001,SOURCE_INFERRED_NOT_RUN_ATTESTED,archived_runs/positive_baseline_8a2018b/agents/ac_agent.py:28
+Positive AC,gamma,0.995,SOURCE_INFERRED_NOT_RUN_ATTESTED,archived_runs/positive_baseline_8a2018b/agents/ac_agent.py:15
+Positive DQN,replay,"20000 transitions, batch64, update every4 calls, SmoothL1, gradient norm1",SOURCE_INFERRED_NOT_RUN_ATTESTED,archived_runs/positive_baseline_8a2018b/agents/dqn_agent.py:38
+Positive DQN,target_update,Polyak tau=.01 after each optimizer update,SOURCE_INFERRED_NOT_RUN_ATTESTED,archived_runs/positive_baseline_8a2018b/agents/dqn_agent.py:87
+Positive AC,replay_target_network,N/A: on-policy; no replay or target network,SOURCE_INFERRED_NOT_RUN_ATTESTED,archived_runs/positive_baseline_8a2018b/agents/ac_agent.py:38
+Options/source SAC DQN,architecture,"GRU 1 layer, hidden 64; LayerNorm; shared Linear64/ReLU; two heads 64->64->output",SOURCE_INFERRED_NOT_RUN_ATTESTED,models/dqn_net.py:22
+Options/source SAC AC,architecture,"GRU 1 layer, hidden 64; LayerNorm; shared Linear64/ReLU; two heads 64->64->output",SOURCE_INFERRED_NOT_RUN_ATTESTED,models/ac_net.py:25
+Options/source SAC DQN,optimizer,AdamW lr=0.0003 weight_decay=0.0001,SOURCE_INFERRED_NOT_RUN_ATTESTED,agents/dqn_agent.py:52
+Options/source SAC DQN,gamma,0.995,SOURCE_INFERRED_NOT_RUN_ATTESTED,agents/dqn_agent.py:18
+Options/source SAC AC,optimizer,AdamW lr=0.0003 weight_decay=0.0001,SOURCE_INFERRED_NOT_RUN_ATTESTED,agents/ac_agent.py:47
+Options/source SAC AC,gamma,0.995,SOURCE_INFERRED_NOT_RUN_ATTESTED,agents/ac_agent.py:15
+Options/source SAC DQN,replay,"20000 transitions, batch64, update every4 calls, SmoothL1, gradient norm1",SOURCE_INFERRED_NOT_RUN_ATTESTED,agents/dqn_agent.py:55
+Options/source SAC DQN,target_update,Polyak tau=.01 after each optimizer update,SOURCE_INFERRED_NOT_RUN_ATTESTED,agents/dqn_agent.py:104
+Options/source SAC AC,replay_target_network,N/A: on-policy; no replay or target network,SOURCE_INFERRED_NOT_RUN_ATTESTED,agents/ac_agent.py:74
+Positive,seed,42 in source; exact run invocation UNKNOWN,SOURCE_INFERRED_NOT_RUN_ATTESTED,archived_runs/positive_baseline_8a2018b/main.py:645
+Positive,epochs,DQN100; AC100; teacher24 epochs batch64; AC TD update every4 steps,SOURCE_INFERRED_NOT_RUN_ATTESTED,archived_runs/positive_baseline_8a2018b/main.py:16
+Positive AC,teacher_pretraining,24 epochs batch64; online teacher enabled by passed DQN,SOURCE_INFERRED_NOT_RUN_ATTESTED,archived_runs/positive_baseline_8a2018b/main.py:399
+Options AC,algorithm,"PPO categorical; 4 epochs/minibatch128; teacher6 epochs/batch64, smoothing .35",SAVED_CONFIG_PLUS_SOURCE,results/options_current/run_config.txt:25
+All selected AC,action_semantics,Categorical template index; train samples; eval argmax. Convex logits mixture branch is inactive.,SOURCE_INFERRED_NOT_RUN_ATTESTED,training/pipeline.py:141
+Positive AC,action_semantics,"is_discrete=True; index of template, NOT convex mixture",SOURCE_INFERRED_NOT_RUN_ATTESTED,archived_runs/positive_baseline_8a2018b/main.py:691
+Positive AC/DQN,checkpoint_selection,max validation score:1.2*Sharpe+.4*Sortino+1.5*return-1.5*abs(MDD)-.75*turnover; trade/action diversity penalties; AC extra penalties,SOURCE_INFERRED_NOT_RUN_ATTESTED,archived_runs/positive_baseline_8a2018b/main.py:99
+Options AC/DQN,checkpoint_selection,max validation score:1.6*Sharpe+.6*Sortino+1.2*return-2*abs(MDD)-1.75*turnover; trainer-specific diversity/dominance penalties,SOURCE_INFERRED_NOT_RUN_ATTESTED,training/metrics.py:31
+Options AC,selection_extra_penalties,changes<40:-.75; unique<4:-.75; changes<20:-1; unique<3:-2; dominance>.30:-2.5*(share-.30)/.70,SOURCE_INFERRED_NOT_RUN_ATTESTED,training/trainers.py:389
+Options DQN,selection_extra_penalties,dominance>.35:-1.75*(share-.35)/.65; base diversity penalties also apply,SOURCE_INFERRED_NOT_RUN_ATTESTED,training/trainers.py:112
+Positive/Options,early_stopping,No patience-based early stop in trainer loops; best validation state restored; actual completed steps/best episode UNKNOWN,SOURCE_INFERRED_NOT_RUN_ATTESTED,training/trainers.py:59
+Positive/Options,validation_interval,"first episode and every5; AC validation averages subwindows, not walk-forward",SOURCE_INFERRED_NOT_RUN_ATTESTED,training/pipeline.py:107
+SAC,source_defaults_only,Discrete categorical actor + twin dueling Q GRU64; AdamW3e-4; gamma.995; alpha.05; batch128; buffer50000; Polyak.01; source120 episodes. Actual config UNKNOWN,UNKNOWN_ACTUAL_RUN,agents/sac_agent.py:13
+Historical hardware,hardware,UNKNOWN; code constructs CPU FloatTensor/models; physical CPU/GPU/thread count not logged,UNKNOWN,agents/dqn_agent.py:64
+Historical seeds,rng_libraries,"random.seed, numpy.random.seed, torch.manual_seed; no saved RNG states/CUDA determinism manifest",SOURCE_INFERRED_NOT_RUN_ATTESTED,training/data.py:8
+Historical,training_steps_scaler_checkpoint,UNKNOWN: original processed panel/scaler/checkpoints/optimizer steps missing,UNKNOWN,artifacts/baseline_pre_upgrade/BASELINE_MANIFEST.md:456
+DQN,templates,8; ticker order SPY/SH/TLT; see TEMPLATE_AUDIT.csv,SOURCE_INFERRED_NOT_RUN_ATTESTED,envs/trading_env.py:346
+DQN,cap_smoothing,risky sum<=0.7; per-asset delta<=0.08 then cap rescale; cash=1-sum,SOURCE_INFERRED_NOT_RUN_ATTESTED,envs/trading_env.py:483
+AC,templates,8; ticker order SPY/SH/TLT; see TEMPLATE_AUDIT.csv,SOURCE_INFERRED_NOT_RUN_ATTESTED,envs/trading_env.py:346
+AC,cap_smoothing,risky sum<=0.6; per-asset delta<=0.06 then cap rescale; cash=1-sum,SOURCE_INFERRED_NOT_RUN_ATTESTED,envs/trading_env.py:483

@@ -1,0 +1,97 @@
+{
+  "verdict": "PARTIAL_RETRAIN_BLOCKED",
+  "tests_passed": 21,
+  "frozen_scientific_entries_unchanged": 373,
+  "known_governance_exclusions": [
+    ".gitignore",
+    "docs/research/DECISION_LOG.md"
+  ],
+  "generated_primary_files_hash_verified": [
+    {
+      "path": "docs\\research\\manuscript_audit_20260929\\AUDIT_IDENTITY.json",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\research\\manuscript_audit_20260929\\AUDIT_PRESERVATION.csv",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\research\\manuscript_audit_20260929\\CONFIG_AUDIT.csv",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\research\\manuscript_audit_20260929\\DATA_SOURCE_INVENTORY.csv",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\research\\manuscript_audit_20260929\\EXPERT_PARENT_LOGS.csv",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\research\\manuscript_audit_20260929\\FEATURE_ORDER.csv",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\research\\manuscript_audit_20260929\\FROZEN_HASH_VERIFICATION.csv",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\research\\manuscript_audit_20260929\\HISTORICAL_METRICS.csv",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\research\\manuscript_audit_20260929\\HISTORICAL_PAIRED_BOOTSTRAP.csv",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\research\\manuscript_audit_20260929\\LEAKAGE_AUDIT.csv",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\research\\manuscript_audit_20260929\\MANUSCRIPT_EXTRACT.txt",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\research\\manuscript_audit_20260929\\MULTISEED_RESULTS.csv",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\research\\manuscript_audit_20260929\\OPTIONS_CLOCK_EVIDENCE.json",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\research\\manuscript_audit_20260929\\REPORT.md",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\research\\manuscript_audit_20260929\\RERUN.ps1",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\research\\manuscript_audit_20260929\\RUN_LINEAGE.csv",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\research\\manuscript_audit_20260929\\TEMPLATE_AUDIT.csv",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\research\\manuscript_audit_20260929\\TEST_RECEIPT.json",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\research\\manuscript_audit_20260929\\TIMING_ENVIRONMENT.json",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\research\\manuscript_audit_20260929\\TIMING_PILOT.csv",
+      "unchanged": true
+    }
+  ],
+  "pilot_completions_verified": 2,
+  "paper_multiseed_runs_completed": 0,
+  "manuscript_unchanged": true,
+  "calendar_supplement_passed": true,
+  "full_training_runtime": "UNKNOWN",
+  "historical_training_data_and_options_availability_gate": "BLOCKED"
+}

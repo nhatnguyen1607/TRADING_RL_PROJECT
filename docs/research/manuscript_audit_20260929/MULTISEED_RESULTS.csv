@@ -1,0 +1,31 @@
+model,seed,status,final_net_worth,sharpe,sortino,max_drawdown,turnover,paired_delta_vs_fixed,reason
+Meta+Options,11,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+fixed AC/DQN 50/50,11,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+AC,11,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+DQN,11,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+SAC,11,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+Options Ensemble,11,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+Meta+Options,22,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+fixed AC/DQN 50/50,22,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+AC,22,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+DQN,22,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+SAC,22,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+Options Ensemble,22,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+Meta+Options,33,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+fixed AC/DQN 50/50,33,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+AC,33,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+DQN,33,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+SAC,33,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+Options Ensemble,33,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+Meta+Options,44,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+fixed AC/DQN 50/50,44,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+AC,44,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+DQN,44,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+SAC,44,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+Options Ensemble,44,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+Meta+Options,55,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+fixed AC/DQN 50/50,55,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+AC,55,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+DQN,55,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+SAC,55,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
+Options Ensemble,55,BLOCKED_NOT_RUN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No locked causal historical options panel or validation-only historical selection; no substitution of upgraded runs
