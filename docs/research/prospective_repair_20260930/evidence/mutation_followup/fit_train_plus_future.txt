@@ -1,0 +1,37 @@
+test_train_only_scaler_future_mutation (tests.repair.test_protocol.RepairedDataTests.test_train_only_scaler_future_mutation) ... FAIL
+
+======================================================================
+FAIL: test_train_only_scaler_future_mutation (tests.repair.test_protocol.RepairedDataTests.test_train_only_scaler_future_mutation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\trading_rl_project\artifacts\prospective_repair\handoff_worktree\tests\repair\test_protocol.py", line 46, in test_train_only_scaler_future_mutation
+    self.assertEqual(s.snapshot(),t.snapshot())
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'fol[334 chars]': [59.5], 'scale': [34.63981331743384], 'vari[23 chars]667]} != {'fol[334 chars]': [5059.5], 'scale': [5030.029812701578], 'va[25 chars]668]}
+  {'feature_names': ['signal'],
+   'fit_end': '2020-06-16 00:00:00',
+   'fit_index_hash': '07e413ef28103f152ffe1c3bf92d8cbe80ea9d74704850a7a4407c9dc4cf138a',
+   'fit_row_count': 120,
+   'fit_start': '2020-01-01 00:00:00',
+   'fold': 0,
+-  'mean': [59.5],
++  'mean': [5059.5],
+?           ++
+
+   'run_id': 'test',
+-  'scale': [34.63981331743384],
++  'scale': [5030.029812701578],
+   'scaler_type': 'StandardScaler',
+   'stage': 'model_selection',
+   'train_end': '2020-06-16 00:00:00',
+-  'variance': [1199.9166666666667]}
+?                            ^^^^^
+
++  'variance': [25301199.916666668]}
+?               ++++             ^
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.011s
+
+FAILED (failures=1)

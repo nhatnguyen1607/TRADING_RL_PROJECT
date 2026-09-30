@@ -1,0 +1,15 @@
+test_asof_actual_availability_stale_and_missing (tests.repair.test_protocol.RepairedDataTests.test_asof_actual_availability_stale_and_missing) ... FAIL
+
+======================================================================
+FAIL: test_asof_actual_availability_stale_and_missing (tests.repair.test_protocol.RepairedDataTests.test_asof_actual_availability_stale_and_missing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\trading_rl_project\artifacts\prospective_repair\handoff_worktree\tests\repair\test_protocol.py", line 63, in test_asof_actual_availability_stale_and_missing
+    self.assertTrue(result.value.iloc[:2].isna().all())
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: np.False_ is not true
+
+----------------------------------------------------------------------
+Ran 1 test in 0.007s
+
+FAILED (failures=1)

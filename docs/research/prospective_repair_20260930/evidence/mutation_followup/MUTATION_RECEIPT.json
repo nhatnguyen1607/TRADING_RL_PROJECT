@@ -1,0 +1,80 @@
+{
+  "scope": "IN_MEMORY_SOFTWARE_FAULT_INJECTION_NOT_RESEARCH_RESULTS",
+  "git_sha": "e8d465ea1224c173668516527310cccd899cb5ce",
+  "script_sha256": "4b88a0a0830641e29f49b92cd60542c43ff05ab53bae98749e3f7c45a2f9b1c9",
+  "mutations": [
+    {
+      "mutation": "fit_train_plus_future",
+      "test": "RepairedDataTests.test_train_only_scaler_future_mutation",
+      "detected": true,
+      "assertion_failures": 1,
+      "errors": 0,
+      "log_sha256": "776810068228aa0cade3af5902fe7db9bab4894142467067eef73cc40797c01d"
+    },
+    {
+      "mutation": "future_backfill",
+      "test": "RepairedDataTests.test_no_backfill_and_feature_prefix",
+      "detected": true,
+      "assertion_failures": 1,
+      "errors": 0,
+      "log_sha256": "d6a218089343fa7058cdf2cdce2e7b11f896a3ce814f42233546d1bd14f0990e"
+    },
+    {
+      "mutation": "release_backfill",
+      "test": "RepairedDataTests.test_asof_actual_availability_stale_and_missing",
+      "detected": true,
+      "assertion_failures": 1,
+      "errors": 0,
+      "log_sha256": "3615132146aba9713b661f8196643a0b32783185522e69e9927ae093ca2116f1"
+    },
+    {
+      "mutation": "chunk_mean_sum",
+      "test": "RepairedDataTests.test_builder_chunk_invariance_and_true_count_weighted_mean",
+      "detected": true,
+      "assertion_failures": 1,
+      "errors": 0,
+      "log_sha256": "ab423229b0a09ea17f045290dcb96a3155e5a09b36b948431ea7d37b1e298be3"
+    },
+    {
+      "mutation": "ignore_late_rolling_dependency",
+      "test": "RepairedDataTests.test_late_or_missing_dependency_blocks_rolling_panel",
+      "detected": true,
+      "assertion_failures": 1,
+      "errors": 0,
+      "log_sha256": "fe3af28c38e69d589b69f1c13d7378432c98edc48e4788ad1036d8ab08afeeaa"
+    },
+    {
+      "mutation": "accept_duplicate_calendar",
+      "test": "RepairedDataTests.test_duplicate_and_unordered_calendar",
+      "detected": true,
+      "assertion_failures": 1,
+      "errors": 0,
+      "log_sha256": "0c5a67d59d4c41867f351898d9c9ca40791b1e4653947b9aafbfe9f4c46adad3"
+    },
+    {
+      "mutation": "outer_cap_point40",
+      "test": "RepairedModelTests.test_beta_warmup_cap_and_future_mutation",
+      "detected": true,
+      "assertion_failures": 1,
+      "errors": 0,
+      "log_sha256": "2f3fbf564e5511ba38e81ea7501e3718e585949126aca580de56b641c5f751f2"
+    },
+    {
+      "mutation": "new_target_earns_prior_interval",
+      "test": "RepairedModelTests.test_no_extra_feature_shift_and_execution_order",
+      "detected": true,
+      "assertion_failures": 1,
+      "errors": 0,
+      "log_sha256": "5d2d5537888ada7dedf0b3edab4217e99a7661d7e95e054a1f4b294f580a7500"
+    },
+    {
+      "mutation": "unjustified_extra_shift",
+      "test": "RepairedModelTests.test_no_extra_feature_shift_and_execution_order",
+      "detected": true,
+      "assertion_failures": 1,
+      "errors": 0,
+      "log_sha256": "b7e809ad26294d0aea096ff96ea6af8abf14c22d9c840b9f9a5118205eae5e53"
+    }
+  ],
+  "all_detected": true
+}

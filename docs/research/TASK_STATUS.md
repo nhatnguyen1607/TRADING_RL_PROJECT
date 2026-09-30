@@ -1,5 +1,26 @@
 # TASK_STATUS.md
 
+## Prospective repair delivery (2026-09-30)
+
+REPAIR_STATUS=PASS_WITH_LIMITATIONS
+CORE48_STATUS=COMPLETE_EXPLORATORY_NEGATIVE_RESULT
+CORE48_EXECUTION_SHA=60af8a3cea610795a76d573cc61df63e0b559767
+FINAL_VERIFICATION_SHA=074ba6d358c46a3eea34c9a1de8669528281b42d
+HISTORICAL_AND_OPTIONS_REPRODUCTION=BLOCKED
+FINAL_LOCKBOX_2025=CLOSED
+
+EXISTS_AND_VERIFIED within the declared CORE48 protocol: 15 fresh fits, 25 logs,
+5 seeds, 360 common sessions; 35 software tests and 9 detected regression mutants.
+All 15 checkpoints replay; all 373 protected hashes match; old audit diff empty.
+Adaptive core minus fixed wealth is -269.20 USD; preserve the negative outcome,
+with conditional exploratory intervals and no test-driven tuning. Recovery plus
+evaluation took 3873.202 seconds, reused 5 fits and completed 10; pilot and original
+interrupted time are separate. Historical vendor availability and SAC lineage are
+not recovered. Final report, CSVs, input hashes, receipts, blockers and Word-ready
+replacements: `docs/research/prospective_repair_20260930/REPAIR_REPORT.md`.
+All entries below are chronological prior states, superseded for this experiment.
+
+
 ## Options dependency follow-up while CORE48 executes (2026-09-30)
 
 CORE48_EXECUTION_SHA=60af8a3cea610795a76d573cc61df63e0b559767

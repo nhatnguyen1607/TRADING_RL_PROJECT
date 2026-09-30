@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "scope": "ENGINEERING_CAUSALITY_NOT_PERFORMANCE",
+  "code_sha": "3284405a27929132f03b24bb36b3bcd4a494e632",
+  "code_source_root": "D:\\trading_rl_project\\artifacts\\prospective_repair\\handoff_worktree",
+  "script_hash": "f4d8f6b0c813f852990a90a2599a6a261e1b9483a5bfe1af8a9725223902228f",
+  "experiment_manifest_hash": "67e62153fbdc7123e0627a1d74fbc43bb13d6459a485bee4c11e065f7a7603c3",
+  "pilot_receipt_hash": "e569c70f445c785aaf625636552d72587d734faf4747e4d18e13ce1d5348a279",
+  "source_hashes": {
+    "data\\v1_external_raw\\phase4_2015_2025_attempt2\\yahoo\\SPY\\response.json": "223e9cb8c6b0a249a7d0f02614ff040c14cf98672e3629fd7cf33e762d77a780",
+    "data\\v1_external_raw\\phase4_2015_2025_attempt2\\yahoo\\SH\\response.json": "aadee27aaff9d5fec260670dedad9f06f6ee07e6c322c7c7c224933d563c34eb",
+    "data\\v1_external_raw\\phase4_2015_2025_attempt2\\yahoo\\TLT\\response.json": "f5321668ad44ff7a863abdc0cb0dcdca3b82eba2eea189363a23efdcb53ef86f"
+  },
+  "mutation": "Future numeric raw Yahoo fields >=2020-01-01 multiplied by7 only in memory",
+  "equal_features_through": "2019-12-31",
+  "equal_train_scaler": true,
+  "equal_actions_by_model": {
+    "DQN": 61,
+    "AC_TD": 61
+  },
+  "source_files_unchanged": true,
+  "validation_or_test_performance_not_used": true
+}

@@ -1,0 +1,9 @@
+{
+  "finished_at": "2026-09-30T00:42:31.244159+00:00",
+  "lockbox_2025": "CLOSED",
+  "new_completed_fits": 10,
+  "original_receipts_preserved": true,
+  "recovery_wall_seconds": 3873.2024163999995,
+  "reused_completed_fits": 5,
+  "verdict": "COMPLETE_EXPLORATORY"
+}

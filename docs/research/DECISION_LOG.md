@@ -1,5 +1,21 @@
 # DECISION_LOG.md
 
+## D062 - Preserve completed exploratory negative result (2026-09-30)
+
+Status: PASS_WITH_LIMITATIONS / NEGATIVE_RESULT; options and exact historical
+reproduction remain BLOCKED. All 15 fits were locked before 25 evaluations.
+Five seeds are training replicates on one previously inspected 360-session path.
+Adaptive core underperforms fixed by mean 269.20 USD, with higher turnover;
+no performance-driven rerun, blend selection, or protocol change is authorized
+by this finding. Keep CORE48 separate from historical Table 2 and Meta+Options.
+Final committed-source verifier at 074ba6d358c46a3eea34c9a1de8669528281b42d
+replays all checkpoints and confirms 373 original hashes. The executed training
+SHA remains 60af8a3cea610795a76d573cc61df63e0b559767. Report uncertainty conditional
+on fixed policies and the observed path, not independent market replications.
+Deliver docs/research/prospective_repair_20260930 with precise blocked inputs,
+runtime boundaries and manuscript replacements. 2025 remains closed; no push.
+
+
 ## D061 — Propagate options dependency availability (2026-09-30)
 Status: `SOFTWARE_REPAIR_ONLY_OPTIONS_EXPERIMENTS_BLOCKED`
 

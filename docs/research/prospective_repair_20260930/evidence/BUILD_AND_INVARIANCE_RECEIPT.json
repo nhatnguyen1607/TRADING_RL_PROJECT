@@ -1,0 +1,32 @@
+{
+  "status": "PASS_BUILDER_ONLY_OPTIONS_AVAILABILITY_UNKNOWN",
+  "code_sha": "e8d465ea1224c173668516527310cccd899cb5ce",
+  "function_source": "D:\\trading_rl_project\\artifacts\\prospective_repair\\handoff_worktree\\training\\repair\\data.py",
+  "function_source_hash": "55c6da4ccf03899729902933bb2e16dc68550cbaca5e6a9f5c0a03fd9bf3cb9e",
+  "script_hash": "f39ed28ef2a15cfcdc50cc238f1dac7c56fb9bffe873d30d1088a6d660a61b3d",
+  "input": "data\\external\\spy_eod_total.csv",
+  "input_sha256": "245841a96854a037ff640266768e9046ae5bc0d28472859461d47ee93024ee7e",
+  "outputs": [
+    {
+      "chunksize": 500000,
+      "elapsed_seconds": 18.544742499999984,
+      "rows": 2010,
+      "path": "artifacts\\prospective_repair\\options_dependency_final_20260930\\daily_chunk500000.parquet",
+      "sha256": "8d24dca6c2997e13945aae0955c7a70c65f6862f9525410f612271b8fcdf1b42",
+      "eligible_rows": 0,
+      "unknown_source_receipts": 2010
+    },
+    {
+      "chunksize": 137111,
+      "elapsed_seconds": 18.761744900000053,
+      "rows": 2010,
+      "path": "artifacts\\prospective_repair\\options_dependency_final_20260930\\daily_chunk137111.parquet",
+      "sha256": "cd73a068c949e2d7564eaeeb497367b6f54321a4c6df24e8aca665e044d24d73",
+      "eligible_rows": 0,
+      "unknown_source_receipts": 2010
+    }
+  ],
+  "max_numeric_error": 4.547473508864641e-13,
+  "availability": "max required receipts; unknown stays unknown; no simulated lag",
+  "current_build_time_not_historical_availability": true
+}

@@ -1,0 +1,15 @@
+test_late_or_missing_dependency_blocks_rolling_panel (tests.repair.test_protocol.RepairedDataTests.test_late_or_missing_dependency_blocks_rolling_panel) ... FAIL
+
+======================================================================
+FAIL: test_late_or_missing_dependency_blocks_rolling_panel (tests.repair.test_protocol.RepairedDataTests.test_late_or_missing_dependency_blocks_rolling_panel)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\trading_rl_project\artifacts\prospective_repair\handoff_worktree\tests\repair\test_protocol.py", line 125, in test_late_or_missing_dependency_blocks_rolling_panel
+    self.assertTrue((known.available_at.iloc[19:25]==late).all())
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: np.False_ is not true
+
+----------------------------------------------------------------------
+Ran 1 test in 0.053s
+
+FAILED (failures=1)

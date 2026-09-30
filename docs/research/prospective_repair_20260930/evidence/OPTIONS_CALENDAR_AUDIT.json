@@ -1,0 +1,38 @@
+{
+  "scope": "OPTIONS_BUILDER_CALENDAR_COMPARISON_NOT_PROVEN_AVAILABILITY",
+  "observed_spy_sessions": 2013,
+  "quote_days": 2010,
+  "duplicate_quote_days": 0,
+  "weekend_quote_days": 0,
+  "missing_spy_sessions": [
+    "2016-04-18",
+    "2017-09-27",
+    "2019-03-01",
+    "2019-05-24",
+    "2019-06-07",
+    "2019-09-30",
+    "2020-06-18",
+    "2020-11-27",
+    "2020-12-24",
+    "2022-05-11",
+    "2022-06-17",
+    "2022-06-24",
+    "2022-12-16"
+  ],
+  "extra_vs_spy_sessions": [
+    "2018-12-05",
+    "2022-01-17",
+    "2022-02-21",
+    "2022-04-15",
+    "2022-05-30",
+    "2022-06-20",
+    "2022-07-04",
+    "2022-09-05",
+    "2022-11-24",
+    "2022-12-26"
+  ],
+  "options_panel_hash": "8d24dca6c2997e13945aae0955c7a70c65f6862f9525410f612271b8fcdf1b42",
+  "spy_source_hash": "223e9cb8c6b0a249a7d0f02614ff040c14cf98672e3629fd7cf33e762d77a780",
+  "source_available_at_unknown": 2010,
+  "calendar_authority": "Observed Yahoo SPY, not an independent exchange calendar"
+}

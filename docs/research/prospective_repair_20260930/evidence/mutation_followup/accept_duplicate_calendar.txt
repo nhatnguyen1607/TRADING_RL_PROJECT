@@ -1,0 +1,15 @@
+test_duplicate_and_unordered_calendar (tests.repair.test_protocol.RepairedDataTests.test_duplicate_and_unordered_calendar) ... FAIL
+
+======================================================================
+FAIL: test_duplicate_and_unordered_calendar (tests.repair.test_protocol.RepairedDataTests.test_duplicate_and_unordered_calendar)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\trading_rl_project\artifacts\prospective_repair\handoff_worktree\tests\repair\test_protocol.py", line 80, in test_duplicate_and_unordered_calendar
+    with self.assertRaises(ValueError):validate_index(pd.DatetimeIndex(x))
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (failures=1)

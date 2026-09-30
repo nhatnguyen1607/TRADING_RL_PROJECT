@@ -1,0 +1,17 @@
+{
+  "captured_at": "2026-09-29T18:53:36.989934+00:00",
+  "packages": {
+    "torch": "2.9.1",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.15.3",
+    "pyarrow": "19.0.0",
+    "gymnasium": "1.3.0",
+    "gym": "NOT_INSTALLED",
+    "yfinance": "1.3.0",
+    "matplotlib": "3.10.0",
+    "psutil": "5.9.0",
+    "tzdata": "2025.2"
+  }
+}

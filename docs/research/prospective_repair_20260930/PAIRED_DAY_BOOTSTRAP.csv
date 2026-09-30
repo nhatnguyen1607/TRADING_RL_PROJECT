@@ -1,0 +1,9 @@
+metric,delta,ci_low,ci_high,method,samples,seed,block_length,limitation
+total_return,-0.026920272669996016,-0.04372851034094174,-0.013108007928058088,PAIRED_MOVING_BLOCK_EQUAL_FOLD_WEIGHT,2000,11,20,shared market path; conditional policy uncertainty; exploratory post-development
+final_wealth,-269.2027266999603,-437.28510340941716,-131.08007928058097,PAIRED_MOVING_BLOCK_EQUAL_FOLD_WEIGHT,2000,11,20,shared market path; conditional policy uncertainty; exploratory post-development
+annualized_return,-0.019832156346546292,-0.03210543763944352,-0.009535417397372736,PAIRED_MOVING_BLOCK_EQUAL_FOLD_WEIGHT,2000,11,20,shared market path; conditional policy uncertainty; exploratory post-development
+sharpe,-0.2544826348555266,-0.4838608621301411,-0.0933892509672611,PAIRED_MOVING_BLOCK_EQUAL_FOLD_WEIGHT,2000,11,20,shared market path; conditional policy uncertainty; exploratory post-development
+sortino,-0.3570754442660182,-0.6809079059461433,-0.1292923046963608,PAIRED_MOVING_BLOCK_EQUAL_FOLD_WEIGHT,2000,11,20,shared market path; conditional policy uncertainty; exploratory post-development
+max_drawdown,-0.026267333146851545,-0.037611604158360276,-0.006692999590487919,PAIRED_MOVING_BLOCK_EQUAL_FOLD_WEIGHT,2000,11,20,shared market path; conditional policy uncertainty; exploratory post-development
+turnover,0.011609589154314665,0.005265488804120751,0.01762542211307704,PAIRED_MOVING_BLOCK_EQUAL_FOLD_WEIGHT,2000,11,20,shared market path; conditional policy uncertainty; exploratory post-development
+transaction_cost,35.147529227757396,14.6673362191967,57.19467508556465,PAIRED_MOVING_BLOCK_EQUAL_FOLD_WEIGHT,2000,11,20,shared market path; conditional policy uncertainty; exploratory post-development

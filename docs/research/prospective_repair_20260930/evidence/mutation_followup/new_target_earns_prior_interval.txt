@@ -1,0 +1,15 @@
+test_no_extra_feature_shift_and_execution_order (tests.repair.test_protocol.RepairedModelTests.test_no_extra_feature_shift_and_execution_order) ... FAIL
+
+======================================================================
+FAIL: test_no_extra_feature_shift_and_execution_order (tests.repair.test_protocol.RepairedModelTests.test_no_extra_feature_shift_and_execution_order)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\trading_rl_project\artifacts\prospective_repair\handoff_worktree\tests\repair\test_protocol.py", line 199, in test_no_extra_feature_shift_and_execution_order
+    self.assertEqual(row['gross_return'],0.)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: -0.0006974428370953642 != 0.0
+
+----------------------------------------------------------------------
+Ran 1 test in 0.005s
+
+FAILED (failures=1)

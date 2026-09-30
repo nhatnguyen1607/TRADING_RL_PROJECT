@@ -1,0 +1,37 @@
+{
+  "checkpoint_hashes": {
+    "AC_TD.pt": "11880363416d35366ae309e7fe7b0d8e1a2a01b474820436e09e3679d6ac2608",
+    "DQN.pt": "73bef54cff4c10ce32ddb5d46e71e55121f9adfc3de78c1efd22831aa621b224",
+    "SAC.pt": "c12e9379d8f4b6eada714f53d8605c0996958831a30fb8b0edf282c120536489"
+  },
+  "git_sha": "60af8a3cea610795a76d573cc61df63e0b559767",
+  "manifest_hash": "67e62153fbdc7123e0627a1d74fbc43bb13d6459a485bee4c11e065f7a7603c3",
+  "no_protocol_changes_based_on_pilot": true,
+  "records": [
+    {
+      "episodes": 1,
+      "mean_loss": 0.0038855840094795782,
+      "model": "DQN",
+      "seconds": 8.464852800003428,
+      "seed": 11,
+      "steps": 1168
+    },
+    {
+      "episodes": 1,
+      "mean_loss": 0.09359671299364863,
+      "model": "AC_TD",
+      "seconds": 8.088884900003904,
+      "seed": 11,
+      "steps": 1168
+    },
+    {
+      "episodes": 1,
+      "mean_loss": 0.07251996640155844,
+      "model": "SAC",
+      "seconds": 189.97947939999722,
+      "seed": 11,
+      "steps": 1168
+    }
+  ],
+  "scope": "TRAIN_ONLY_ONE_EPISODE_PER_MODEL_NO_VALIDATION_NO_TEST"
+}

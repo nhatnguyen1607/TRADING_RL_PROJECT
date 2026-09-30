@@ -1,0 +1,15 @@
+test_beta_warmup_cap_and_future_mutation (tests.repair.test_protocol.RepairedModelTests.test_beta_warmup_cap_and_future_mutation) ... FAIL
+
+======================================================================
+FAIL: test_beta_warmup_cap_and_future_mutation (tests.repair.test_protocol.RepairedModelTests.test_beta_warmup_cap_and_future_mutation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\trading_rl_project\artifacts\prospective_repair\handoff_worktree\tests\repair\test_protocol.py", line 165, in test_beta_warmup_cap_and_future_mutation
+    for i in range(5):self.assertEqual(options_beta(r,t,i),.15)
+                      ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0.4 != 0.15
+
+----------------------------------------------------------------------
+Ran 1 test in 0.008s
+
+FAILED (failures=1)

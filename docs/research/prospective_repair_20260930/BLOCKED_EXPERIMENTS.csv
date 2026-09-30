@@ -1,0 +1,9 @@
+experiment,status,needed_evidence,limit,requested_seeds
+Historical six-model exact reproduction,BLOCKED,"Original processed panel/scaler, model checkpoints, exact executed commits/config/seed/split and download receipts; SAC trade log missing",All old Table2 values and30 UNKNOWN rows preserved,SEE_HISTORICAL_AUDIT_OR_NOT_APPLICABLE
+Prospective options DQN,BLOCKED_NOT_RUN,Authenticated quote delivery/release timestamps and revision policy; usable time-aligned complete panel,No arbitrary daily lag accepted,11|22|33|44|55
+Prospective options categorical PPO,BLOCKED_NOT_RUN,Same options/short-interest release evidence; freeze teacher/PPO budget and validation selection before fits,Synthetic software test is not a trained paper model,11|22|33|44|55
+Prospective Options Ensemble,BLOCKED_NOT_RUN,Same-seed prospective options DQN/PPO checkpoints under identical panel/protocol,No core result substituted,11|22|33|44|55
+Prospective Meta+Options,BLOCKED_NOT_RUN,Above option experts + matching baseline panel/protocol/checkpoints and hashed release evidence,Outer beta adapter available; cap .15 and delta .05 tested,11|22|33|44|55
+Short-interest feature panel,BLOCKED_NOT_RUN,"Publication timestamps, revision vintages, vendor identity/delivery metadata for HYG/LQD/EMB/TLT CSV fields",Excluded CORE48,SEE_HISTORICAL_AUDIT_OR_NOT_APPLICABLE
+Untouched confirmatory evaluation,NOT_OPENED,Independently established unexamined period/dataset and preregistration,Known2021-2022 window exploratory;2025 lockbox CLOSED,SEE_HISTORICAL_AUDIT_OR_NOT_APPLICABLE
+Options quote-calendar reconciliation,BLOCKED_NOT_RUN,Vendor explanation/corrections for13 missing observed SPY sessions and10 extra quote dates in2015-2022; preserve original quote clocks and establish stale/reference-date semantics,See OPTIONS_CALENDAR_AUDIT.json; no fabricated prices or silent calendar fill,SEE_HISTORICAL_AUDIT_OR_NOT_APPLICABLE

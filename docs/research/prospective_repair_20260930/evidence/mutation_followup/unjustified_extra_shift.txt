@@ -1,0 +1,35 @@
+test_no_extra_feature_shift_and_execution_order (tests.repair.test_protocol.RepairedModelTests.test_no_extra_feature_shift_and_execution_order) ... FAIL
+
+======================================================================
+FAIL: test_no_extra_feature_shift_and_execution_order (tests.repair.test_protocol.RepairedModelTests.test_no_extra_feature_shift_and_execution_order)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\trading_rl_project\artifacts\prospective_repair\handoff_worktree\tests\repair\test_protocol.py", line 196, in test_no_extra_feature_shift_and_execution_order
+    np.testing.assert_array_equal(state[-1,:-4],env.df[env.feature_cols].iloc[cutoff].to_numpy(dtype=np.float32))
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\anaconda3\Lib\site-packages\numpy\_utils\__init__.py", line 85, in wrapper
+    return fun(*args, **kwargs)
+  File "C:\Users\ADMIN\anaconda3\Lib\site-packages\numpy\testing\_private\utils.py", line 1025, in assert_array_equal
+    assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         verbose=verbose, header='Arrays are not equal',
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         strict=strict)
+                         ^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\anaconda3\Lib\contextlib.py", line 85, in inner
+    return func(*args, **kwds)
+  File "C:\Users\ADMIN\anaconda3\Lib\site-packages\numpy\testing\_private\utils.py", line 889, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 1 / 1 (100%)
+Max absolute difference among violations: 1.
+Max relative difference among violations: 0.02941176
+ ACTUAL: array([33.], dtype=float32)
+ DESIRED: array([34.], dtype=float32)
+
+----------------------------------------------------------------------
+Ran 1 test in 0.013s
+
+FAILED (failures=1)

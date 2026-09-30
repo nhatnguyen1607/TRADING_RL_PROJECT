@@ -1,0 +1,116 @@
+{
+  "fits": [
+    {
+      "checkpoint_hash": "26eaa6a99706c633ad054ae692476e145fdede6cb667dd18dcda402df3947a72",
+      "completion_hash": "7ba56a4cda250239011479e48906083341d3befe2b7b3ce8e787591a45919a6f",
+      "model": "DQN",
+      "path": "artifacts\\prospective_repair\\core48_20260930\\fits\\DQN_seed11\\DQN__v1_causal__fold0__seed11__20260929T183847194730Z_fe7b3db3",
+      "seed": 11
+    },
+    {
+      "checkpoint_hash": "b85c6e422da62c98849fc42bbe22450d4b5daa296b6e9cb21e52b6962a32fcb6",
+      "completion_hash": "12cfc6611557076addb127daf4768f763c2c699d0069b6812f07c9abe3337227",
+      "model": "AC_TD",
+      "path": "artifacts\\prospective_repair\\core48_20260930\\fits\\AC_TD_seed11\\AC_TD__v1_causal__fold0__seed11__20260929T183847194691Z_a8b83a7c",
+      "seed": 11
+    },
+    {
+      "checkpoint_hash": "5a511c310722470648b466c277b74bcbb069f15c6a938af407e6244c2f992cbd",
+      "completion_hash": "4724e675bc0a8b26e25a8f1962e437b7797baf663fba2230ea63ae867777def6",
+      "model": "SAC",
+      "path": "artifacts\\prospective_repair\\core48_20260930\\fits\\SAC_seed11\\SAC__v1_causal__fold0__seed11__20260929T233809852032Z_f6619ab4",
+      "seed": 11
+    },
+    {
+      "checkpoint_hash": "77d3ebff71f9ebfef7862fb9ca2f7ae8e86816597ea0759b7f775ac870a1b3ab",
+      "completion_hash": "753b45b2603d3fe82b503d6db6409bacf589cc40f57ff9386ff62acac8f1b99c",
+      "model": "DQN",
+      "path": "artifacts\\prospective_repair\\core48_20260930\\fits\\DQN_seed22\\DQN__v1_causal__fold0__seed22__20260929T183847194697Z_54caaf4a",
+      "seed": 22
+    },
+    {
+      "checkpoint_hash": "b189e4f7577d94b498b0e20d9cb94a714d84e062c0ed87540aecd29df4899088",
+      "completion_hash": "274da01f311691770ef48c031dcc8c630e48904f553824dc4b53e8b7cab4493b",
+      "model": "AC_TD",
+      "path": "artifacts\\prospective_repair\\core48_20260930\\fits\\AC_TD_seed22\\AC_TD__v1_causal__fold0__seed22__20260929T184424705330Z_ea8bfa12",
+      "seed": 22
+    },
+    {
+      "checkpoint_hash": "882b3cb80da71a7444c08cce3d57adf12d388cb53b58d96349d622b35705dd35",
+      "completion_hash": "21d97bbd258ebfcabe319a0e39b45afdde29015947d1fffebcec020049730355",
+      "model": "SAC",
+      "path": "artifacts\\prospective_repair\\core48_20260930\\fits\\SAC_seed22\\SAC__v1_causal__fold0__seed22__20260929T233809831971Z_da267715",
+      "seed": 22
+    },
+    {
+      "checkpoint_hash": "2d0257e3a43e7be15a75cc1bbbeb7c0676091acf0e490b127f95e63ac47924e4",
+      "completion_hash": "63f44905ec5a6b1ce64f1dd25fc8fabd87b4bf5106bcfebdbcd28231266a7815",
+      "model": "DQN",
+      "path": "artifacts\\prospective_repair\\core48_20260930\\fits\\DQN_seed33\\DQN__v1_causal__fold0__seed33__20260929T184446321447Z_288daa1c",
+      "seed": 33
+    },
+    {
+      "checkpoint_hash": "b1a2a0019204daf35f642a52f7a17845284b4efcab974280cc93f1350dccace1",
+      "completion_hash": "736825db67f5cfc6591ad1d502692714b863c0ea13532e2579b9e4dfeef51135",
+      "model": "AC_TD",
+      "path": "artifacts\\prospective_repair\\core48_20260930\\fits\\AC_TD_seed33\\AC_TD__v1_causal__fold0__seed33__20260929T233809851634Z_5dc20f72",
+      "seed": 33
+    },
+    {
+      "checkpoint_hash": "20e879e64c534aee0e7b8932ddec4b3081185792e91ab5a84516687f318f2b9c",
+      "completion_hash": "64cdc0930c32ef1abde0eb274135656eed805ce43ed25ff2cb97b6b4445673a0",
+      "model": "SAC",
+      "path": "artifacts\\prospective_repair\\core48_20260930\\fits\\SAC_seed33\\SAC__v1_causal__fold0__seed33__20260929T233809850955Z_0272fbae",
+      "seed": 33
+    },
+    {
+      "checkpoint_hash": "4a0d8eb1e7d27534fa3691146fe4d7532d745950b9f7f8979ba1b426d1fcceb4",
+      "completion_hash": "fc9fc8248c47b238c3a3d69fcbb303a6f96787daa3416c2e615138aba21828d4",
+      "model": "DQN",
+      "path": "artifacts\\prospective_repair\\core48_20260930\\fits\\DQN_seed44\\DQN__v1_causal__fold0__seed44__20260929T234024858615Z_f076972a",
+      "seed": 44
+    },
+    {
+      "checkpoint_hash": "9dc03671665fa21639c57abe5024c8b614f74a1028dd5b13a687ad0cf1b01c97",
+      "completion_hash": "b15259e3b82db46a13b8a0610feadb7ca73d8eff464c3d97c564b7e03dbac025",
+      "model": "AC_TD",
+      "path": "artifacts\\prospective_repair\\core48_20260930\\fits\\AC_TD_seed44\\AC_TD__v1_causal__fold0__seed44__20260929T234243416944Z_d5805d9c",
+      "seed": 44
+    },
+    {
+      "checkpoint_hash": "40a6580d86f0a121e60080f19ee344826dea1596b88474e7a0fbdfe99aa25f4f",
+      "completion_hash": "3bcaf0905722eb9538aba40c9e51a6d1c230797bfb80d8ec412579ee6ab7f0c9",
+      "model": "SAC",
+      "path": "artifacts\\prospective_repair\\core48_20260930\\fits\\SAC_seed44\\SAC__v1_causal__fold0__seed44__20260929T234508055002Z_d0cf34f0",
+      "seed": 44
+    },
+    {
+      "checkpoint_hash": "c25eb14392d447bb4c0a01263ca0df45be91e8d0b9646aebb9f73bb03198acc6",
+      "completion_hash": "18ed140a48b761a03b7bb429a1f52149935905464b9a575cf26d2ef0e191385d",
+      "model": "DQN",
+      "path": "artifacts\\prospective_repair\\core48_20260930\\fits\\DQN_seed55\\DQN__v1_causal__fold0__seed55__20260930T001303390176Z_e1fb0686",
+      "seed": 55
+    },
+    {
+      "checkpoint_hash": "639158bdc2bd8feb30090a4ce9604285e7212507b75ec068c5219b01506ee5c2",
+      "completion_hash": "059398aea02e772478a9059bee4a76a8516b020edcca7e3d8db65c6be861fdc6",
+      "model": "AC_TD",
+      "path": "artifacts\\prospective_repair\\core48_20260930\\fits\\AC_TD_seed55\\AC_TD__v1_causal__fold0__seed55__20260930T001307546679Z_4fea1913",
+      "seed": 55
+    },
+    {
+      "checkpoint_hash": "e592391ba02035a3e400e7124ed07e445e965c3dccee3c0eabb70e00dbb25e48",
+      "completion_hash": "45d7f2f02d5f0933d08499c4cca57776524af1d27918d99ce58e2d1a806575eb",
+      "model": "SAC",
+      "path": "artifacts\\prospective_repair\\core48_20260930\\fits\\SAC_seed55\\SAC__v1_causal__fold0__seed55__20260930T001309770089Z_98bf97f2",
+      "seed": 55
+    }
+  ],
+  "fixed_ac_weight": 0.5,
+  "git_sha": "60af8a3cea610795a76d573cc61df63e0b559767",
+  "historical_window_status": "ALREADY_INSPECTED_EXPLORATORY",
+  "locked_at": "2026-09-30T00:41:43.229332+00:00",
+  "manifest_hash": "67e62153fbdc7123e0627a1d74fbc43bb13d6459a485bee4c11e065f7a7603c3",
+  "options_enabled": false,
+  "test_status": "NOT_EVALUATED_BY_THIS_EXPERIMENT"
+}

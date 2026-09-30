@@ -1,0 +1,42 @@
+{
+  "files": {
+    "AC_TD_seed11_trades.csv": "af7e8e4e9f28b07b5bfdd096b933545d71b122aeedcdc632c4029f0f2ed1ddfe",
+    "AC_TD_seed22_trades.csv": "48549ee00f637926d4c710d662ffc26c9b5b6f270a73716bed356538d88b1153",
+    "AC_TD_seed33_trades.csv": "02e0abb7103a44e6088024b8f3d7f7236261156274a3afba327a3e99cdb3aee0",
+    "AC_TD_seed44_trades.csv": "5de9da36d10d19c17be847e7907c63b7bc2f25c8c74fe4e5655d04b5675295c4",
+    "AC_TD_seed55_trades.csv": "a66f517ec8afb2c73f0af1bf2e733ee6e827916d0bb1a639aeb771a523b64f0b",
+    "DQN_seed11_trades.csv": "9b3d026a8627c0361c5e0e819f8fb95488efbccbd9a505cc5128af0e1bb34ccf",
+    "DQN_seed22_trades.csv": "2f131b1079faedc2720a695e3888e491e16b1da953cc607b44f50efbb6f2ba8a",
+    "DQN_seed33_trades.csv": "bf60e339cf2dcb793a8a257f5fc144797cd00ca37a3688293ac591c417f711ff",
+    "DQN_seed44_trades.csv": "e4931cebec45b2bedb7178e2f4bbaa57d907b88a80f0772e3a3dff3d673d3e0d",
+    "DQN_seed55_trades.csv": "afcb0b9ae6c08581c36769be3bb8ffe0946fbdc78d8145283ab7bcb9bee731a4",
+    "Fixed50_50_seed11_trades.csv": "195e0b0fd0f6349b619ddc56d11fb4fdfa36a0d4c0eaad38bdbd8edc8cd96d12",
+    "Fixed50_50_seed22_trades.csv": "3a2fd854f588213c43a9bf1faad4450a309edf80c4f5dde696318355eb2c6720",
+    "Fixed50_50_seed33_trades.csv": "267e3b25efc2fe22e589dc4efee5929966904717f51a3ee2998fce52ae750661",
+    "Fixed50_50_seed44_trades.csv": "9a6bd96d6f05bb8d94f3f01c79b13e1c95b317dd2ca80df7b452526e9d81e325",
+    "Fixed50_50_seed55_trades.csv": "8ffb1ac7557d6caa447ce39fa418d794202b84898729b06513672eca00a68b3c",
+    "HistoricalAdaptiveCore_seed11_trades.csv": "911f0618b88ff38e6b69391a24e76acb241d6b498109b90cda7e79efef33cfeb",
+    "HistoricalAdaptiveCore_seed22_trades.csv": "a7c1765c47a3b96ea07b63f9882100a20e0e2a6af2472ca1d5a8ae877f0d704c",
+    "HistoricalAdaptiveCore_seed33_trades.csv": "01bb4a5993416687fc88e8323b5adf4f77f71d1d8563003703dab736e20458b5",
+    "HistoricalAdaptiveCore_seed44_trades.csv": "c9c6f9bbc82a91fa56db02f15fb5815c56db6b5df8cb9f9723bb1c2a2f9bd918",
+    "HistoricalAdaptiveCore_seed55_trades.csv": "88db86649edde1e5f29e1f3672ea5f6ee0e08b7c6b505b6e88ce67ff30831a92",
+    "OPEN_RECEIPT.json": "dc51cc081441e49cd593520fca91893bcccb12cc946d0233e611ba86038bf6ab",
+    "PAIRED_DAY_BOOTSTRAP.csv": "5dae43e58cb0aad5f08c61e95b5c5064cd24d0c3f7e1b91080e2d2a385e22997",
+    "PAIRED_SEED_DIFFERENCES.csv": "bff9e59daecedcc47e95b1bf54cc0bd26c1eab6ccdda2e5ea9d1c7c2bed85d02",
+    "PER_SEED_RESULTS.csv": "0390eb21ec5774b0a0722746cc6628ad4267de5954dea5e01ec863f5e25236bf",
+    "SAC_seed11_trades.csv": "fb560bdb88f0040a0becd739ed906d3185329a1c37f52d42435257b0ed62b6bc",
+    "SAC_seed22_trades.csv": "bd207c04d9fd02ddaa774500e008c5341ff2b182a2fda66319b83b1017e2cffe",
+    "SAC_seed33_trades.csv": "7e0e136fa32313e2dd46056668ae2b9fe7b90f0a60c052f04214c8414411c8bb",
+    "SAC_seed44_trades.csv": "194e8731f271f2e6282147f833656fa0951ba1d5701fc801dc782fd774118e9b",
+    "SAC_seed55_trades.csv": "0939500fd770ae7ba220f870c076b61e7f70d300cf8531843a1c61b0e62b16bb",
+    "SUMMARY_MEAN_STD.csv": "b31810cf8369150a5027da2d46f7fac835dc62824df1d39a21b13d8c9b1243da"
+  },
+  "finished_at": "2026-09-30T00:42:23.641037+00:00",
+  "historical_preservation": {
+    "matched": 373,
+    "original_sha": "40da5866d145765e2d21c0c2dbfde036a1bc9fff"
+  },
+  "runs": 25,
+  "training_fits": 15,
+  "verdict": "COMPLETE_EXPLORATORY"
+}

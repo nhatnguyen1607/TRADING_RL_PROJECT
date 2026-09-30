@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "executed_at": "2026-09-30T00:48:23.483491+00:00",
+  "code_sha": "074ba6d358c46a3eea34c9a1de8669528281b42d",
+  "experiment_sha": "60af8a3cea610795a76d573cc61df63e0b559767",
+  "script_sha256": "8d755e4c5829d06a9c11b802f1a28189430ba745f1674292e88eb50cff6713b5",
+  "training_fits": 15,
+  "evaluation_logs": 25,
+  "common_sessions": 360,
+  "metrics_recomputed_from_logs": true,
+  "sample_std_ddof": 1,
+  "same_seed_pairing": true,
+  "validation_checkpoint_criterion_verified": true,
+  "checkpoint_action_and_equity_replays": 15,
+  "lock_before_evaluation": true,
+  "historical_preservation": {
+    "matched": 373,
+    "original_sha": "40da5866d145765e2d21c0c2dbfde036a1bc9fff"
+  },
+  "historical_audit_git_diff": "EMPTY",
+  "lockbox_2025": "CLOSED",
+  "files": {
+    "FIT_LINEAGE.csv": "edddde475cd470ff74db6fbe609e8c9eb2135bd272da3d41c9ac572838691188",
+    "TRADE_LOG_MANIFEST.csv": "3920e6b701e64752bf32bf83480466112136f8b34a8d14651ddc6d17dca79c61"
+  }
+}

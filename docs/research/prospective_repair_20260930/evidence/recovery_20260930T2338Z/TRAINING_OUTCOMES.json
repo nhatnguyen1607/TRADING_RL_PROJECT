@@ -1,0 +1,55 @@
+{
+  "outcomes": [
+    {
+      "exit_code": 0,
+      "model": "AC_TD",
+      "seed": 33
+    },
+    {
+      "exit_code": 0,
+      "model": "DQN",
+      "seed": 44
+    },
+    {
+      "exit_code": 0,
+      "model": "AC_TD",
+      "seed": 44
+    },
+    {
+      "exit_code": 0,
+      "model": "SAC",
+      "seed": 33
+    },
+    {
+      "exit_code": 0,
+      "model": "SAC",
+      "seed": 11
+    },
+    {
+      "exit_code": 0,
+      "model": "SAC",
+      "seed": 22
+    },
+    {
+      "exit_code": 0,
+      "model": "DQN",
+      "seed": 55
+    },
+    {
+      "exit_code": 0,
+      "model": "AC_TD",
+      "seed": 55
+    },
+    {
+      "exit_code": 0,
+      "model": "SAC",
+      "seed": 44
+    },
+    {
+      "exit_code": 0,
+      "model": "SAC",
+      "seed": 55
+    }
+  ],
+  "wall_seconds": 3824.3446982
+}

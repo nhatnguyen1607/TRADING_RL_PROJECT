@@ -1,0 +1,17 @@
+{
+  "config_hash": "e67065447d91eec697b1fe56b2465a595a1a4df0be461f838f2e4d3704c69f3d",
+  "created_at": "2026-09-29T18:32:59.091200+00:00",
+  "git_sha": "60af8a3cea610795a76d573cc61df63e0b559767",
+  "lockbox_2025": "CLOSED",
+  "original_preservation": {
+    "matched": 373,
+    "original_sha": "40da5866d145765e2d21c0c2dbfde036a1bc9fff"
+  },
+  "panel_hash": "e97890ff532f3c4b2e214821483ff5b51a204eea231a971f386371bb3b70ab07",
+  "scaler_hash": "00395d64dc26efc675509ff91c6156c5cb1ec5efaa206f9436f31641319131e3",
+  "scope": "PROSPECTIVE_REPAIR_EXPLORATORY_NOT_HISTORICAL_TABLE2",
+  "software_receipt": "artifacts\\prospective_repair\\software_20260930\\SOFTWARE_GATE.json",
+  "software_receipt_hash": "d3e93176fe2a72dcd430134b10ba2bf12e174373f86eb3bea69a15601356d602",
+  "source_manifest_hash": "2b1f4d3d2669046f8ea78e425c9d6bdd0cf833db7869d61cc2734b55310e3e47",
+  "split_hash": "c66be74f8cd5aaa0355f4509db184194c5e8de2bdd5426f9d2c8b7307e66554f"
+}

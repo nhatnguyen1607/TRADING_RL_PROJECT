@@ -1,0 +1,179 @@
+{
+  "ac": {
+    "algorithm": "ONLINE_TD",
+    "entropy": 0.002,
+    "imitation": 0.0,
+    "update_every": 4
+  },
+  "architecture": "GRU_1x64_LayerNorm_shared64_heads64_categorical8",
+  "asset_order": [
+    "SPY",
+    "SH",
+    "TLT"
+  ],
+  "bootstrap": {
+    "block_length": 20,
+    "samples": 2000,
+    "seed": 11
+  },
+  "dqn": {
+    "batch_size": 64,
+    "epsilon": [
+      1.0,
+      0.03,
+      0.985
+    ],
+    "replay_size": 20000,
+    "tau": 0.01,
+    "train_every": 4
+  },
+  "early_stopping": false,
+  "environment": {
+    "cache_arrays": true,
+    "max_total_allocation": 0.7,
+    "max_weight_delta": 0.08,
+    "transaction_cost": 0.001,
+    "window_size": 30
+  },
+  "episodes": 20,
+  "features": [
+    "SPY_Return",
+    "SPY_Dist_SMA20",
+    "SPY_Dist_SMA50",
+    "SPY_Open_rel",
+    "SPY_High_rel",
+    "SPY_Low_rel",
+    "SPY_Vol_rel",
+    "SPY_RSI",
+    "SPY_MACD",
+    "SPY_Momentum_10",
+    "SPY_Momentum_20",
+    "SPY_Momentum_60",
+    "SPY_Volatility_20",
+    "SPY_SMA20_Slope",
+    "SPY_SMA50_Slope",
+    "SPY_Trend_Regime",
+    "SH_Return",
+    "SH_Dist_SMA20",
+    "SH_Dist_SMA50",
+    "SH_Open_rel",
+    "SH_High_rel",
+    "SH_Low_rel",
+    "SH_Vol_rel",
+    "SH_RSI",
+    "SH_MACD",
+    "SH_Momentum_10",
+    "SH_Momentum_20",
+    "SH_Momentum_60",
+    "SH_Volatility_20",
+    "SH_SMA20_Slope",
+    "SH_SMA50_Slope",
+    "SH_Trend_Regime",
+    "TLT_Return",
+    "TLT_Dist_SMA20",
+    "TLT_Dist_SMA50",
+    "TLT_Open_rel",
+    "TLT_High_rel",
+    "TLT_Low_rel",
+    "TLT_Vol_rel",
+    "TLT_RSI",
+    "TLT_MACD",
+    "TLT_Momentum_10",
+    "TLT_Momentum_20",
+    "TLT_Momentum_60",
+    "TLT_Volatility_20",
+    "TLT_SMA20_Slope",
+    "TLT_SMA50_Slope",
+    "TLT_Trend_Regime"
+  ],
+  "gamma": 0.995,
+  "initial_balance": 10000.0,
+  "label": "PROSPECTIVE_REPAIR_EXPLORATORY_NOT_HISTORICAL_TABLE2",
+  "learning_rate": 0.0003,
+  "models": [
+    "DQN",
+    "AC_TD",
+    "SAC"
+  ],
+  "name": "CORE48_REPAIR_20260929",
+  "optimizer": "AdamW",
+  "outer_options": {
+    "cap": 0.15,
+    "enabled": false,
+    "max_weight_delta": 0.05,
+    "temperature": 1.0,
+    "window": 20
+  },
+  "ppo_epochs": 4,
+  "ppo_minibatch": 128,
+  "ppo_software_only": {
+    "clip_ratio": 0.2,
+    "entropy": 0.001,
+    "gae_lambda": 0.95,
+    "teacher_epochs": 0,
+    "value_coef": 0.5
+  },
+  "sac": {
+    "alpha": 0.05,
+    "batch_size": 128,
+    "replay_size": 50000,
+    "tau": 0.01,
+    "train_every": 1
+  },
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "selection": "CANONICAL_VALIDATION_SHARPE_EVERY_EPISODE_EARLIEST_TIE",
+  "state_shape": [
+    30,
+    52
+  ],
+  "teacher_epochs": 0,
+  "templates": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.699999988079071,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.699999988079071,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.699999988079071
+    ],
+    [
+      0.44999998807907104,
+      0.0,
+      0.25
+    ],
+    [
+      0.20000000298023224,
+      0.25,
+      0.25
+    ],
+    [
+      0.0,
+      0.4000000059604645,
+      0.30000001192092896
+    ],
+    [
+      0.30000001192092896,
+      0.20000000298023224,
+      0.20000000298023224
+    ]
+  ],
+  "weight_decay": 0.0001
+}

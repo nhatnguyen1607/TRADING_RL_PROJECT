@@ -1,0 +1,37 @@
+test_builder_chunk_invariance_and_true_count_weighted_mean (tests.repair.test_protocol.RepairedDataTests.test_builder_chunk_invariance_and_true_count_weighted_mean) ... FAIL
+
+======================================================================
+FAIL: test_builder_chunk_invariance_and_true_count_weighted_mean (tests.repair.test_protocol.RepairedDataTests.test_builder_chunk_invariance_and_true_count_weighted_mean)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\trading_rl_project\artifacts\prospective_repair\handoff_worktree\tests\repair\test_protocol.py", line 91, in test_builder_chunk_invariance_and_true_count_weighted_mean
+    np.testing.assert_allclose(a.P_IV_mean,expected,equal_nan=True)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\anaconda3\Lib\site-packages\numpy\testing\_private\utils.py", line 1691, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         verbose=verbose, header=header, equal_nan=equal_nan,
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         strict=strict)
+                         ^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\anaconda3\Lib\contextlib.py", line 85, in inner
+    return func(*args, **kwds)
+  File "C:\Users\ADMIN\anaconda3\Lib\site-packages\numpy\testing\_private\utils.py", line 889, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-07, atol=0
+
+Mismatched elements: 12 / 25 (48%)
+Max absolute difference among violations: 1.242
+Max relative difference among violations: 2.
+ ACTUAL: array([  nan, 0.337, 0.818, 1.443,   nan, 0.365, 0.874, 1.527,   nan,
+       0.393, 0.93 , 1.611,   nan, 0.421, 0.986, 1.695,   nan, 0.449,
+       1.042, 1.779,   nan, 0.477, 1.098, 1.863,   nan])
+ DESIRED: array([  nan, 0.337, 0.409, 0.481,   nan, 0.365, 0.437, 0.509,   nan,
+       0.393, 0.465, 0.537,   nan, 0.421, 0.493, 0.565,   nan, 0.449,
+       0.521, 0.593,   nan, 0.477, 0.549, 0.621,   nan])
+
+----------------------------------------------------------------------
+Ran 1 test in 1.193s
+
+FAILED (failures=1)

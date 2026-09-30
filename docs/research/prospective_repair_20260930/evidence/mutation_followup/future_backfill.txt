@@ -1,0 +1,15 @@
+test_no_backfill_and_feature_prefix (tests.repair.test_protocol.RepairedDataTests.test_no_backfill_and_feature_prefix) ... FAIL
+
+======================================================================
+FAIL: test_no_backfill_and_feature_prefix (tests.repair.test_protocol.RepairedDataTests.test_no_backfill_and_feature_prefix)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\trading_rl_project\artifacts\prospective_repair\handoff_worktree\tests\repair\test_protocol.py", line 55, in test_no_backfill_and_feature_prefix
+    self.assertTrue(before.Volatility_20.iloc[:20].isna().all())
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: np.False_ is not true
+
+----------------------------------------------------------------------
+Ran 1 test in 0.024s
+
+FAILED (failures=1)

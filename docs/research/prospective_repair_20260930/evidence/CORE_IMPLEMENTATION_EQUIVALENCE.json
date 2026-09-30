@@ -1,0 +1,79 @@
+{
+  "training_sha": "60af8a3cea610795a76d573cc61df63e0b559767",
+  "options_followup_sha": "e8d465ea1224c173668516527310cccd899cb5ce",
+  "files": [
+    {
+      "path": "training/repair/experiment.py",
+      "old_sha256": "c7edd0ac801c638490124b8ddf3c30aee2dfa45a5aa8ce645037203485d3c319",
+      "new_sha256": "c7edd0ac801c638490124b8ddf3c30aee2dfa45a5aa8ce645037203485d3c319",
+      "identical": true
+    },
+    {
+      "path": "training/v1/environment.py",
+      "old_sha256": "879623515025917e082fe2ab60545f75380b21698a00930e9049cdd2bf3815f7",
+      "new_sha256": "879623515025917e082fe2ab60545f75380b21698a00930e9049cdd2bf3815f7",
+      "identical": true
+    },
+    {
+      "path": "training/v1/accounting.py",
+      "old_sha256": "ab00bf85ac94c1199d1b0d0b188a8ef4148222abbfaaa0519375039d36d14f2a",
+      "new_sha256": "ab00bf85ac94c1199d1b0d0b188a8ef4148222abbfaaa0519375039d36d14f2a",
+      "identical": true
+    },
+    {
+      "path": "training/v1/data.py",
+      "old_sha256": "7eb2a251c08091d64ce472b698c9bbf71163935b3e2e20128183c861b3a33939",
+      "new_sha256": "7eb2a251c08091d64ce472b698c9bbf71163935b3e2e20128183c861b3a33939",
+      "identical": true
+    },
+    {
+      "path": "training/v1/ensemble.py",
+      "old_sha256": "85d353a65e5275385f9b26dafa4e755e6f4fb228fbed46303426254c1ed27f63",
+      "new_sha256": "85d353a65e5275385f9b26dafa4e755e6f4fb228fbed46303426254c1ed27f63",
+      "identical": true
+    },
+    {
+      "path": "training/v1/statistics.py",
+      "old_sha256": "574393fc4f644cb049edc816c74834132d9c9466a0320b0d6b8dce56c0318f2a",
+      "new_sha256": "574393fc4f644cb049edc816c74834132d9c9466a0320b0d6b8dce56c0318f2a",
+      "identical": true
+    },
+    {
+      "path": "agents/dqn_agent.py",
+      "old_sha256": "41b34a132784feee03a0c107c735bbfff5d0a723b71d30d4cd345dd33bc7d736",
+      "new_sha256": "41b34a132784feee03a0c107c735bbfff5d0a723b71d30d4cd345dd33bc7d736",
+      "identical": true
+    },
+    {
+      "path": "agents/ac_agent.py",
+      "old_sha256": "5f1cafa3de0ce42dda8d9a5b90741b227ec254aa03342a81a6c8edf044911f90",
+      "new_sha256": "5f1cafa3de0ce42dda8d9a5b90741b227ec254aa03342a81a6c8edf044911f90",
+      "identical": true
+    },
+    {
+      "path": "agents/sac_agent.py",
+      "old_sha256": "f0e14dbd06b55b34943ea027a0bbeaba5f79bf8a540d89412197971348e0cea8",
+      "new_sha256": "f0e14dbd06b55b34943ea027a0bbeaba5f79bf8a540d89412197971348e0cea8",
+      "identical": true
+    },
+    {
+      "path": "models/ac_net.py",
+      "old_sha256": "ab4b2d38f4c52d3398c00e00bcbfe1ead8fa44f45e701b6d697e03f184076e06",
+      "new_sha256": "ab4b2d38f4c52d3398c00e00bcbfe1ead8fa44f45e701b6d697e03f184076e06",
+      "identical": true
+    },
+    {
+      "path": "models/dqn_net.py",
+      "old_sha256": "4140237337572eaa7b7953339055fc84fd924f862a2e361bc46a8d3ce2c450f5",
+      "new_sha256": "4140237337572eaa7b7953339055fc84fd924f862a2e361bc46a8d3ce2c450f5",
+      "identical": true
+    }
+  ],
+  "unchanged_data_functions": [
+    "utc",
+    "align_events",
+    "core_panel"
+  ],
+  "changed_function": "build_options",
+  "scope": "NO_CORE48_MODEL_INPUT_SELECTION_OR_EVALUATION_CHANGE"
+}
