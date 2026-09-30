@@ -72,6 +72,13 @@ Sharpe-1.5*abs(MDD)-.35*turnover, T1, AC clamp[.25,.75], warmup5. This is not
 Meta+Options. Future outer options adapter: beta clamp[0,.15], final asset delta.05,
 prior completed canonical returns only; inner options hedge is a separate field.
 Unknown options/short-interest availability fails closed; no automatic one-day cure.
+Options builder follow-up: retain source_available_at separately; rolling-panel
+available_at is max of all20 required daily receipts, missing if any receipt is
+unknown. Warmup/nonfinite rows are ineligible. This assumes negligible processing
+latency after complete feeds arrive; it does not reconstruct actual historical panel
+completion. Repeated release timestamps remain ambiguous and as-of joining rejects
+them until an explicit version/aggregation rule is supplied. This changes only the
+disabled options adapter and not the frozen CORE48 training/data/configuration.
 
 Metrics from one equity-consistent ledger: final wealth, Sharpe, historical-convention
 Sortino (std of negative returns), MDD including initial capital, mean L1 turnover.

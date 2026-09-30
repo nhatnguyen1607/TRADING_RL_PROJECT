@@ -107,9 +107,27 @@ class RepairedDataTests(unittest.TestCase):
                 b.loc[:cutoff].iloc[:-1].drop(columns='built_at_utc'),atol=1e-12,rtol=1e-12)
             receipts=pd.DataFrame(dict(Date=a.index,available_at=a.quote_time_max+pd.Timedelta(hours=3)))
             known=build_options(p,receipts=receipts)
-            self.assertTrue(known.trading_eligible.all())
+            self.assertFalse(known.trading_eligible.iloc[:19].any())
+            self.assertTrue(known.available_at.iloc[19:].notna().all())
+            self.assertFalse(known.trading_eligible[known.Options_SPY_IVSkew_Z20.isna()].any())
             receipts.available_at-=pd.Timedelta(days=1)
             with self.assertRaises(ValueError):build_options(p,receipts=receipts)
+
+    def test_late_or_missing_dependency_blocks_rolling_panel(self):
+        raw=quotes();raw['C_IV']=.1;raw['P_IV']=.2
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)/'quotes.csv';raw.to_csv(path,index=False)
+            original=build_options(path)
+            receipts=pd.DataFrame(dict(Date=original.index,available_at=original.quote_time_max+pd.Timedelta(hours=3)))
+            late=receipts.available_at.iloc[-1]+pd.Timedelta(days=2)
+            receipts.iloc[5,1]=late
+            known=build_options(path,receipts=receipts)
+            self.assertTrue((known.available_at.iloc[19:25]==late).all())
+            self.assertTrue((known.source_available_at.iloc[19:25]<known.available_at.iloc[19:25]).all())
+            self.assertFalse(known.trading_eligible.iloc[:19].any())
+            missing=build_options(path,receipts=receipts.drop(receipts.index[5]))
+            self.assertTrue(missing.available_at.iloc[19:25].isna().all())
+            self.assertFalse(missing.trading_eligible.any())
 
 
 class RepairedModelTests(unittest.TestCase):

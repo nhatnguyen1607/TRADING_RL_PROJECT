@@ -1,5 +1,21 @@
 # TASK_STATUS.md
 
+## Options dependency follow-up while CORE48 executes (2026-09-30)
+
+CORE48_EXECUTION_SHA=60af8a3cea610795a76d573cc61df63e0b559767
+CORE48_STATUS=RUNNING_TECHNICAL_RECOVERY_EVALUATION_CLOSED
+OPTIONS_DEPENDENCY_STATUS=IMPLEMENTED_14_REPAIR_TESTS_PASS
+
+An isolated worktree adds max-availability across all20 rolling dependencies,
+retains source receipts and excludes warmup/nonfinite option rows. It does not
+change the ongoing core experiment. Historical options publication remains UNKNOWN.
+Initial coordinator/worker processes were absent on continuation;5 completed fits
+are preserved and missing fits restart with identical config in separate receipts.
+Original partial attempts remain hashed under the recovery directory. Final run
+status and aggregate results must be checked from completion receipts, not inferred
+from this implementation entry.2025 stays CLOSED.
+
+
 ## Prospective manuscript repair — implementation gate (2026-09-30)
 
 REPAIR_BRANCH=repair/prospective-paper-pipeline-20260929

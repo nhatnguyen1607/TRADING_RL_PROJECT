@@ -1,5 +1,31 @@
 # Upgrade V1 timestamp and no-lookahead policy
 
+## CORE48 manuscript repair supplement (2026-09-30)
+
+CORE48_REPAIR_20260929 is separately specified in
+`research/PROSPECTIVE_REPAIR_PROTOCOL.md`. It uses only authentic SPY/SH/TLT daily
+bars through2022-12-29: assumed availability23:00 America/New_York, decision23:30,
+next observed session close-event execution. The state already ends at the preceding
+session; do not apply an additional blanket feature shift. Actual daily vendor
+delivery and precise intraday close/fill times remain UNKNOWN. This supplement
+does not alter the prior V1 panel, historical results or the closed2025 lockbox.
+
+Unknown options/short-interest availability excludes these features from CORE48.
+The new options builder preserves raw quote clocks and source receipt separately
+from current processing time. A20-observation derived panel's earliest availability
+is the maximum of ALL20 required receipts; any missing dependency makes availability
+unknown. Warmup and nonfinite rows are ineligible. A receipt does not establish
+actual panel-completion latency or authenticate vendor provenance by itself.
+Generic as-of alignment rejects ambiguous repeated release timestamps, selects only
+backward by availability, carries at most7 calendar days and rejects observation
+age above10 calendar days. A new NaN release invalidates old values; never backfill.
+Options overlays additionally require hashed, calendar-matched release evidence.
+
+The CORE48 scaler fits only training rows after chronological split boundaries are
+fixed. All15 fresh seed/model fits and their validation-only selected checkpoints
+are hashed before evaluation opens. The2021-2022 window remains exploratory because
+it was previously inspected during method development.
+
 Version: V1 design freeze 2026-09-09, causal foundation and authoritative data implementation update 2026-09-10. Status: foundation/data implemented; trainable MetaGate pending. Governing method: Stateful Bounded Cost-Aware MetaGate. Historical identity remains `40da5866d145765e2d21c0c2dbfde036a1bc9fff`.
 
 Phase 4 implementation addendum (D036-D039): use the active authenticated Panel A specified in `docs/research/V1_DATASET_AND_PROVENANCE.md`. All six Yahoo ETF research bars use AdjClose/Close adjustment consistently; raw provider fields remain immutable. Tradable features use completed bars through t and still execute at the next close. Daily credit/VIX/rate context uses modeled next-SPY-session availability, with seven-calendar-day maximum carry from usable release. No price fill or future fill.

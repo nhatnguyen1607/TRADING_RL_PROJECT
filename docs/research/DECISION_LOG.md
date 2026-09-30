@@ -1,5 +1,24 @@
 # DECISION_LOG.md
 
+## D061 — Propagate options dependency availability (2026-09-30)
+Status: `SOFTWARE_REPAIR_ONLY_OPTIONS_EXPERIMENTS_BLOCKED`
+
+Inspection of the repaired builder found a remaining prospective adapter issue:
+the rolling20 feature can depend on an older quote-day delivered later than the
+current quote-day. Preserve source_available_at, derive panel available_at as the
+maximum of all20 required receipts, and reject unknown/warmup/nonfinite eligibility.
+This is a timestamp lower bound with declared negligible processing latency, not a
+vendor or historical panel-completion certificate. Test delayed and missing input
+releases, and inject the old current-row-only rule to confirm detection.
+
+Apply this follow-up in an isolated worktree while CORE48 fits execute unchanged
+at60af8a3cea610795a76d573cc61df63e0b559767. No CORE48 feature, model, selection,
+training budget, or accounting setting changes. The15-fit experiment remains
+independent; its first coordinator disappeared before evaluation, leaving5 completed
+fits and interrupted attempts. Technical recovery preserves bytes/logs and reuses
+only verified completed fits; no performance-driven retry or outcome tuning.
+
+
 ## D060 — Prospective core-panel repair authorized (2026-09-30)
 Status: `PREREGISTERED_IMPLEMENTATION_PENDING_EXECUTION_GATE`
 

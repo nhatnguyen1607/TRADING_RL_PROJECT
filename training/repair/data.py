@@ -106,6 +106,11 @@ def build_options(path, *, chunksize=500000, start='2015-01-01', end='2022-12-29
     receipts: optional daily Date, available_at with genuine timezone-aware delivery
     evidence. Without it, available_at remains NaT and trading eligibility is false.
     built_at is the CURRENT computation time, never historical panel availability.
+    source_available_at retains the supplied daily receipt. Derived available_at is
+    the maximum of all 20 receipts needed by the rolling panel; a missing receipt
+    invalidates availability. Warmup/nonfinite rows cannot be eligible. This is an
+    earliest-computable timestamp under negligible processing latency, not proof of
+    actual historical panel completion or authentication of supplied vendor evidence.
     """
     if chunksize<1:raise ValueError('Invalid chunk size')
     header=pd.read_csv(path,nrows=0)
@@ -156,7 +161,16 @@ def build_options(path, *, chunksize=500000, start='2015-01-01', end='2022-12-29
         r['available_at']=utc(r.available_at)
         daily['available_at']=r.set_index('Date').available_at.reindex(daily.index)
         if (daily.available_at<daily.quote_time_max).any():raise ValueError('Delivery before last quote')
-    daily['availability_status']=np.where(daily.available_at.notna(),'SUPPLIED_RECEIPT_REQUIRES_PROVENANCE','UNKNOWN')
+    # A trailing statistic cannot be known until EVERY contributing release is known.
+    # Keep the vendor receipt distinct from the panel's derived availability.
+    daily['source_available_at']=daily.available_at.copy()
+    dependency_times=[]
+    for i in range(len(daily)):
+        window=daily.source_available_at.iloc[max(0,i-19):i+1]
+        dependency_times.append(window.max() if len(window)==20 and window.notna().all() else pd.NaT)
+    daily['available_at']=pd.to_datetime(dependency_times,utc=True)
+    daily['availability_status']=np.where(daily.available_at.notna(),'SUPPLIED_RECEIPTS_REQUIRES_PROVENANCE','UNKNOWN_OR_WARMUP')
     daily['built_at_utc']=datetime.now(timezone.utc).isoformat()
-    daily['trading_eligible']=daily.available_at.notna()
+    required_features=['Options_'+col+'_Z20' for col in ['SPY_PutCallRatio','SPY_ATM_PutCallRatio','SPY_IVSkew']]
+    daily['trading_eligible']=daily.available_at.notna() & np.isfinite(daily[required_features]).all(axis=1)
     return daily
