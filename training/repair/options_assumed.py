@@ -103,7 +103,7 @@ def prepare(root,software_receipt):
     panel.attrs=dict(core_features=base,feature_cols=base+OPTIONS,asset_cols=['Close_SPY','Close_SH','Close_TLT'])
     panel.to_parquet(root/'panel.parquet');daily.to_parquet(root/'quote_daily.parquet')
     aligned['execution_session']=pd.Series(panel.index,index=panel.index).shift(-1)
-    aligned.to_csv(root/'TIMELINE.csv');dump(root/'CALENDAR_AUDIT.json',calendar_audit)
+    aligned.to_csv(root/'TIMELINE.csv',index_label='session');dump(root/'CALENDAR_AUDIT.json',calendar_audit)
     splits=[panel.loc[:'2019-12-31'],panel.loc['2020-01-02':'2021-07-27'],panel.loc['2021-07-28':'2022-12-29']]
     if any(len(s)<31 for s in splits):raise ValueError('Insufficient common split')
     split={}
@@ -127,7 +127,11 @@ def prepare(root,software_receipt):
     files=['CONFIG.json','SPLIT.json','SCALER.json','panel.parquet','quote_daily.parquet','TIMELINE.csv','CALENDAR_AUDIT.json','SOURCES.json','CORE48_PRESERVATION.json']
     manifest=dict(git_sha=sha,created_at=now(),files={n:sha256(root/n) for n in files},software_receipt=str(software_receipt),
       software_receipt_hash=sha256(software_receipt),historical_preservation=protected,lockbox_2025='CLOSED',scope=CONFIG['label'])
-    dump(root/'MANIFEST.json',manifest);return split
+    dump(root/'MANIFEST.json',manifest)
+    timeline=pd.read_csv(root/'TIMELINE.csv').set_index('session')
+    if not pd.DatetimeIndex(timeline.index).equals(panel.index):raise ValueError('Timeline roundtrip mismatch')
+    load(root)
+    return split
 
 def load(root):
     root=Path(root);m=json.loads((root/'MANIFEST.json').read_text())

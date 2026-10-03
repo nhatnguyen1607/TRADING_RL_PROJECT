@@ -19,6 +19,13 @@ def daily():
     return d,dates
 
 class OptionsAssumedTests(unittest.TestCase):
+    def test_timeline_roundtrip_named_market_index(self):
+        d,dates=daily();a,_=o.align_assumed(d,dates,dates)
+        market=dates.rename('Date');a=a.loc[market]
+        with tempfile.TemporaryDirectory() as folder:
+            p=Path(folder)/'timeline.csv';a.to_csv(p,index_label='session')
+            result=pd.read_csv(p).set_index('session')
+            self.assertTrue(pd.DatetimeIndex(result.index).equals(market))
     def test_previous_session_and_dst_clock(self):
         d,dates=daily();a,_=o.align_assumed(d,dates,dates)
         self.assertEqual(a.loc[dates[30],'quote_session'],dates[29])
@@ -52,7 +59,7 @@ class OptionsAssumedTests(unittest.TestCase):
             np.testing.assert_array_equal(logs[0].action_index,logs[1].action_index)
     def test_resume_network_optimizer_rng_replay_parity(self):
         torch.set_num_threads(1)
-        f=frame(48);f.attrs['core_features']=['signal']
+        f=frame(170);f.attrs['core_features']=['signal']
         for model in ['DQN','AC_TD','AC_PPO','SAC']:
             seed_everything(11);e=o.environment(f,f.index[30],f.index[-1],11,'resume')
             a=core.make_agent(e,model);core.train_epoch(e,a,model)
