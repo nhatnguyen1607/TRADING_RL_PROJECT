@@ -19,6 +19,21 @@ def daily():
     return d,dates
 
 class OptionsAssumedTests(unittest.TestCase):
+    def test_legacy_normalization_exceeds_delta(self):
+        from training.v1.environment import CausalPortfolioEnv
+        f=frame();f.attrs['core_features']=['signal'];env=o.environment(f,f.index[30],f.index[-1],11,'legacy_defect')
+        env.weights=np.array([.7,0,0])
+        actual=CausalPortfolioEnv._smooth_target_weights(env,np.array([.2,.25,.25]))
+        self.assertGreater(abs(actual-env.weights).max(),.09)
+    def test_strict_delta_cap_property(self):
+        f=frame();f.attrs['core_features']=['signal'];env=o.environment(f,f.index[30],f.index[-1],11,'strict')
+        rng=np.random.default_rng(11)
+        cases=[(np.array([.7,0,0]),np.array([.2,.25,.25]))]
+        cases += [(rng.dirichlet(np.ones(3))*.7,rng.dirichlet(np.ones(3))*.7) for _ in range(1000)]
+        for previous,target in cases:
+            env.weights=previous;actual=env._smooth_target_weights(target)
+            self.assertLessEqual(abs(actual-previous).max(),.05+1e-12)
+            self.assertLessEqual(actual.sum(),.7+1e-12);self.assertTrue((actual>=0).all())
     def test_timeline_roundtrip_named_market_index(self):
         d,dates=daily();a,_=o.align_assumed(d,dates,dates)
         market=dates.rename('Date');a=a.loc[market]

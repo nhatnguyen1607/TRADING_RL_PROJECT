@@ -1,4 +1,4 @@
-# OPTIONS_ASSUMED_20261003 - frozen exploratory protocol
+# OPTIONS_ASSUMED_STRICT_20261003 - frozen exploratory protocol
 
 User authorization on 2026-10-03 permits a new assumption-based options experiment.
 This supersedes the requirement for authenticated vendor delivery ONLY for this
@@ -98,3 +98,20 @@ Software tests, train-only one-epoch pilot, global selection lock, deterministic
 checkpoint/log replay and protected artifact hashes precede final reporting.
 New outputs under artifacts/options_assumed_20261003 only. Historical Table2 stays;
 new six-row table may be proposed only after all 30 model/seed results complete.
+
+
+## Pre-evaluation correctness amendment: strict smoothing
+
+Synthetic counterexample found after initial fits started but BEFORE evaluation:
+legacy clip-then-total-renormalize maps [.7,0,0] toward [.2,.25,.25] to
+[.6066667,.0466667,.0466667], violating the .05 per-asset bound. Stop and preserve
+the initial final_run namespace (7 completed fits plus partials at stop), marked
+SUPERSEDED_BEFORE_EVALUATION; none enters the new table. No evaluation inspected.
+
+The strict new namespace uses StrictDeltaEnv only in this new runner. Clip each
+delta, apply decreases, then proportionally scale positive increments to remaining
+risky capacity. Never renormalize previous holdings downward beyond their bound.
+A1000-case property test plus exact corner case proves the tested constraints;
+a separate historical-defect test retains the old behavior as evidence. All25
+experts must be freshly trained under this same strict rule; old/CORE48 code stays
+unchanged. Training budget, features, splits, validation selection and seeds unchanged.

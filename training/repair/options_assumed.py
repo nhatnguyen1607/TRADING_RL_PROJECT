@@ -24,9 +24,10 @@ SEEDS=[11,22,33,44,55]
 ALGORITHMS={'DQN':'DQN','AC':'AC_TD','SAC':'SAC','OptionsDQN':'DQN','OptionsPPO':'AC_PPO'}
 OPTIONS=['Options_SPY_PutCallRatio_Z20','Options_SPY_ATM_PutCallRatio_Z20','Options_SPY_IVSkew_Z20']
 ENV={**core.ENV,'max_weight_delta':.05}
-CONFIG={**copy.deepcopy(core.CONFIG),'name':'OPTIONS_ASSUMED_20261003',
+CONFIG={**copy.deepcopy(core.CONFIG),'name':'OPTIONS_ASSUMED_STRICT_20261003',
  'label':'EXPLORATORY_ASSUMED_AVAILABILITY_NOT_HISTORICAL_PIT',
  'models':list(ALGORITHMS),'environment':ENV,'teacher_epochs':0,
+ 'smoothing':'clip each delta; apply decreases; scale positive increments only to remaining risky capacity',
  'inner_hedge':'DISABLED; excluded historical stress composites, not a historical reproduction',
  'outer_options':dict(enabled=True,cap=.15,max_weight_delta=.05,temperature=1.,window=20,
  score='annualized Sharpe - 1.5 abs(MDD) - .35 mean turnover; prior rows only',
@@ -75,11 +76,25 @@ def align_assumed(daily,calendar,decisions):
     joined['availability_evidence']='ASSUMPTION_NOT_VENDOR_RECEIPT'
     return joined.set_index('session'),dict(missing=[str(x.date()) for x in missing],extra=[str(x.date()) for x in extra])
 
+class StrictDeltaEnv(CausalPortfolioEnv):
+    """Preserve both the allocation cap AND each asset's absolute delta bound."""
+    def _smooth_target_weights(self,target_weights):
+        previous=np.asarray(self.weights,dtype=np.float64)
+        delta=np.clip(np.asarray(target_weights,dtype=np.float64)-previous,-self.max_weight_delta,self.max_weight_delta)
+        decreased=previous+np.minimum(delta,0.)
+        increases=np.maximum(delta,0.)
+        capacity=max(0.,self.max_total_allocation-float(decreased.sum()))
+        if increases.sum()>capacity:increases*=capacity/float(increases.sum())
+        result=decreased+increases
+        if (result< -1e-12).any() or result.sum()>self.max_total_allocation+1e-12 or (abs(result-previous)>self.max_weight_delta+1e-12).any():raise ValueError('Smoothing constraints violated')
+        return result
+
+
 def environment(panel,start,end,seed,run_id,model='DQN'):
     f=panel.iloc[max(0,panel.index.get_loc(pd.Timestamp(start))-30):panel.index.get_loc(pd.Timestamp(end))+1].copy()
     features=panel.attrs['core_features']+(OPTIONS if model.startswith('Options') else [])
     f.attrs=dict(feature_cols=features,asset_cols=['Close_SPY','Close_SH','Close_TLT'])
-    return CausalPortfolioEnv(f,score_start=start,score_end=end,seed=seed,fold=0,run_id=run_id,**ENV)
+    return StrictDeltaEnv(f,score_start=start,score_end=end,seed=seed,fold=0,run_id=run_id,**ENV)
 
 def prepare(root,software_receipt):
     root=Path(root)
@@ -317,6 +332,9 @@ def verify(root):
     for seed in SEEDS:
         for name,replay in streams(root,seed).items():
             p=output/f'{name}_seed{seed}_trades.csv';saved=pd.read_csv(p,float_precision='round_trip')
+            previous=np.stack(replay.previous_weights);executed=np.stack(replay.executed_weights)
+            assert abs(executed-previous).max()<=.05+1e-12
+            assert (executed>=0).all() and (executed.sum(axis=1)<=.7+1e-12).all()
             assert pd.DatetimeIndex(saved.date).equals(panel.loc[split['test_start']:split['test_end']].index)
             for col in ['net_return','next_value','turnover','cost_dollars']:
                 np.testing.assert_allclose(saved[col],replay[col],rtol=1e-12,atol=1e-10)

@@ -1,5 +1,13 @@
 # TASK_STATUS.md
 
+## Pre-evaluation smoothing correction (2026-10-03)
+
+Synthetic corner case confirms legacy cap renormalization can violate delta.05.
+Stop initial new experiment before evaluation, preserve all7 completed fits and
+partials. New strict namespace retrains all25 from scratch with positive-increment
+capacity scaling. No outcome-based change; 373 historical files and CORE48 untouched.
+See OPTIONS_ASSUMED_PROTOCOL_20261003.md correctness amendment.2025 CLOSED.
+
 ## Options assumed-availability experiment (2026-10-03)
 
 EXISTS_BUT_PARTIAL extended; implementation pending same-SHA gate and pilot.
