@@ -1,5 +1,16 @@
 # TASK_STATUS.md
 
+## Options assumed-availability experiment (2026-10-03)
+
+EXISTS_BUT_PARTIAL extended; implementation pending same-SHA gate and pilot.
+User explicitly authorizes assumption-based exploratory options training with
+five seeds; historical PIT remains unverified. See OPTIONS_ASSUMED_PROTOCOL_20261003.md.
+New branch repair/options-five-seed-assumed-20261003 starts at ccd18938f99118bbfbb9386d2936634389a968a8.
+No old/CORE48 outputs reused. All25 fresh fits must precede30 table results.
+2025 CLOSED. Earlier BLOCKED entries apply to verified-delivery protocols, not
+this newly authorized reduced-feature assumption-based experiment.
+
+
 ## Prospective repair delivery (2026-09-30)
 
 REPAIR_STATUS=PASS_WITH_LIMITATIONS

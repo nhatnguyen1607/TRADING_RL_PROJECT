@@ -1,5 +1,17 @@
 # DECISION_LOG.md
 
+## D063 - User-authorized assumed options timing (2026-10-03)
+
+New scoped protocol permits explicit assumed completion/availability without
+claiming recovered vendor PIT. Exclude unproven short interest/composites; three
+SPY quote-derived features only. Reuse canonical core and train25 new experts on
+one calendar,20 episodes,teacher0,validation-only selection,seeds11/22/33/44/55.
+Same .70 risky cap/.05 delta/.001 fee for every strategy. Outer beta .15/window20.
+Missing quote carry <=7 calendar days; exclude extra dates before rolling.
+No test-selected changes; all25 checkpoint lock before exploratory evaluation.
+See OPTIONS_ASSUMED_PROTOCOL_20261003.md. Historical and CORE48 remain immutable.
+
+
 ## D062 - Preserve completed exploratory negative result (2026-09-30)
 
 Status: PASS_WITH_LIMITATIONS / NEGATIVE_RESULT; options and exact historical
