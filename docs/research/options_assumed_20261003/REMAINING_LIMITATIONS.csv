@@ -1,0 +1,7 @@
+issue,status,needed
+Historical Table2 exact reproduction,BLOCKED,Original processed data/scalers/weights/complete run lineage and SAC log
+Authenticated historical options availability,UNKNOWN,"Vendor identity, delivery/release and revision receipts; actual aggregate completion"
+Short interest/composites,EXCLUDED,Publication timestamps and vintages
+13 missing / 10 extra cause,UNRESOLVED_CAUSE_POLICY_DECLARED,Vendor reference-day and gaps explanation; independent calendar authority
+New assumed-timing options DQN/PPO/ensemble/Meta,COMPLETE_EXPLORATORY,None for the scoped experiment; cannot relabel as verified historical PIT
+Untouched confirmation,NOT_OPENED,Independent unexamined period and preregistration; 2025 CLOSED

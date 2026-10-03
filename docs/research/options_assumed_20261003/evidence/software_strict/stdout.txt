@@ -1,0 +1,2 @@
+Warning: ^VIX unavailable; using SPY rolling realized volatility as a local fallback for this run.
+Warning: ^VIX unavailable; using SPY rolling realized volatility as a local fallback for this run.

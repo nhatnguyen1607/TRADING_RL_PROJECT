@@ -1,0 +1,50 @@
+test_A_scaler_boundary (tests.v1.test_core.AcceptanceTests.test_A_scaler_boundary) ... ok
+test_B_future_macro_vix_availability_fixture (tests.v1.test_core.AcceptanceTests.test_B_future_macro_vix_availability_fixture) ... ok
+test_B_technical_and_state_perturbation (tests.v1.test_core.AcceptanceTests.test_B_technical_and_state_perturbation) ... ok
+test_C_future_options (tests.v1.test_core.AcceptanceTests.test_C_future_options) ... ok
+test_D_no_backfill (tests.v1.test_core.AcceptanceTests.test_D_no_backfill) ... ok
+test_F_delayed_execution (tests.v1.test_core.AcceptanceTests.test_F_delayed_execution) ... ok
+test_K_availability (tests.v1.test_core.AcceptanceTests.test_K_availability) ... ok
+test_H_canonical (tests.v1.test_core.AccountingTests.test_H_canonical) ... ok
+test_artifact_idempotence_preserves_exact_newlines (tests.v1.test_core.UnitTests.test_artifact_idempotence_preserves_exact_newlines) ... ok
+test_explicit_legacy (tests.v1.test_core.UnitTests.test_explicit_legacy) ... ok
+test_invalid_prices_and_targets (tests.v1.test_core.UnitTests.test_invalid_prices_and_targets) ... ok
+test_legacy_fixed_options_meta (tests.v1.test_legacy.LegacyRegressionTests.test_legacy_fixed_options_meta) ... ok
+test_L_provenance_and_immutability (tests.v1.test_registry_stats.RegistryTests.test_L_provenance_and_immutability) ... ok
+test_seeds_repeat_environment_action_and_dataloader (tests.v1.test_registry_stats.RegistryTests.test_seeds_repeat_environment_action_and_dataloader) ... ok
+test_paired_identity_mismatch_and_aggregate (tests.v1.test_registry_stats.StatisticsTests.test_paired_identity_mismatch_and_aggregate) ... ok
+test_historical_backfill_has_future_dependency (tests.v1.test_manuscript_audit.ManuscriptAuditTests.test_historical_backfill_has_future_dependency) ... ok
+test_historical_scaler_exposes_validation_contamination (tests.v1.test_manuscript_audit.ManuscriptAuditTests.test_historical_scaler_exposes_validation_contamination) ... ok
+test_historical_technical_features_are_prefix_invariant (tests.v1.test_manuscript_audit.ManuscriptAuditTests.test_historical_technical_features_are_prefix_invariant) ... ok
+test_neural_actions_and_account_state_are_prefix_invariant (tests.v1.test_manuscript_audit.ManuscriptAuditTests.test_neural_actions_and_account_state_are_prefix_invariant) ... ok
+test_outer_beta_exact_formula_and_warmup (tests.v1.test_manuscript_audit.ManuscriptAuditTests.test_outer_beta_exact_formula_and_warmup) ... ok
+test_outer_beta_excludes_current_future_and_old_returns (tests.v1.test_manuscript_audit.ManuscriptAuditTests.test_outer_beta_excludes_current_future_and_old_returns) ... ok
+test_asof_actual_availability_stale_and_missing (tests.repair.test_protocol.RepairedDataTests.test_asof_actual_availability_stale_and_missing) ... ok
+test_builder_chunk_invariance_and_true_count_weighted_mean (tests.repair.test_protocol.RepairedDataTests.test_builder_chunk_invariance_and_true_count_weighted_mean) ... ok
+test_duplicate_and_unordered_calendar (tests.repair.test_protocol.RepairedDataTests.test_duplicate_and_unordered_calendar) ... ok
+test_invalid_split_or_scaler_cannot_enter_training (tests.repair.test_protocol.RepairedDataTests.test_invalid_split_or_scaler_cannot_enter_training) ... ok
+test_late_or_missing_dependency_blocks_rolling_panel (tests.repair.test_protocol.RepairedDataTests.test_late_or_missing_dependency_blocks_rolling_panel) ... ok
+test_no_backfill_and_feature_prefix (tests.repair.test_protocol.RepairedDataTests.test_no_backfill_and_feature_prefix) ... ok
+test_options_prefix_and_receipt_clock (tests.repair.test_protocol.RepairedDataTests.test_options_prefix_and_receipt_clock) ... ok
+test_train_only_scaler_future_mutation (tests.repair.test_protocol.RepairedDataTests.test_train_only_scaler_future_mutation) ... ok
+test_unknown_timezone_and_ambiguous_release_fail (tests.repair.test_protocol.RepairedDataTests.test_unknown_timezone_and_ambiguous_release_fail) ... ok
+test_beta_warmup_cap_and_future_mutation (tests.repair.test_protocol.RepairedModelTests.test_beta_warmup_cap_and_future_mutation) ... ok
+test_checkpoint_roundtrip_all_models_and_ppo_software_smoke (tests.repair.test_protocol.RepairedModelTests.test_checkpoint_roundtrip_all_models_and_ppo_software_smoke) ... ok
+test_eight_template_indices_and_categorical_ac (tests.repair.test_protocol.RepairedModelTests.test_eight_template_indices_and_categorical_ac) ... ok
+test_no_extra_feature_shift_and_execution_order (tests.repair.test_protocol.RepairedModelTests.test_no_extra_feature_shift_and_execution_order) ... ok
+test_outer_overlay_requires_provenance_and_actual_delta (tests.repair.test_protocol.RepairedModelTests.test_outer_overlay_requires_provenance_and_actual_delta) ... ok
+test_extras_excluded_before_rolling (tests.repair.test_options_assumed.OptionsAssumedTests.test_extras_excluded_before_rolling) ... ok
+test_future_quote_mutation_prefix_features_actions (tests.repair.test_options_assumed.OptionsAssumedTests.test_future_quote_mutation_prefix_features_actions) ... ok
+test_legacy_normalization_exceeds_delta (tests.repair.test_options_assumed.OptionsAssumedTests.test_legacy_normalization_exceeds_delta) ... ok
+test_missing_stale_and_no_future_fill (tests.repair.test_options_assumed.OptionsAssumedTests.test_missing_stale_and_no_future_fill) ... ok
+test_overlay_same_seed_caps_and_prefix (tests.repair.test_options_assumed.OptionsAssumedTests.test_overlay_same_seed_caps_and_prefix) ... ok
+test_previous_session_and_dst_clock (tests.repair.test_options_assumed.OptionsAssumedTests.test_previous_session_and_dst_clock) ... ok
+test_quote_after_completion_and_duplicates_rejected (tests.repair.test_options_assumed.OptionsAssumedTests.test_quote_after_completion_and_duplicates_rejected) ... ok
+test_resume_network_optimizer_rng_replay_parity (tests.repair.test_options_assumed.OptionsAssumedTests.test_resume_network_optimizer_rng_replay_parity) ... ok
+test_strict_delta_cap_property (tests.repair.test_options_assumed.OptionsAssumedTests.test_strict_delta_cap_property) ... ok
+test_timeline_roundtrip_named_market_index (tests.repair.test_options_assumed.OptionsAssumedTests.test_timeline_roundtrip_named_market_index) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 83.226s
+
+OK

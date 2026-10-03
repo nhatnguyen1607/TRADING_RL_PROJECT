@@ -1,5 +1,31 @@
 # Upgrade V1 timestamp and no-lookahead policy
 
+## Explicit assumed-options protocol (2026-10-03)
+
+User-authorized `OPTIONS_ASSUMED_STRICT_20261003` is a separate exploratory
+experiment, specified in `research/OPTIONS_ASSUMED_PROTOCOL_20261003.md` with
+completed evidence in `research/options_assumed_20261003/REPORT.md`.
+It does NOT claim verified historical vendor delivery or supersede CORE48's
+exclusions. The original strict verified-release adapter remains unchanged.
+
+Three SPY quote-derived z20 features only; no short-interest/credit composites.
+Preserve original quote clocks; ASSUME aggregate completion at23:00 New York,
+embargo until next observed SPY session00:00, decision23:30, execution following
+observed SPY close event. `available_at_assumed` is explicitly an assumption.
+Exclude outside-calendar quote dates before rolling; missing quotes backward
+carry at most7calendar days from quote session; fail internal nonfinite gaps.
+No quote/price fabrication. The new panel has1198train/395validation/360evaluation
+rows, identical dates across all six primary models. Market state already ends
+before execution; the extra options embargo does not shift all market features.
+Wall-clock arithmetic precedes timezone localization to preserve DST cutoffs.
+
+All25 fresh experts are locked before evaluation; the already inspected2021-2022
+period remains exploratory. Vendor availability/revisions and causes of calendar
+anomalies remain unverified. 2025 remains closed. StrictDeltaEnv fixes the newly
+confirmed clip-then-renormalize delta violation only in the new runner; legacy
+andCORE48 code/results remain unchanged. See separate defect and property tests.
+
+
 ## CORE48 manuscript repair supplement (2026-09-30)
 
 CORE48_REPAIR_20260929 is separately specified in

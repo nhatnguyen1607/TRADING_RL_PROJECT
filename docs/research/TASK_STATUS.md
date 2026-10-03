@@ -1,5 +1,34 @@
 # TASK_STATUS.md
 
+## Completed options assumed-timing five-seed experiment (2026-10-03)
+
+OPTIONS_ASSUMED_STRICT_STATUS=COMPLETE_EXPLORATORY_WITH_ASSUMPTIONS
+EXECUTION_SHA=c2fddeee9f735d87aef70786c6c5a05be29e5d73
+TRAINED_EXPERTS=25
+RESULT_ROWS=30
+COMMON_EVALUATION_SESSIONS=360
+CHECKPOINT_REPLAYS=25
+TRADE_LOG_REPLAYS=40
+TESTS_PASS=45
+HISTORICAL_HASH_MATCHES=373
+CORE48_PRESERVED=YES
+FINAL_LOCKBOX_2025=CLOSED
+
+All25 fresh fits and40 logs passed replay; independent selected-checkpoint audit
+verified optimizer counts, seed/source/scaler/split identities. Repeated bootstrap
+from saved logs matches. All40 logs satisfy strict delta.05 and risky cap.70.
+Valid train/evaluation/replay wall11916.833s (198.61min); strict train-only pilot
+275.912s separate. The rejected pre-evaluation smoothing run (17.546min,7completed
+fits plus partials) remains preserved and excluded from results.
+MetaOptions minus fixed wealth+35.84USD, conditional95%CI[-49.92,129.49]; Sharpe
+-0.02839,CI[-0.12109,0.08211]. No established wealth/Sharpe advantage. All six mean
+terminal wealth values below initial10000. No outcome tuning. Vendor timing and
+revision provenance remain UNKNOWN; new scope relies on explicit assumptions.
+Delivery: docs/research/options_assumed_20261003/REPORT.md. HistoricalTable2 and
+old BLOCKED rows unchanged; new scoped mapping records four completed options items.
+Earlier entries below describe superseded intermediate states, not current status.
+
+
 ## Pre-evaluation smoothing correction (2026-10-03)
 
 Synthetic corner case confirms legacy cap renormalization can violate delta.05.

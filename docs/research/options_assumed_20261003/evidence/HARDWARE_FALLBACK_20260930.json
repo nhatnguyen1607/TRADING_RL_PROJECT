@@ -1,0 +1,14 @@
+{
+  "captured_utc": "2026-09-29T18:44:38.759365+00:00",
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+  "logical_cpus": 20,
+  "physical_cpus": 14,
+  "memory_bytes": 16869548032,
+  "os": "Windows-11-10.0.22631-SP0",
+  "python": "3.13.5",
+  "device": "CPU",
+  "workers": 4,
+  "threads_per_worker": 1,
+  "scope": "CURRENT_NOT_HISTORICAL",
+  "method": "registry_platform_psutil; CIM access denied"
+}

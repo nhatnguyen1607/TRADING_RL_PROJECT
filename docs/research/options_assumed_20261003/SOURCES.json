@@ -1,0 +1,80 @@
+[
+  {
+    "adjustment": "OHLC * AdjClose/Close; raw volume; retrieval vintage not historical revisions",
+    "available_at": "ASSUMED session date 23:00 America/New_York, NOT vendor receipt",
+    "decision_time": "session date 23:30 America/New_York",
+    "end": "2022-12-29 00:00:00",
+    "execution_time": "following observed session CLOSE event; exact wall-clock UNKNOWN",
+    "missing_price_fill": "FORBIDDEN",
+    "observation_time": "session close; exact historical intraday time UNKNOWN",
+    "path": "data\\v1_external_raw\\phase4_2015_2025_attempt2\\yahoo\\SPY\\response.json",
+    "receipt": "data\\v1_external_raw\\phase4_2015_2025_attempt2\\yahoo\\SPY\\receipt.json",
+    "receipt_sha256": "9823b25f354aa4da026e39dbcf63a7a5d2405512cdb541b7d3e4df91810332b1",
+    "retrieval_utc": "2026-09-10T08:37:12.580672+00:00",
+    "sha256": "223e9cb8c6b0a249a7d0f02614ff040c14cf98672e3629fd7cf33e762d77a780",
+    "start": "2015-01-02 00:00:00",
+    "status": "INCLUDED_WITH_MODELED_AVAILABILITY",
+    "symbol": "SPY",
+    "timezone": "America/New_York"
+  },
+  {
+    "adjustment": "OHLC * AdjClose/Close; raw volume; retrieval vintage not historical revisions",
+    "available_at": "ASSUMED session date 23:00 America/New_York, NOT vendor receipt",
+    "decision_time": "session date 23:30 America/New_York",
+    "end": "2022-12-29 00:00:00",
+    "execution_time": "following observed session CLOSE event; exact wall-clock UNKNOWN",
+    "missing_price_fill": "FORBIDDEN",
+    "observation_time": "session close; exact historical intraday time UNKNOWN",
+    "path": "data\\v1_external_raw\\phase4_2015_2025_attempt2\\yahoo\\SH\\response.json",
+    "receipt": "data\\v1_external_raw\\phase4_2015_2025_attempt2\\yahoo\\SH\\receipt.json",
+    "receipt_sha256": "16857542942f88cae5630526a3d0490035a821fd404abd1cbf723c6990c654a4",
+    "retrieval_utc": "2026-09-10T08:37:14.071107+00:00",
+    "sha256": "aadee27aaff9d5fec260670dedad9f06f6ee07e6c322c7c7c224933d563c34eb",
+    "start": "2015-01-02 00:00:00",
+    "status": "INCLUDED_WITH_MODELED_AVAILABILITY",
+    "symbol": "SH",
+    "timezone": "America/New_York"
+  },
+  {
+    "adjustment": "OHLC * AdjClose/Close; raw volume; retrieval vintage not historical revisions",
+    "available_at": "ASSUMED session date 23:00 America/New_York, NOT vendor receipt",
+    "decision_time": "session date 23:30 America/New_York",
+    "end": "2022-12-29 00:00:00",
+    "execution_time": "following observed session CLOSE event; exact wall-clock UNKNOWN",
+    "missing_price_fill": "FORBIDDEN",
+    "observation_time": "session close; exact historical intraday time UNKNOWN",
+    "path": "data\\v1_external_raw\\phase4_2015_2025_attempt2\\yahoo\\TLT\\response.json",
+    "receipt": "data\\v1_external_raw\\phase4_2015_2025_attempt2\\yahoo\\TLT\\receipt.json",
+    "receipt_sha256": "677f3cc421ca2ad633823e77acb30d24930ddbcc6720942bca8d9c5cb468662e",
+    "retrieval_utc": "2026-09-10T08:37:14.809328+00:00",
+    "sha256": "f5321668ad44ff7a863abdc0cb0dcdca3b82eba2eea189363a23efdcb53ef86f",
+    "start": "2015-01-02 00:00:00",
+    "status": "INCLUDED_WITH_MODELED_AVAILABILITY",
+    "symbol": "TLT",
+    "timezone": "America/New_York"
+  },
+  {
+    "availability": {
+      "completion": "quote session 23:00 America/New_York ASSUMED",
+      "decision": "23:30 America/New_York",
+      "eligibility": "next observed SPY session 00:00; strictly previous-session quotes",
+      "execution": "following SPY close event; wall clock UNKNOWN",
+      "extra": "exclude non-SPY quote days BEFORE 20-observation rolling statistics",
+      "missing": "backward carry only; fail internal gaps",
+      "revision": "retrieval vintage, not PIT revision archive",
+      "stale": "maximum 7 calendar days since latest contributing quote",
+      "vendor_delivery": "UNKNOWN"
+    },
+    "excluded": "short interest, credit composites, options-derived equity OHLC",
+    "feature_order": [
+      "Options_SPY_PutCallRatio_Z20",
+      "Options_SPY_ATM_PutCallRatio_Z20",
+      "Options_SPY_IVSkew_Z20"
+    ],
+    "path": "data\\external\\spy_eod_total.csv",
+    "sha256": "245841a96854a037ff640266768e9046ae5bc0d28472859461d47ee93024ee7e",
+    "status": "INCLUDED_ASSUMPTION_ONLY",
+    "symbol": "SPY_OPTIONS",
+    "vendor_delivery": "UNKNOWN"
+  }
+]

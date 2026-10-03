@@ -1,0 +1,62 @@
+{
+  "fits": [
+    {
+      "best_epoch": 1,
+      "checkpoint": "artifacts\\options_assumed_20261003\\strict_run\\pilot\\DQN_seed11\\BEST_epoch01.pt",
+      "checkpoint_hash": "4eb719a14792f39e03ad21942a62b2a4f767d6b721800241cd616e4df120cb13",
+      "finished_at": "2026-10-03T06:19:31.871167+00:00",
+      "manifest_hash": "b6da1c3351ddbfd111deb408681df585f9aa9255d5af850aefb12b84473e49e1",
+      "model": "DQN",
+      "pilot": true,
+      "seconds": 9.471555299999636,
+      "seed": 11
+    },
+    {
+      "best_epoch": 1,
+      "checkpoint": "artifacts\\options_assumed_20261003\\strict_run\\pilot\\AC_seed11\\BEST_epoch01.pt",
+      "checkpoint_hash": "461aff59cdee1b5ea5e2d1ae476345e22ee2e9b91ed82ebab58c91bcf456774d",
+      "finished_at": "2026-10-03T06:19:47.342378+00:00",
+      "manifest_hash": "b6da1c3351ddbfd111deb408681df585f9aa9255d5af850aefb12b84473e49e1",
+      "model": "AC",
+      "pilot": true,
+      "seconds": 15.311194599999908,
+      "seed": 11
+    },
+    {
+      "best_epoch": 1,
+      "checkpoint": "artifacts\\options_assumed_20261003\\strict_run\\pilot\\SAC_seed11\\BEST_epoch01.pt",
+      "checkpoint_hash": "ac7232e478927fb8808012607a8e663f74e70b57c12b9e43c4b47ed18d67454f",
+      "finished_at": "2026-10-03T06:23:33.664592+00:00",
+      "manifest_hash": "b6da1c3351ddbfd111deb408681df585f9aa9255d5af850aefb12b84473e49e1",
+      "model": "SAC",
+      "pilot": true,
+      "seconds": 226.16420060000019,
+      "seed": 11
+    },
+    {
+      "best_epoch": 1,
+      "checkpoint": "artifacts\\options_assumed_20261003\\strict_run\\pilot\\OptionsDQN_seed11\\BEST_epoch01.pt",
+      "checkpoint_hash": "ee6124cdb60dbd798129638f65d15b44583f2be6202c3d602178247aec3b2f74",
+      "finished_at": "2026-10-03T06:23:48.628354+00:00",
+      "manifest_hash": "b6da1c3351ddbfd111deb408681df585f9aa9255d5af850aefb12b84473e49e1",
+      "model": "OptionsDQN",
+      "pilot": true,
+      "seconds": 14.801659600000676,
+      "seed": 11
+    },
+    {
+      "best_epoch": 1,
+      "checkpoint": "artifacts\\options_assumed_20261003\\strict_run\\pilot\\OptionsPPO_seed11\\BEST_epoch01.pt",
+      "checkpoint_hash": "68410604bce8d4ce196c2e792cfcbee3bd2e93533dfd9348bc8cab08c52e34e3",
+      "finished_at": "2026-10-03T06:23:58.176285+00:00",
+      "manifest_hash": "b6da1c3351ddbfd111deb408681df585f9aa9255d5af850aefb12b84473e49e1",
+      "model": "OptionsPPO",
+      "pilot": true,
+      "seconds": 9.370086099999753,
+      "seed": 11
+    }
+  ],
+  "protocol_changed": false,
+  "scope": "TRAIN_ONLY_ONE_EPOCH_NO_SELECTION",
+  "seconds": 275.91241439999976
+}

@@ -1,0 +1,96 @@
+{
+  "stopped_at": "2026-10-03T06:13:33.407268+00:00",
+  "reason": "CONFIRMED_SMOOTHING_RENORMALIZATION_VIOLATES_DELTA",
+  "synthetic_previous": [
+    0.7,
+    0,
+    0
+  ],
+  "synthetic_target": [
+    0.2,
+    0.25,
+    0.25
+  ],
+  "synthetic_actual": [
+    0.6066666841506958,
+    0.046666666865348816,
+    0.046666666865348816
+  ],
+  "evaluation_opened": false,
+  "disposition": "PRESERVE_ALL; NOT_VALID_RESEARCH_RESULTS; FRESH_PROTOCOL_NAMESPACE_REQUIRED",
+  "processes": [
+    {
+      "pid": 408,
+      "cmd": [
+        "C:\\Users\\ADMIN\\anaconda3\\python.exe",
+        "-m",
+        "scripts.run_options_assumed",
+        "fit",
+        "--root",
+        "artifacts\\options_assumed_20261003\\final_run",
+        "--model",
+        "DQN",
+        "--seed",
+        "33"
+      ]
+    },
+    {
+      "pid": 2012,
+      "cmd": [
+        "C:\\Users\\ADMIN\\anaconda3\\python.exe",
+        "-m",
+        "scripts.run_options_assumed",
+        "execute",
+        "--root",
+        "artifacts/options_assumed_20261003/final_run",
+        "--workers",
+        "4"
+      ]
+    },
+    {
+      "pid": 10420,
+      "cmd": [
+        "C:\\Users\\ADMIN\\anaconda3\\python.exe",
+        "-m",
+        "scripts.run_options_assumed",
+        "fit",
+        "--root",
+        "artifacts\\options_assumed_20261003\\final_run",
+        "--model",
+        "SAC",
+        "--seed",
+        "22"
+      ]
+    },
+    {
+      "pid": 13092,
+      "cmd": [
+        "C:\\Users\\ADMIN\\anaconda3\\python.exe",
+        "-m",
+        "scripts.run_options_assumed",
+        "fit",
+        "--root",
+        "artifacts\\options_assumed_20261003\\final_run",
+        "--model",
+        "SAC",
+        "--seed",
+        "11"
+      ]
+    },
+    {
+      "pid": 19284,
+      "cmd": [
+        "C:\\Users\\ADMIN\\anaconda3\\python.exe",
+        "-m",
+        "scripts.run_options_assumed",
+        "fit",
+        "--root",
+        "artifacts\\options_assumed_20261003\\final_run",
+        "--model",
+        "OptionsDQN",
+        "--seed",
+        "22"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,22 @@
 # DECISION_LOG.md
 
+## D064 - Deliver completed strict options experiment; retain uncertainty (2026-10-03)
+
+Complete the user-authorized assumed-availability reduced-feature experiment:
+25fresh experts, five seeds, six primary model families,360common sessions.
+All fits locked before evaluation; replay/optimizer/scaler/seed checks PASS.
+Meta wealth difference+35.84USD has conditionalCI[-49.92,129.49], while mean
+Sharpe difference is negative. Preserve these mixed/negative findings, no retuning.
+All six model-family mean wealth values are below initial10000. Lower conditional
+cost/turnover is not a general investment-superiority claim. Keep historicalTable2
+andCORE48 separate; propose a new six-row table, without editing Word.
+The user's timing assumption unblocks only this new experiment. Vendor delivery,
+short-interest publication and exact historical reproduction remain unresolved.
+45tests,25checkpoint/40log replays,373protected hashes,CORE48 preservation PASS.
+Execution SHA c2fddeee9f735d87aef70786c6c5a05be29e5d73;2025CLOSED. See
+options_assumed_20261003/REPORT.md and MANUSCRIPT_NOTES.md. No push.
+
+
 ## Pre-evaluation smoothing correction (2026-10-03)
 
 Synthetic corner case confirms legacy cap renormalization can violate delta.05.

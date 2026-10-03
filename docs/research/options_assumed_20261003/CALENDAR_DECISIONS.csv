@@ -1,0 +1,24 @@
+date,issue,new_policy
+2016-04-18,MISSING_QUOTE,bounded backward carry; never fabricate quote
+2017-09-27,MISSING_QUOTE,bounded backward carry; never fabricate quote
+2019-03-01,MISSING_QUOTE,bounded backward carry; never fabricate quote
+2019-05-24,MISSING_QUOTE,bounded backward carry; never fabricate quote
+2019-06-07,MISSING_QUOTE,bounded backward carry; never fabricate quote
+2019-09-30,MISSING_QUOTE,bounded backward carry; never fabricate quote
+2020-06-18,MISSING_QUOTE,bounded backward carry; never fabricate quote
+2020-11-27,MISSING_QUOTE,bounded backward carry; never fabricate quote
+2020-12-24,MISSING_QUOTE,bounded backward carry; never fabricate quote
+2022-05-11,MISSING_QUOTE,bounded backward carry; never fabricate quote
+2022-06-17,MISSING_QUOTE,bounded backward carry; never fabricate quote
+2022-06-24,MISSING_QUOTE,bounded backward carry; never fabricate quote
+2022-12-16,MISSING_QUOTE,bounded backward carry; never fabricate quote
+2018-12-05,OUTSIDE_OBSERVED_SPY_CALENDAR,exclude before rolling; raw retained
+2022-01-17,OUTSIDE_OBSERVED_SPY_CALENDAR,exclude before rolling; raw retained
+2022-02-21,OUTSIDE_OBSERVED_SPY_CALENDAR,exclude before rolling; raw retained
+2022-04-15,OUTSIDE_OBSERVED_SPY_CALENDAR,exclude before rolling; raw retained
+2022-05-30,OUTSIDE_OBSERVED_SPY_CALENDAR,exclude before rolling; raw retained
+2022-06-20,OUTSIDE_OBSERVED_SPY_CALENDAR,exclude before rolling; raw retained
+2022-07-04,OUTSIDE_OBSERVED_SPY_CALENDAR,exclude before rolling; raw retained
+2022-09-05,OUTSIDE_OBSERVED_SPY_CALENDAR,exclude before rolling; raw retained
+2022-11-24,OUTSIDE_OBSERVED_SPY_CALENDAR,exclude before rolling; raw retained
+2022-12-26,OUTSIDE_OBSERVED_SPY_CALENDAR,exclude before rolling; raw retained

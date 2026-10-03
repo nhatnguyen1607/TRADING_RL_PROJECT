@@ -1,0 +1,130 @@
+{
+  "outcomes": [
+    {
+      "exit_code": 0,
+      "model": "AC",
+      "seed": 11
+    },
+    {
+      "exit_code": 0,
+      "model": "DQN",
+      "seed": 11
+    },
+    {
+      "exit_code": 0,
+      "model": "OptionsDQN",
+      "seed": 11
+    },
+    {
+      "exit_code": 0,
+      "model": "OptionsPPO",
+      "seed": 11
+    },
+    {
+      "exit_code": 0,
+      "model": "AC",
+      "seed": 22
+    },
+    {
+      "exit_code": 0,
+      "model": "DQN",
+      "seed": 22
+    },
+    {
+      "exit_code": 0,
+      "model": "OptionsPPO",
+      "seed": 22
+    },
+    {
+      "exit_code": 0,
+      "model": "OptionsDQN",
+      "seed": 22
+    },
+    {
+      "exit_code": 0,
+      "model": "DQN",
+      "seed": 33
+    },
+    {
+      "exit_code": 0,
+      "model": "AC",
+      "seed": 33
+    },
+    {
+      "exit_code": 0,
+      "model": "OptionsDQN",
+      "seed": 33
+    },
+    {
+      "exit_code": 0,
+      "model": "OptionsPPO",
+      "seed": 33
+    },
+    {
+      "exit_code": 0,
+      "model": "DQN",
+      "seed": 44
+    },
+    {
+      "exit_code": 0,
+      "model": "AC",
+      "seed": 44
+    },
+    {
+      "exit_code": 0,
+      "model": "SAC",
+      "seed": 11
+    },
+    {
+      "exit_code": 0,
+      "model": "OptionsDQN",
+      "seed": 44
+    },
+    {
+      "exit_code": 0,
+      "model": "SAC",
+      "seed": 22
+    },
+    {
+      "exit_code": 0,
+      "model": "OptionsPPO",
+      "seed": 44
+    },
+    {
+      "exit_code": 0,
+      "model": "DQN",
+      "seed": 55
+    },
+    {
+      "exit_code": 0,
+      "model": "AC",
+      "seed": 55
+    },
+    {
+      "exit_code": 0,
+      "model": "SAC",
+      "seed": 33
+    },
+    {
+      "exit_code": 0,
+      "model": "OptionsDQN",
+      "seed": 55
+    },
+    {
+      "exit_code": 0,
+      "model": "OptionsPPO",
+      "seed": 55
+    },
+    {
+      "exit_code": 0,
+      "model": "SAC",
+      "seed": 44
+    },
+    {
+      "exit_code": 0,
+      "model": "SAC",
+      "seed": 55
+    }
+  ],
+  "seconds": 11764.128621
+}

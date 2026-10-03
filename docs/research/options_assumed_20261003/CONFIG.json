@@ -1,0 +1,266 @@
+{
+  "ac": {
+    "algorithm": "ONLINE_TD",
+    "entropy": 0.002,
+    "imitation": 0.0,
+    "update_every": 4
+  },
+  "ac_action": {
+    "categorical": true,
+    "logits": "unmodified categorical logits; stored agent cash/temperature fields inactive for discrete act"
+  },
+  "architecture": "GRU_1x64_LayerNorm_shared64_heads64_categorical8",
+  "asset_order": [
+    "SPY",
+    "SH",
+    "TLT"
+  ],
+  "bootstrap": {
+    "block_length": 20,
+    "samples": 2000,
+    "seed": 11
+  },
+  "core_features": [
+    "SPY_Return",
+    "SPY_Dist_SMA20",
+    "SPY_Dist_SMA50",
+    "SPY_Open_rel",
+    "SPY_High_rel",
+    "SPY_Low_rel",
+    "SPY_Vol_rel",
+    "SPY_RSI",
+    "SPY_MACD",
+    "SPY_Momentum_10",
+    "SPY_Momentum_20",
+    "SPY_Momentum_60",
+    "SPY_Volatility_20",
+    "SPY_SMA20_Slope",
+    "SPY_SMA50_Slope",
+    "SPY_Trend_Regime",
+    "SH_Return",
+    "SH_Dist_SMA20",
+    "SH_Dist_SMA50",
+    "SH_Open_rel",
+    "SH_High_rel",
+    "SH_Low_rel",
+    "SH_Vol_rel",
+    "SH_RSI",
+    "SH_MACD",
+    "SH_Momentum_10",
+    "SH_Momentum_20",
+    "SH_Momentum_60",
+    "SH_Volatility_20",
+    "SH_SMA20_Slope",
+    "SH_SMA50_Slope",
+    "SH_Trend_Regime",
+    "TLT_Return",
+    "TLT_Dist_SMA20",
+    "TLT_Dist_SMA50",
+    "TLT_Open_rel",
+    "TLT_High_rel",
+    "TLT_Low_rel",
+    "TLT_Vol_rel",
+    "TLT_RSI",
+    "TLT_MACD",
+    "TLT_Momentum_10",
+    "TLT_Momentum_20",
+    "TLT_Momentum_60",
+    "TLT_Volatility_20",
+    "TLT_SMA20_Slope",
+    "TLT_SMA50_Slope",
+    "TLT_Trend_Regime"
+  ],
+  "dqn": {
+    "batch_size": 64,
+    "epsilon": [
+      1.0,
+      0.03,
+      0.985
+    ],
+    "replay_size": 20000,
+    "tau": 0.01,
+    "train_every": 4
+  },
+  "early_stopping": false,
+  "ensemble_weights": {
+    "fixed_ac": 0.5,
+    "options_ppo": 0.5
+  },
+  "environment": {
+    "cache_arrays": true,
+    "max_total_allocation": 0.7,
+    "max_weight_delta": 0.05,
+    "transaction_cost": 0.001,
+    "window_size": 30
+  },
+  "episodes": 20,
+  "features": [
+    "SPY_Return",
+    "SPY_Dist_SMA20",
+    "SPY_Dist_SMA50",
+    "SPY_Open_rel",
+    "SPY_High_rel",
+    "SPY_Low_rel",
+    "SPY_Vol_rel",
+    "SPY_RSI",
+    "SPY_MACD",
+    "SPY_Momentum_10",
+    "SPY_Momentum_20",
+    "SPY_Momentum_60",
+    "SPY_Volatility_20",
+    "SPY_SMA20_Slope",
+    "SPY_SMA50_Slope",
+    "SPY_Trend_Regime",
+    "SH_Return",
+    "SH_Dist_SMA20",
+    "SH_Dist_SMA50",
+    "SH_Open_rel",
+    "SH_High_rel",
+    "SH_Low_rel",
+    "SH_Vol_rel",
+    "SH_RSI",
+    "SH_MACD",
+    "SH_Momentum_10",
+    "SH_Momentum_20",
+    "SH_Momentum_60",
+    "SH_Volatility_20",
+    "SH_SMA20_Slope",
+    "SH_SMA50_Slope",
+    "SH_Trend_Regime",
+    "TLT_Return",
+    "TLT_Dist_SMA20",
+    "TLT_Dist_SMA50",
+    "TLT_Open_rel",
+    "TLT_High_rel",
+    "TLT_Low_rel",
+    "TLT_Vol_rel",
+    "TLT_RSI",
+    "TLT_MACD",
+    "TLT_Momentum_10",
+    "TLT_Momentum_20",
+    "TLT_Momentum_60",
+    "TLT_Volatility_20",
+    "TLT_SMA20_Slope",
+    "TLT_SMA50_Slope",
+    "TLT_Trend_Regime",
+    "Options_SPY_PutCallRatio_Z20",
+    "Options_SPY_ATM_PutCallRatio_Z20",
+    "Options_SPY_IVSkew_Z20"
+  ],
+  "fresh_fits": 25,
+  "gamma": 0.995,
+  "initial_balance": 10000.0,
+  "inner_hedge": "DISABLED; excluded historical stress composites, not a historical reproduction",
+  "label": "EXPLORATORY_ASSUMED_AVAILABILITY_NOT_HISTORICAL_PIT",
+  "learning_rate": 0.0003,
+  "models": [
+    "DQN",
+    "AC",
+    "SAC",
+    "OptionsDQN",
+    "OptionsPPO"
+  ],
+  "name": "OPTIONS_ASSUMED_STRICT_20261003",
+  "optimizer": "AdamW",
+  "options_policy": {
+    "completion": "quote session 23:00 America/New_York ASSUMED",
+    "decision": "23:30 America/New_York",
+    "eligibility": "next observed SPY session 00:00; strictly previous-session quotes",
+    "execution": "following SPY close event; wall clock UNKNOWN",
+    "extra": "exclude non-SPY quote days BEFORE 20-observation rolling statistics",
+    "missing": "backward carry only; fail internal gaps",
+    "revision": "retrieval vintage, not PIT revision archive",
+    "stale": "maximum 7 calendar days since latest contributing quote",
+    "vendor_delivery": "UNKNOWN"
+  },
+  "outer_options": {
+    "cap": 0.15,
+    "enabled": true,
+    "max_weight_delta": 0.05,
+    "mdd": "cumprod window without initial unit equity",
+    "score": "annualized Sharpe - 1.5 abs(MDD) - .35 mean turnover; prior rows only",
+    "temperature": 1.0,
+    "warmup": "fewer than 5 observations: equal scores, beta .15",
+    "window": 20
+  },
+  "ppo": {
+    "clip": 0.2,
+    "entropy": 0.001,
+    "epochs": 4,
+    "gae_lambda": 0.95,
+    "minibatch": 128,
+    "value_coef": 0.5
+  },
+  "ppo_epochs": 4,
+  "ppo_minibatch": 128,
+  "sac": {
+    "alpha": 0.05,
+    "batch_size": 128,
+    "replay_size": 50000,
+    "tau": 0.01,
+    "train_every": 1
+  },
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "selection": "CANONICAL_VALIDATION_SHARPE_EVERY_EPISODE_EARLIEST_TIE",
+  "smoothing": "clip each delta; apply decreases; scale positive increments only to remaining risky capacity",
+  "state_shapes": {
+    "base": [
+      30,
+      52
+    ],
+    "options": [
+      30,
+      55
+    ]
+  },
+  "teacher_epochs": 0,
+  "templates": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.699999988079071,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.699999988079071,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.699999988079071
+    ],
+    [
+      0.44999998807907104,
+      0.0,
+      0.25
+    ],
+    [
+      0.20000000298023224,
+      0.25,
+      0.25
+    ],
+    [
+      0.0,
+      0.4000000059604645,
+      0.30000001192092896
+    ],
+    [
+      0.30000001192092896,
+      0.20000000298023224,
+      0.20000000298023224
+    ]
+  ],
+  "weight_decay": 0.0001
+}

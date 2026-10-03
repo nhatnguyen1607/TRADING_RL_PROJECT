@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-10-03T06:18:54.569770+00:00",
+  "files": {
+    "CALENDAR_AUDIT.json": "ee7ae8e970659804780e5b977482c928888c2a037a451259c69693046c4cab07",
+    "CONFIG.json": "e957568f1b6f76229dd0afca9bb324388ef75c1b8052e636ce39034019f92ae1",
+    "CORE48_PRESERVATION.json": "ed9bdf229c5b768acf63b802d7afda55e4e19d3772e9d55383bbe605456d2166",
+    "SCALER.json": "9ad3ea2c49e62d534f4647837b34235a778bafa11b5e8aa62b489322cf393432",
+    "SOURCES.json": "dae9487fb59a1f91f670793579bca43b6c95a3a6652742171e975d8bf4b661e0",
+    "SPLIT.json": "f33719dda1d2d2a7b3113f534197fb1bbaf46f905369e43108fbe2fb69458057",
+    "TIMELINE.csv": "d719a33c53e144ae32e7df17c6630fa2b1b10e7e419a8948292d673d0a02df0e",
+    "panel.parquet": "b8b2465b63a030e758145003799eaba6ce0c9498c7db84330d5e6993b9a2a5f9",
+    "quote_daily.parquet": "6526890f103c1d81d138a36aa14ebc8348f23fa432eb3080db652d0e4856e236"
+  },
+  "git_sha": "c2fddeee9f735d87aef70786c6c5a05be29e5d73",
+  "historical_preservation": {
+    "matched": 373,
+    "original_sha": "40da5866d145765e2d21c0c2dbfde036a1bc9fff"
+  },
+  "lockbox_2025": "CLOSED",
+  "scope": "EXPLORATORY_ASSUMED_AVAILABILITY_NOT_HISTORICAL_PIT",
+  "software_receipt": "artifacts\\options_assumed_20261003\\software_strict\\SOFTWARE_GATE.json",
+  "software_receipt_hash": "890eab3bd2268938ed48fb6fbf0c84426244b74757d816b93d01fd1514431459"
+}

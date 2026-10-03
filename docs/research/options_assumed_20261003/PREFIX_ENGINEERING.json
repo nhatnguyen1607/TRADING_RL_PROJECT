@@ -1,0 +1,15 @@
+{
+  "action_replays": 5,
+  "actions_each": 61,
+  "ensemble_accounting_integration": false,
+  "evaluation_not_opened": true,
+  "execution_sha": "c2fddeee9f735d87aef70786c6c5a05be29e5d73",
+  "manifest_hash": "b6da1c3351ddbfd111deb408681df585f9aa9255d5af850aefb12b84473e49e1",
+  "options_future_mutation_from": "2020-01-01",
+  "prefix_unchanged_through": "2019-12-31",
+  "scope": "TRAIN_ONLY_PILOT_ENGINEERING_NOT_PERFORMANCE_OR_REAL_LINEAGE",
+  "script_hash": "f4f3cc8bc56f0542511882a8f250442b601897f4addf95f682b7df4a37d60415",
+  "status": "PASS",
+  "synthetic_provenance_used_for_in_sample_adapter_test": false,
+  "train_scaler_unchanged": true
+}

@@ -1,0 +1,29 @@
+{
+  "command": [
+    "C:\\Users\\ADMIN\\anaconda3\\python.exe",
+    "-m",
+    "unittest",
+    "tests.v1.test_core",
+    "tests.v1.test_legacy",
+    "tests.v1.test_registry_stats",
+    "tests.v1.test_manuscript_audit",
+    "tests.repair.test_protocol",
+    "tests.repair.test_options_assumed",
+    "-v"
+  ],
+  "exit_code": 0,
+  "git_sha": "c2fddeee9f735d87aef70786c6c5a05be29e5d73",
+  "output_hashes": {
+    "stderr.txt": "3b5f2b84441aa1a4646a44b37ce383d4f5c21696c659e2d67eaff457fa0c15a4",
+    "stdout.txt": "eb99c4fab6de59fc3db8fe76fc399b05dd6a2ac320ab05bdb2f36055c50ecee1"
+  },
+  "packages": {
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "pyarrow": "19.0.0",
+    "scikit-learn": "1.6.1",
+    "torch": "2.9.1"
+  },
+  "python": "C:\\Users\\ADMIN\\anaconda3\\python.exe",
+  "seconds": 87.29210680000051
+}

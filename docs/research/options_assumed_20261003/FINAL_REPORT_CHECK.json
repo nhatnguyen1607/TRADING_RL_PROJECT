@@ -1,0 +1,12 @@
+{
+  "all40logs_strict_delta_and_cap": true,
+  "all_fits_finished_before_lock": true,
+  "block_length": 20,
+  "bootstrap_recomputed_from_saved_logs": true,
+  "bootstrap_samples": 2000,
+  "bootstrap_seed": 11,
+  "maximum_delta": 0.050000000000000044,
+  "maximum_risky_weight": 0.7000000000000001,
+  "paired_seed_differences_verified": true,
+  "status": "PASS"
+}

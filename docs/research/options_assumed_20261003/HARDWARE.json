@@ -1,0 +1,13 @@
+{
+  "cuda_available": false,
+  "logical_cores": 20,
+  "physical_cores": 14,
+  "platform": "Windows-11-10.0.22631-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "ram_bytes": 16869548032,
+  "torch": "2.9.1+cpu",
+  "training_device": "CPU",
+  "worker_threads": 1,
+  "workers": 4
+}

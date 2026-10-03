@@ -1,0 +1,9 @@
+metric,delta,ci_low,ci_high,method,samples,seed,block_length,scope
+total_return,0.003583809408752492,-0.004991978479428474,0.012948925323213173,PAIRED_MOVING_BLOCK_EQUAL_FOLD_WEIGHT,2000,11,20,conditional fitted policies; shared previously inspected market path; no selection correction
+final_wealth,35.838094087524766,-49.91978479428447,129.48925323213186,PAIRED_MOVING_BLOCK_EQUAL_FOLD_WEIGHT,2000,11,20,conditional fitted policies; shared previously inspected market path; no selection correction
+annualized_return,0.002636002459416709,-0.003566655771547387,0.009427697713378595,PAIRED_MOVING_BLOCK_EQUAL_FOLD_WEIGHT,2000,11,20,conditional fitted policies; shared previously inspected market path; no selection correction
+sharpe,-0.028393069718074204,-0.1210907557425592,0.08211257638303877,PAIRED_MOVING_BLOCK_EQUAL_FOLD_WEIGHT,2000,11,20,conditional fitted policies; shared previously inspected market path; no selection correction
+sortino,-0.05164924121573069,-0.1862093840274987,0.11073555337478334,PAIRED_MOVING_BLOCK_EQUAL_FOLD_WEIGHT,2000,11,20,conditional fitted policies; shared previously inspected market path; no selection correction
+max_drawdown,0.00513132769811353,-0.001893364343717112,0.01151612614534861,PAIRED_MOVING_BLOCK_EQUAL_FOLD_WEIGHT,2000,11,20,conditional fitted policies; shared previously inspected market path; no selection correction
+turnover,-0.003166007861355913,-0.00431213734961079,-0.0022632510106856043,PAIRED_MOVING_BLOCK_EQUAL_FOLD_WEIGHT,2000,11,20,conditional fitted policies; shared previously inspected market path; no selection correction
+transaction_cost,-10.566761332594842,-14.300838341162615,-7.33866722106442,PAIRED_MOVING_BLOCK_EQUAL_FOLD_WEIGHT,2000,11,20,conditional fitted policies; shared previously inspected market path; no selection correction

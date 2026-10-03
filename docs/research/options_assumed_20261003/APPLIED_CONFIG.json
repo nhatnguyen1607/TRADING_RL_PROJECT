@@ -1,0 +1,702 @@
+{
+  "environment_class": "StrictDeltaEnv",
+  "git_sha": "c2fddeee9f735d87aef70786c6c5a05be29e5d73",
+  "models": {
+    "AC": {
+      "actions": 8,
+      "algorithm": "AC_TD",
+      "attributes": {
+        "clip_ratio": 0.2,
+        "entropy_coef": 0.002,
+        "gae_lambda": 0.95,
+        "gamma": 0.995,
+        "imitation_coef": 0.0
+      },
+      "features": [
+        "SPY_Return",
+        "SPY_Dist_SMA20",
+        "SPY_Dist_SMA50",
+        "SPY_Open_rel",
+        "SPY_High_rel",
+        "SPY_Low_rel",
+        "SPY_Vol_rel",
+        "SPY_RSI",
+        "SPY_MACD",
+        "SPY_Momentum_10",
+        "SPY_Momentum_20",
+        "SPY_Momentum_60",
+        "SPY_Volatility_20",
+        "SPY_SMA20_Slope",
+        "SPY_SMA50_Slope",
+        "SPY_Trend_Regime",
+        "SH_Return",
+        "SH_Dist_SMA20",
+        "SH_Dist_SMA50",
+        "SH_Open_rel",
+        "SH_High_rel",
+        "SH_Low_rel",
+        "SH_Vol_rel",
+        "SH_RSI",
+        "SH_MACD",
+        "SH_Momentum_10",
+        "SH_Momentum_20",
+        "SH_Momentum_60",
+        "SH_Volatility_20",
+        "SH_SMA20_Slope",
+        "SH_SMA50_Slope",
+        "SH_Trend_Regime",
+        "TLT_Return",
+        "TLT_Dist_SMA20",
+        "TLT_Dist_SMA50",
+        "TLT_Open_rel",
+        "TLT_High_rel",
+        "TLT_Low_rel",
+        "TLT_Vol_rel",
+        "TLT_RSI",
+        "TLT_MACD",
+        "TLT_Momentum_10",
+        "TLT_Momentum_20",
+        "TLT_Momentum_60",
+        "TLT_Volatility_20",
+        "TLT_SMA20_Slope",
+        "TLT_SMA50_Slope",
+        "TLT_Trend_Regime"
+      ],
+      "modules": {
+        "model": {
+          "description": "ActorCritic(\n  (input_norm): LayerNorm((52,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(52, 64, batch_first=True)\n  (shared_layers): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (actor_mean): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n  (critic): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n)",
+          "parameters": 35953
+        }
+      },
+      "optimizers": {
+        "optimizer": [
+          {
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "eps": 1e-08,
+            "lr": 0.0003,
+            "weight_decay": 0.0001
+          }
+        ]
+      },
+      "replay_capacity": null,
+      "source": "D:\\trading_rl_project\\agents\\ac_agent.py",
+      "source_hash": "5f1cafa3de0ce42dda8d9a5b90741b227ec254aa03342a81a6c8edf044911f90",
+      "state_shape": [
+        30,
+        52
+      ],
+      "templates": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.699999988079071,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.699999988079071,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.699999988079071
+        ],
+        [
+          0.44999998807907104,
+          0.0,
+          0.25
+        ],
+        [
+          0.20000000298023224,
+          0.25,
+          0.25
+        ],
+        [
+          0.0,
+          0.4000000059604645,
+          0.30000001192092896
+        ],
+        [
+          0.30000001192092896,
+          0.20000000298023224,
+          0.20000000298023224
+        ]
+      ]
+    },
+    "DQN": {
+      "actions": 8,
+      "algorithm": "DQN",
+      "attributes": {
+        "batch_size": 64,
+        "epsilon": 1.0,
+        "epsilon_decay": 0.985,
+        "epsilon_end": 0.03,
+        "gamma": 0.995,
+        "train_every": 4
+      },
+      "features": [
+        "SPY_Return",
+        "SPY_Dist_SMA20",
+        "SPY_Dist_SMA50",
+        "SPY_Open_rel",
+        "SPY_High_rel",
+        "SPY_Low_rel",
+        "SPY_Vol_rel",
+        "SPY_RSI",
+        "SPY_MACD",
+        "SPY_Momentum_10",
+        "SPY_Momentum_20",
+        "SPY_Momentum_60",
+        "SPY_Volatility_20",
+        "SPY_SMA20_Slope",
+        "SPY_SMA50_Slope",
+        "SPY_Trend_Regime",
+        "SH_Return",
+        "SH_Dist_SMA20",
+        "SH_Dist_SMA50",
+        "SH_Open_rel",
+        "SH_High_rel",
+        "SH_Low_rel",
+        "SH_Vol_rel",
+        "SH_RSI",
+        "SH_MACD",
+        "SH_Momentum_10",
+        "SH_Momentum_20",
+        "SH_Momentum_60",
+        "SH_Volatility_20",
+        "SH_SMA20_Slope",
+        "SH_SMA50_Slope",
+        "SH_Trend_Regime",
+        "TLT_Return",
+        "TLT_Dist_SMA20",
+        "TLT_Dist_SMA50",
+        "TLT_Open_rel",
+        "TLT_High_rel",
+        "TLT_Low_rel",
+        "TLT_Vol_rel",
+        "TLT_RSI",
+        "TLT_MACD",
+        "TLT_Momentum_10",
+        "TLT_Momentum_20",
+        "TLT_Momentum_60",
+        "TLT_Volatility_20",
+        "TLT_SMA20_Slope",
+        "TLT_SMA50_Slope",
+        "TLT_Trend_Regime"
+      ],
+      "modules": {
+        "loss_fn": {
+          "description": "SmoothL1Loss()",
+          "parameters": 0
+        },
+        "policy_net": {
+          "description": "DQN(\n  (input_norm): LayerNorm((52,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(52, 64, batch_first=True)\n  (feature_layer): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (value_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n  (advantage_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n)",
+          "parameters": 35953
+        },
+        "target_net": {
+          "description": "DQN(\n  (input_norm): LayerNorm((52,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(52, 64, batch_first=True)\n  (feature_layer): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (value_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n  (advantage_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n)",
+          "parameters": 35953
+        }
+      },
+      "optimizers": {
+        "optimizer": [
+          {
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "eps": 1e-08,
+            "lr": 0.0003,
+            "weight_decay": 0.0001
+          }
+        ]
+      },
+      "replay_capacity": 20000,
+      "source": "D:\\trading_rl_project\\agents\\dqn_agent.py",
+      "source_hash": "41b34a132784feee03a0c107c735bbfff5d0a723b71d30d4cd345dd33bc7d736",
+      "state_shape": [
+        30,
+        52
+      ],
+      "templates": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.699999988079071,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.699999988079071,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.699999988079071
+        ],
+        [
+          0.44999998807907104,
+          0.0,
+          0.25
+        ],
+        [
+          0.20000000298023224,
+          0.25,
+          0.25
+        ],
+        [
+          0.0,
+          0.4000000059604645,
+          0.30000001192092896
+        ],
+        [
+          0.30000001192092896,
+          0.20000000298023224,
+          0.20000000298023224
+        ]
+      ]
+    },
+    "OptionsDQN": {
+      "actions": 8,
+      "algorithm": "DQN",
+      "attributes": {
+        "batch_size": 64,
+        "epsilon": 1.0,
+        "epsilon_decay": 0.985,
+        "epsilon_end": 0.03,
+        "gamma": 0.995,
+        "train_every": 4
+      },
+      "features": [
+        "SPY_Return",
+        "SPY_Dist_SMA20",
+        "SPY_Dist_SMA50",
+        "SPY_Open_rel",
+        "SPY_High_rel",
+        "SPY_Low_rel",
+        "SPY_Vol_rel",
+        "SPY_RSI",
+        "SPY_MACD",
+        "SPY_Momentum_10",
+        "SPY_Momentum_20",
+        "SPY_Momentum_60",
+        "SPY_Volatility_20",
+        "SPY_SMA20_Slope",
+        "SPY_SMA50_Slope",
+        "SPY_Trend_Regime",
+        "SH_Return",
+        "SH_Dist_SMA20",
+        "SH_Dist_SMA50",
+        "SH_Open_rel",
+        "SH_High_rel",
+        "SH_Low_rel",
+        "SH_Vol_rel",
+        "SH_RSI",
+        "SH_MACD",
+        "SH_Momentum_10",
+        "SH_Momentum_20",
+        "SH_Momentum_60",
+        "SH_Volatility_20",
+        "SH_SMA20_Slope",
+        "SH_SMA50_Slope",
+        "SH_Trend_Regime",
+        "TLT_Return",
+        "TLT_Dist_SMA20",
+        "TLT_Dist_SMA50",
+        "TLT_Open_rel",
+        "TLT_High_rel",
+        "TLT_Low_rel",
+        "TLT_Vol_rel",
+        "TLT_RSI",
+        "TLT_MACD",
+        "TLT_Momentum_10",
+        "TLT_Momentum_20",
+        "TLT_Momentum_60",
+        "TLT_Volatility_20",
+        "TLT_SMA20_Slope",
+        "TLT_SMA50_Slope",
+        "TLT_Trend_Regime",
+        "Options_SPY_PutCallRatio_Z20",
+        "Options_SPY_ATM_PutCallRatio_Z20",
+        "Options_SPY_IVSkew_Z20"
+      ],
+      "modules": {
+        "loss_fn": {
+          "description": "SmoothL1Loss()",
+          "parameters": 0
+        },
+        "policy_net": {
+          "description": "DQN(\n  (input_norm): LayerNorm((55,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(55, 64, batch_first=True)\n  (feature_layer): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (value_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n  (advantage_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n)",
+          "parameters": 36535
+        },
+        "target_net": {
+          "description": "DQN(\n  (input_norm): LayerNorm((55,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(55, 64, batch_first=True)\n  (feature_layer): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (value_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n  (advantage_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n)",
+          "parameters": 36535
+        }
+      },
+      "optimizers": {
+        "optimizer": [
+          {
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "eps": 1e-08,
+            "lr": 0.0003,
+            "weight_decay": 0.0001
+          }
+        ]
+      },
+      "replay_capacity": 20000,
+      "source": "D:\\trading_rl_project\\agents\\dqn_agent.py",
+      "source_hash": "41b34a132784feee03a0c107c735bbfff5d0a723b71d30d4cd345dd33bc7d736",
+      "state_shape": [
+        30,
+        55
+      ],
+      "templates": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.699999988079071,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.699999988079071,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.699999988079071
+        ],
+        [
+          0.44999998807907104,
+          0.0,
+          0.25
+        ],
+        [
+          0.20000000298023224,
+          0.25,
+          0.25
+        ],
+        [
+          0.0,
+          0.4000000059604645,
+          0.30000001192092896
+        ],
+        [
+          0.30000001192092896,
+          0.20000000298023224,
+          0.20000000298023224
+        ]
+      ]
+    },
+    "OptionsPPO": {
+      "actions": 8,
+      "algorithm": "AC_PPO",
+      "attributes": {
+        "clip_ratio": 0.2,
+        "entropy_coef": 0.002,
+        "gae_lambda": 0.95,
+        "gamma": 0.995,
+        "imitation_coef": 0.0
+      },
+      "features": [
+        "SPY_Return",
+        "SPY_Dist_SMA20",
+        "SPY_Dist_SMA50",
+        "SPY_Open_rel",
+        "SPY_High_rel",
+        "SPY_Low_rel",
+        "SPY_Vol_rel",
+        "SPY_RSI",
+        "SPY_MACD",
+        "SPY_Momentum_10",
+        "SPY_Momentum_20",
+        "SPY_Momentum_60",
+        "SPY_Volatility_20",
+        "SPY_SMA20_Slope",
+        "SPY_SMA50_Slope",
+        "SPY_Trend_Regime",
+        "SH_Return",
+        "SH_Dist_SMA20",
+        "SH_Dist_SMA50",
+        "SH_Open_rel",
+        "SH_High_rel",
+        "SH_Low_rel",
+        "SH_Vol_rel",
+        "SH_RSI",
+        "SH_MACD",
+        "SH_Momentum_10",
+        "SH_Momentum_20",
+        "SH_Momentum_60",
+        "SH_Volatility_20",
+        "SH_SMA20_Slope",
+        "SH_SMA50_Slope",
+        "SH_Trend_Regime",
+        "TLT_Return",
+        "TLT_Dist_SMA20",
+        "TLT_Dist_SMA50",
+        "TLT_Open_rel",
+        "TLT_High_rel",
+        "TLT_Low_rel",
+        "TLT_Vol_rel",
+        "TLT_RSI",
+        "TLT_MACD",
+        "TLT_Momentum_10",
+        "TLT_Momentum_20",
+        "TLT_Momentum_60",
+        "TLT_Volatility_20",
+        "TLT_SMA20_Slope",
+        "TLT_SMA50_Slope",
+        "TLT_Trend_Regime",
+        "Options_SPY_PutCallRatio_Z20",
+        "Options_SPY_ATM_PutCallRatio_Z20",
+        "Options_SPY_IVSkew_Z20"
+      ],
+      "modules": {
+        "model": {
+          "description": "ActorCritic(\n  (input_norm): LayerNorm((55,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(55, 64, batch_first=True)\n  (shared_layers): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (actor_mean): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n  (critic): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n)",
+          "parameters": 36535
+        }
+      },
+      "optimizers": {
+        "optimizer": [
+          {
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "eps": 1e-08,
+            "lr": 0.0003,
+            "weight_decay": 0.0001
+          }
+        ]
+      },
+      "replay_capacity": null,
+      "source": "D:\\trading_rl_project\\agents\\ac_agent.py",
+      "source_hash": "5f1cafa3de0ce42dda8d9a5b90741b227ec254aa03342a81a6c8edf044911f90",
+      "state_shape": [
+        30,
+        55
+      ],
+      "templates": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.699999988079071,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.699999988079071,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.699999988079071
+        ],
+        [
+          0.44999998807907104,
+          0.0,
+          0.25
+        ],
+        [
+          0.20000000298023224,
+          0.25,
+          0.25
+        ],
+        [
+          0.0,
+          0.4000000059604645,
+          0.30000001192092896
+        ],
+        [
+          0.30000001192092896,
+          0.20000000298023224,
+          0.20000000298023224
+        ]
+      ]
+    },
+    "SAC": {
+      "actions": 8,
+      "algorithm": "SAC",
+      "attributes": {
+        "alpha": 0.05,
+        "batch_size": 128,
+        "gamma": 0.995
+      },
+      "features": [
+        "SPY_Return",
+        "SPY_Dist_SMA20",
+        "SPY_Dist_SMA50",
+        "SPY_Open_rel",
+        "SPY_High_rel",
+        "SPY_Low_rel",
+        "SPY_Vol_rel",
+        "SPY_RSI",
+        "SPY_MACD",
+        "SPY_Momentum_10",
+        "SPY_Momentum_20",
+        "SPY_Momentum_60",
+        "SPY_Volatility_20",
+        "SPY_SMA20_Slope",
+        "SPY_SMA50_Slope",
+        "SPY_Trend_Regime",
+        "SH_Return",
+        "SH_Dist_SMA20",
+        "SH_Dist_SMA50",
+        "SH_Open_rel",
+        "SH_High_rel",
+        "SH_Low_rel",
+        "SH_Vol_rel",
+        "SH_RSI",
+        "SH_MACD",
+        "SH_Momentum_10",
+        "SH_Momentum_20",
+        "SH_Momentum_60",
+        "SH_Volatility_20",
+        "SH_SMA20_Slope",
+        "SH_SMA50_Slope",
+        "SH_Trend_Regime",
+        "TLT_Return",
+        "TLT_Dist_SMA20",
+        "TLT_Dist_SMA50",
+        "TLT_Open_rel",
+        "TLT_High_rel",
+        "TLT_Low_rel",
+        "TLT_Vol_rel",
+        "TLT_RSI",
+        "TLT_MACD",
+        "TLT_Momentum_10",
+        "TLT_Momentum_20",
+        "TLT_Momentum_60",
+        "TLT_Volatility_20",
+        "TLT_SMA20_Slope",
+        "TLT_SMA50_Slope",
+        "TLT_Trend_Regime"
+      ],
+      "modules": {
+        "actor": {
+          "description": "ActorCritic(\n  (input_norm): LayerNorm((52,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(52, 64, batch_first=True)\n  (shared_layers): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (actor_mean): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n  (critic): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n)",
+          "parameters": 35953
+        },
+        "q1": {
+          "description": "DQN(\n  (input_norm): LayerNorm((52,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(52, 64, batch_first=True)\n  (feature_layer): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (value_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n  (advantage_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n)",
+          "parameters": 35953
+        },
+        "q2": {
+          "description": "DQN(\n  (input_norm): LayerNorm((52,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(52, 64, batch_first=True)\n  (feature_layer): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (value_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n  (advantage_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n)",
+          "parameters": 35953
+        },
+        "target_q1": {
+          "description": "DQN(\n  (input_norm): LayerNorm((52,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(52, 64, batch_first=True)\n  (feature_layer): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (value_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n  (advantage_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n)",
+          "parameters": 35953
+        },
+        "target_q2": {
+          "description": "DQN(\n  (input_norm): LayerNorm((52,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(52, 64, batch_first=True)\n  (feature_layer): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (value_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n  (advantage_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n)",
+          "parameters": 35953
+        }
+      },
+      "optimizers": {
+        "actor_optimizer": [
+          {
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "eps": 1e-08,
+            "lr": 0.0003,
+            "weight_decay": 0.0001
+          }
+        ],
+        "q_optimizer": [
+          {
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "eps": 1e-08,
+            "lr": 0.0003,
+            "weight_decay": 0.0001
+          }
+        ]
+      },
+      "replay_capacity": 50000,
+      "source": "D:\\trading_rl_project\\agents\\sac_agent.py",
+      "source_hash": "f0e14dbd06b55b34943ea027a0bbeaba5f79bf8a540d89412197971348e0cea8",
+      "state_shape": [
+        30,
+        52
+      ],
+      "templates": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.699999988079071,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.699999988079071,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.699999988079071
+        ],
+        [
+          0.44999998807907104,
+          0.0,
+          0.25
+        ],
+        [
+          0.20000000298023224,
+          0.25,
+          0.25
+        ],
+        [
+          0.0,
+          0.4000000059604645,
+          0.30000001192092896
+        ],
+        [
+          0.30000001192092896,
+          0.20000000298023224,
+          0.20000000298023224
+        ]
+      ]
+    }
+  },
+  "scope": "CONSTRUCTOR_INSPECTION_NO_TRAINING_OR_EVALUATION",
+  "smoothing": "    def _smooth_target_weights(self,target_weights):\n        previous=np.asarray(self.weights,dtype=np.float64)\n        delta=np.clip(np.asarray(target_weights,dtype=np.float64)-previous,-self.max_weight_delta,self.max_weight_delta)\n        decreased=previous+np.minimum(delta,0.)\n        increases=np.maximum(delta,0.)\n        capacity=max(0.,self.max_total_allocation-float(decreased.sum()))\n        if increases.sum()>capacity:increases*=capacity/float(increases.sum())\n        result=decreased+increases\n        if (result< -1e-12).any() or result.sum()>self.max_total_allocation+1e-12 or (abs(result-previous)>self.max_weight_delta+1e-12).any():raise ValueError('Smoothing constraints violated')\n        return result\n"
+}
