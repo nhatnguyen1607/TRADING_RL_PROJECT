@@ -530,3 +530,7 @@ Twenty fold0 attempts preserved: ten initial Windows MAX_PATH failures and ten s
 ## Options cap validation decision ? 2026-10-05
 
 User authorizes at most two higher options caps with the25 existing experts fixed. Register equal-seed mean net-Sharpe selection with incumbent drawdown/cost guards and Fixed wealth/Sharpe floors before candidate results. No post-result grid extension. Actual fold4_selection.json proves2023 was used to select G2?G5; therefore stop independent evaluation, complete reused-validation analysis only. No Word edits or push.
+
+## Options cap study completion ? 2026-10-05
+
+PASS_WITH_LIMITATIONS / NEGATIVE_SELECTION_RESULT / NO_INDEPENDENT_HOLDOUT. Five seeds,25 immutable experts,395 common validation sessions; caps0.30/0.50 both fail preregistered cost<=incumbent despite improved mean wealth/Sharpe. Retain0.15 without expanding grid.32 software tests across two receipts PASS,25 checkpoint/40 historical logs and50 action-ledger validation replays PASS. Original373 and1112 protected source/CORE48 files unchanged.2023 data sufficient under assumptions but previously used for selection; no independent policy evaluation. Vendor timestampsUNKNOWN;2025 CLOSED. See options_cap_validation_20261005/REPORT.md.

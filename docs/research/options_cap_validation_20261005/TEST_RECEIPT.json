@@ -1,0 +1,9 @@
+{
+  "command": "python -m unittest tests.repair.test_options_cap_study tests.repair.test_options_assumed tests.repair.test_protocol",
+  "exit_code": 0,
+  "seconds": 83.66534560000036,
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  }
+}

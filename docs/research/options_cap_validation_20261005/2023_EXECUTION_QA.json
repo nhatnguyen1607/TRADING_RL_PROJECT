@@ -1,0 +1,16 @@
+{
+  "status": "DATA_READY_UNDER_ASSUMPTION_NOT_INDEPENDENT",
+  "finished_at": "2026-10-05T05:08:20.350836+00:00",
+  "seconds": 21.85692730000028,
+  "execution_start": "2023-01-03 00:00:00",
+  "execution_end": "2023-12-29 00:00:00",
+  "execution_sessions": 250,
+  "decision_start": "2022-12-30 00:00:00",
+  "decision_end": "2023-12-28 00:00:00",
+  "state_context_start": "2022-11-16 00:00:00",
+  "all_51_features_finite_in_state_context": true,
+  "maximum_quote_age_days": 4,
+  "timeline_sha256": "61b85e8c800e296e063a0fd08327a2d25cc6c9bd49627e8870e8beac2be15286",
+  "strategy_evaluations": 0,
+  "lockbox_2025": "CLOSED"
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "protected": {
+    "files": 1112,
+    "historical": {
+      "matched": 373,
+      "original_sha": "40da5866d145765e2d21c0c2dbfde036a1bc9fff"
+    },
+    "status": "PASS"
+  },
+  "frozen_hash_entries_checked": 1196,
+  "new_log_hashes_checked": 100,
+  "validation_results_sha256": "db2afc968fd59512775130e9ff971cdbc5593c180c5c7ac169976258c4d147b1",
+  "bootstrap_sha256": "ca9c141df67f107d60b8a80a6dbb02ab32be6444482f8f820cbeb47322a24da7",
+  "preregistration_sha256": "90623af22ed9711365ba2d36b969f968b9d4d372228e24c07da63bde1cf7413a",
+  "selection_sha256": "e6a072e0a75fdbb0f4a36ac06c38514bbd528657e793b312eda702a7fd7491dd",
+  "lockbox_2025": "CLOSED"
+}

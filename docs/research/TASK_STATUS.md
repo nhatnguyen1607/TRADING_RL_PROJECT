@@ -591,3 +591,7 @@ Frozen manifest remains389c50e48a4ebd34dc0d219c0bb6c6cfffbf237604d49f065a1278d2a
 ## Options cap validation ? 2026-10-05
 
 EXISTS_AND_VERIFIED: strict five-seed checkpoints/ledger/score. New bounded-cap comparison is preregistered (0.30/0.50 vs0.15), validation only; no retraining. Historical replay25/25 and40/40 PASS; protected1112 files and original373 hashes PASS. 2023 previously used for G2?G5 validation: NO_INDEPENDENT_HOLDOUT. See options_cap_validation_20261005/PREREGISTRATION.md and DIAGNOSTIC.md. Selection pending;2025 CLOSED.
+
+## Options cap study completion ? 2026-10-05
+
+PASS_WITH_LIMITATIONS / NEGATIVE_SELECTION_RESULT / NO_INDEPENDENT_HOLDOUT. Five seeds,25 immutable experts,395 common validation sessions; caps0.30/0.50 both fail preregistered cost<=incumbent despite improved mean wealth/Sharpe. Retain0.15 without expanding grid.32 software tests across two receipts PASS,25 checkpoint/40 historical logs and50 action-ledger validation replays PASS. Original373 and1112 protected source/CORE48 files unchanged.2023 data sufficient under assumptions but previously used for selection; no independent policy evaluation. Vendor timestampsUNKNOWN;2025 CLOSED. See options_cap_validation_20261005/REPORT.md.

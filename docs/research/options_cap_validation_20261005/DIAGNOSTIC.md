@@ -1,12 +1,12 @@
 # Historical five-seed diagnostic
 
-PASS_WITH_LIMITATIONS. All 25 selected checkpoints and 40 saved logs replayed; actions, net equity, net returns, turnover and cost match. Original exploratory period: 360 sessions 2021-07-28?2022-12-29. No candidate cap was evaluated on this period. No expert retraining.
+PASS_WITH_LIMITATIONS. All 25 selected checkpoints and 40 saved logs replayed; actions, net equity, net returns, turnover and cost match. Original exploratory period: 360 sessions 2021-07-28-2022-12-29. No candidate cap was evaluated on this period. No expert retraining.
 
 | model           |   wealth_mean |   wealth_sd |   Sharpe_mean |   Sharpe_sd |   MDD_mean |   turnover_mean |   cost_mean |   net_return_mean |
 |:----------------|--------------:|------------:|--------------:|------------:|-----------:|----------------:|------------:|------------------:|
 | AC              |   8617.875046 |  566.487882 |     -1.154147 |    0.259875 |  -0.176751 |        0.030389 |  101.665726 |         -0.138212 |
 | DQN             |   9054.486741 |  507.160976 |     -0.843878 |    0.454182 |  -0.141466 |        0.094885 |  324.965854 |         -0.094551 |
-| Fixed50_50      |   8882.841305 |  483.948917 |     -1.147786 |    0.266297 |  -0.148689 |        0.051410 |  175.813328 |         -0.111716 |
+| Fixed 50_50      |   8882.841305 |  483.948917 |     -1.147786 |    0.266297 |  -0.148689 |        0.051410 |  175.813328 |         -0.111716 |
 | MetaOptions     |   8918.679399 |  444.746263 |     -1.176179 |    0.291863 |  -0.143558 |        0.048244 |  165.246567 |         -0.108132 |
 | OptionsDQN      |   9229.212501 |  801.407313 |     -0.666896 |    0.727157 |  -0.131253 |        0.093444 |  323.087834 |         -0.077079 |
 | OptionsEnsemble |   9383.527642 |  385.890453 |     -0.611247 |    0.432583 |  -0.114851 |        0.050264 |  176.063231 |         -0.061647 |
@@ -37,6 +37,8 @@ Exact realized-path attribution relative to Options Ensemble:
 
 For each day, raw outer target is (1-beta)*Fixed executed weights + beta*Options executed weights. The previous raw target minus Options held weights contributes the mixing gross-return gap; actual Meta held weights minus previous raw target contributes the smoothing gap. Multiply each by the common log-return secant slope, then add log(1-cost_Meta)-log(1-cost_Options). Their sum equals log(terminal Meta/terminal Options) to 1e-11. This is an additive pathwise accounting attribution, not a rerun of an unconstrained counterfactual. Costs are multiplicative fractions; dollar cost differences alone are not wealth attribution.
 
-Mixing contribution is negative for every seed; smoothing has much smaller magnitude and is slightly positive for seed33. Fee effects vary in sign and cannot explain the main shortfall. This supports dilution of the better-performing options path as the dominant observed accounting mechanism, not an out-of-sample causal promise that raising cap improves wealth or Sharpe. All means are below initial USD10,000. Existing beta formula, smoothing and risk limits are retained for validation.
+Mixing contribution is negative for every seed; smoothing has much smaller magnitude and is slightly positive for seed 33. Fee effects vary in sign and cannot explain the main shortfall. This supports dilution of the better-performing options path as the dominant observed accounting mechanism, not an out-of-sample causal promise that raising cap improves wealth or Sharpe. All means are below initial USD 10,000. Existing beta formula, smoothing and risk limits are retained for validation.
 
 Options delivery/revision timestamps remain UNKNOWN; clocks and assumed availability are not historical point-in-time proof. Table2 and original evidence remain unchanged.
+
+Final validation selection: both registered higher caps fail the cost guard, so0.15 is retained. See REPORT.md, PREREGISTRATION.md, VALIDATION_ELIGIBILITY.csv and the complete per-seed/paired-bootstrap files. No independent holdout evaluation.

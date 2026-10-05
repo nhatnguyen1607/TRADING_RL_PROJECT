@@ -1,0 +1,4 @@
+item,status,reason,needed,blocks_validation_replay
+2023_independent_confirmation,NO_INDEPENDENT_HOLDOUT,2023 already selected G2-G5 in fold4_selection.json,A genuinely unused eligible period with documented selection history; no substitution of 2025,false
+historical_vendor_PIT_certification,BLOCKED,Vendor options delivery and revision timestamps absent,Authenticated daily vendor delivery/release records and revision vintage history,false
+further_cap_search,NOT_AUTHORIZED_BY_PROTOCOL,Two candidate caps exhausted and both fail cost guard,No extension within this study,false

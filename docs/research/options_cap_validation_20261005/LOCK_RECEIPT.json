@@ -1,0 +1,12 @@
+{
+  "preregistration_commit": "68a93c4bf96a7c2f8e0cc1cc12c75a0db759cf8c",
+  "preregistration_sha256": "90623af22ed9711365ba2d36b969f968b9d4d372228e24c07da63bde1cf7413a",
+  "validation_open": {
+    "opened_at": "2026-10-05T05:01:40.058771+00:00",
+    "git_sha": "68a93c4bf96a7c2f8e0cc1cc12c75a0db759cf8c",
+    "preregistration_sha256": "90623af22ed9711365ba2d36b969f968b9d4d372228e24c07da63bde1cf7413a",
+    "scope": "REUSED_VALIDATION_NOT_HOLDOUT"
+  },
+  "verification_commit": "762d8e17128f4c1c2c089fc81bf4030149dd8d21",
+  "source_manifest_sha256": "b6da1c3351ddbfd111deb408681df585f9aa9255d5af850aefb12b84473e49e1"
+}

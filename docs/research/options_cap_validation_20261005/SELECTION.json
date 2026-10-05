@@ -1,0 +1,31 @@
+{
+  "selected_cap": 0.15,
+  "selected_at": "2026-10-05T05:02:59.084591+00:00",
+  "rule": {
+    "caps": [
+      0.15,
+      0.3,
+      0.5
+    ],
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "objective": "highest equal-seed mean net Sharpe",
+    "eligibility": "candidate mean Sharpe > incumbent; mean wealth and Sharpe >= Fixed; mean absolute MDD and dollar cost <= incumbent",
+    "tolerance": 1e-12,
+    "tie": "lower cap within tolerance",
+    "fallback": 0.15,
+    "split": "validation only; already used for expert checkpoint selection",
+    "holdout": "NO_INDEPENDENT_HOLDOUT: 2023 used in fold4_selection.json",
+    "bootstrap": {
+      "block_length": 20,
+      "samples": 2000,
+      "seed": 11
+    }
+  },
+  "scope": "VALIDATION_ONLY_NO_INDEPENDENT_HOLDOUT"
+}
