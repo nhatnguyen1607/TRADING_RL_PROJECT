@@ -1,0 +1,15 @@
+# Frozen-expert cap validation ? 2026-10-05
+
+EXISTS_AND_VERIFIED: existing strict options experts, causal beta score and canonical ledger. Delta: replay only the coordination cap, no retraining or feature/model changes. Parent handoff 3ef9c21ade79f4060c33f3fe6050c78e666decb2; source fits c2fddeee9f735d87aef70786c6c5a05be29e5d73.
+
+Before candidate validation results are generated, lock exactly caps 0.15 (incumbent), 0.30 and 0.50; seeds 11,22,33,44,55. Use all 395 validation sessions 2020-01-02?2021-07-27. These same validation observations previously selected the 25 expert checkpoints: this is reused validation, not a fresh test. No new cap is evaluated on 2021?2022 or 2023 in this study. The historical diagnostics motivated the question and are not confirmation.
+
+For each cap compute the equal-seed mean net Sharpe. A candidate is eligible only if its mean Sharpe exceeds the incumbent, its mean Sharpe and terminal wealth are at least Fixed 50/50, and its mean absolute maximum drawdown and total dollar cost do not exceed the incumbent. Numerical tolerance 1e-12; improvement must exceed tolerance. Among eligible candidates select greatest mean Sharpe; ties within tolerance choose lower cap. If neither is eligible retain 0.15. No further grid, constraint relaxation or retraining after results.
+
+Keep selected checkpoints, train-only scaler, 51-feature panel (48 core + 3 options), feature order, 30-session state, 8 SPY/SH/TLT templates, 0.70 risky cap, 0.05 per-asset delta, USD10,000 capital, 0.10% L1 transaction cost and terminal-order cancellation unchanged. Same-seed fixed ensembles use 50/50; inner hedge disabled. Beta uses at most 20 prior net returns: annualized Sharpe - 1.5 abs(MDD) - 0.35 mean turnover; temperature 1.0, clip [0,cap]. Fewer than five observations: equal scores, hence beta=cap for all three proposed caps. MDD definition inherited without an initial unit in the score window. No whole-feature extra lag.
+
+Availability: retain quote clock; previous observed SPY session only; completion 23:00 America/New_York ASSUMED, eligibility next SPY session 00:00, decision 23:30, execution following session close event, max quote age seven calendar days. No vendor delivery/revision proof; no historical PIT certification. Short interest excluded. Hashes in PREREGISTRATION.json bind all protected outputs and relevant source modules.
+
+2023 is NO_INDEPENDENT_HOLDOUT: artifacts/upgrade_v1/metagate/configs/fold4_selection.json explicitly selects G2?G5 using 250 validation sessions in 2023. Do not run 2023 policy evaluation. Lockbox 2025 remains closed. New independent confirmation is blocked; validation comparison is still executable.
+
+Report all candidate results, sample SD ddof=1, paired per-seed differences and paired moving-block percentile 95% intervals: length20, 2000 draws, RNG11, same sampled dates for every seed and both policies. These intervals condition on fitted/selected policies and reused validation; no correction for checkpoint/cap selection or market-regime uncertainty. Five seeds are not five independent market histories. No significance or superiority claim from these intervals.

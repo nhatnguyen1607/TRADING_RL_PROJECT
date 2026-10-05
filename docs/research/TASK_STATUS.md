@@ -587,3 +587,7 @@ FINAL_LOCKBOX_2025=CLOSED
 strategy_metric_access_count=0
 
 Frozen manifest remains389c50e48a4ebd34dc0d219c0bb6c6cfffbf237604d49f065a1278d2a8473444. Minimal filename/technical-lineage repair, no method amendment. Original research40da5866d145765e2d21c0c2dbfde036a1bc9fff unchanged. Runtime uses actual patch commit SHA with explicit original-code lineage. After postcommit full tests and immutable patch receipt, resume same50 semantic fits from D:/trading_rl_project with one coordinator/four workers. All failed attempts preserved; technical reruns counted,performance retrains0. See GEN4_WINDOWS_EXECUTION_RECOVERY.md and timestamped receipts. No push.
+
+## Options cap validation ? 2026-10-05
+
+EXISTS_AND_VERIFIED: strict five-seed checkpoints/ledger/score. New bounded-cap comparison is preregistered (0.30/0.50 vs0.15), validation only; no retraining. Historical replay25/25 and40/40 PASS; protected1112 files and original373 hashes PASS. 2023 previously used for G2?G5 validation: NO_INDEPENDENT_HOLDOUT. See options_cap_validation_20261005/PREREGISTRATION.md and DIAGNOSTIC.md. Selection pending;2025 CLOSED.

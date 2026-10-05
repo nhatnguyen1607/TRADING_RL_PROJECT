@@ -1,0 +1,65 @@
+{
+  "status": "NO_INDEPENDENT_HOLDOUT",
+  "audit_time": "2026-10-05T04:57:31.669890+00:00",
+  "seconds": 22.428239200000462,
+  "independence_evidence": {
+    "path": "artifacts\\upgrade_v1\\metagate\\configs\\fold4_selection.json",
+    "sha256": "95a57244a2e1d4c87f0c0cf080a93e44f75ca311a36eb6094823ce43bd6c2006",
+    "fold": {
+      "fold_id": 4,
+      "test_end": "2024-12-31",
+      "test_n": 252,
+      "test_start": "2024-01-02",
+      "train_end": "2022-12-30",
+      "train_n": 1954,
+      "train_start": "2015-03-31",
+      "val_n": 250,
+      "validation_end": "2023-12-29",
+      "validation_start": "2023-01-03"
+    },
+    "variants": [
+      "G2",
+      "G3",
+      "G4",
+      "G5"
+    ]
+  },
+  "sources": [
+    {
+      "symbol": "SPY",
+      "path": "data\\v1_external_raw\\phase4_2015_2025_attempt2\\yahoo\\SPY\\response.json",
+      "sha256": "223e9cb8c6b0a249a7d0f02614ff040c14cf98672e3629fd7cf33e762d77a780",
+      "receipt_sha256": "9823b25f354aa4da026e39dbcf63a7a5d2405512cdb541b7d3e4df91810332b1",
+      "sessions_2023": 250
+    },
+    {
+      "symbol": "SH",
+      "path": "data\\v1_external_raw\\phase4_2015_2025_attempt2\\yahoo\\SH\\response.json",
+      "sha256": "aadee27aaff9d5fec260670dedad9f06f6ee07e6c322c7c7c224933d563c34eb",
+      "receipt_sha256": "16857542942f88cae5630526a3d0490035a821fd404abd1cbf723c6990c654a4",
+      "sessions_2023": 250
+    },
+    {
+      "symbol": "TLT",
+      "path": "data\\v1_external_raw\\phase4_2015_2025_attempt2\\yahoo\\TLT\\response.json",
+      "sha256": "f5321668ad44ff7a863abdc0cb0dcdca3b82eba2eea189363a23efdcb53ef86f",
+      "receipt_sha256": "677f3cc421ca2ad633823e77acb30d24930ddbcc6720942bca8d9c5cb468662e",
+      "sessions_2023": 250
+    }
+  ],
+  "options": {
+    "path": "data\\external\\spy_eod_total.csv",
+    "sha256": "245841a96854a037ff640266768e9046ae5bc0d28472859461d47ee93024ee7e",
+    "quote_dates_2023": 250,
+    "quote_rows_2023": 972162,
+    "vendor_delivery": "UNKNOWN",
+    "vendor_revision": "UNKNOWN",
+    "missing_2023": [],
+    "extra_2023": [],
+    "assumed_usable_decisions": 250,
+    "decisions": 250,
+    "maximum_quote_age_days": 4
+  },
+  "strategy_evaluations_2023": 0,
+  "lockbox_2025": "CLOSED"
+}

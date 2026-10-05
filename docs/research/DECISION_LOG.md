@@ -526,3 +526,7 @@ User authorizes execution-only runner/manifest/reporting and exactly50 preregist
 ## D058 - Gen4 Windows progress-receipt technical repair (2026-09-24)
 
 Twenty fold0 attempts preserved: ten initial Windows MAX_PATH failures and ten short-drive retries rejected by the registry's extended-path normalization guard. Each stopped after one optimizer step; no completed checkpoint, history or performance summary. Shorten only the operational filename to STEP1.json and document exact two-commit execution lineage through a separate immutable patch receipt. Keep training manifest389c50e48a4ebd34dc0d219c0bb6c6cfffbf237604d49f065a1278d2a8473444 and semantic keys unchanged. All other pinned method/source files remain immutable. Regression tests cover actual long directory, observer parity and rejection of lineage/config/method/manifest changes. Require postcommit full suite before identical retry from original repository path. See GEN4_WINDOWS_EXECUTION_RECOVERY.md. No performance intervention,expert retraining,2025 access or push.
+
+## Options cap validation decision ? 2026-10-05
+
+User authorizes at most two higher options caps with the25 existing experts fixed. Register equal-seed mean net-Sharpe selection with incumbent drawdown/cost guards and Fixed wealth/Sharpe floors before candidate results. No post-result grid extension. Actual fold4_selection.json proves2023 was used to select G2?G5; therefore stop independent evaluation, complete reused-validation analysis only. No Word edits or push.

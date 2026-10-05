@@ -1,0 +1,7 @@
+# Holdout audit
+
+**NO_INDEPENDENT_HOLDOUT.** Direct selection artifact `artifacts/upgrade_v1/metagate/configs/fold4_selection.json:11?12` gives validation 2023-01-03?2023-12-29 (250 sessions); its G2?G5 candidate-run mappings begin at line16. SHA256 95a57244a2e1d4c87f0c0cf080a93e44f75ca311a36eb6094823ce43bd6c2006. This is stronger evidence than simply having prices. `docs/research/METAGATE_DEVELOPMENT_RESULTS.md:9?11` also documents completed 2020?2024 development evaluation. No strategy performance for 2023 was computed in this study.
+
+Data are sufficient under the inherited availability assumption: all three authentic Yahoo snapshots have the same 250 sessions in 2023; raw options contain 972,162 rows and 250 matching quote dates, no missing or extra 2023 dates. All 250 decision rows have finite options features after past-only alignment, max quote age four days (limit seven). 2023_AVAILABILITY_QA.csv records clocks/dependencies; HOLDOUT_AUDIT.json records source hashes. This checks data eligibility, not independence or actual vendor delivery.
+
+Original quote timestamps, file date, aggregation build time and snapshot retrieval time cannot establish historical vendor delivery or revisions. Both vendor timestamps remain UNKNOWN. No fabricated OHLC or short-interest release dates. Parsing existing multi-year raw snapshots is bounded to 2015?2023 for this QA; no 2025 panel, strategy output or lockbox is opened. The blocker is prior model selection on 2023, not missing checkpoint or absence of options data.
