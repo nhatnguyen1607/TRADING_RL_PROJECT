@@ -2,3 +2,4 @@ options_cap_study.py -text
 options_cap_verify.py -text
 options_cap_coverage.py -text
 options_v2.py -text
+options_v2_verify.py -text
