@@ -1,2 +1,3 @@
 test_options_cap_study.py -text
 test_options_cap_contract.py -text
+test_options_v2.py -text

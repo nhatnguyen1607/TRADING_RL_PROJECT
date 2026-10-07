@@ -1,0 +1,206 @@
+[
+  {
+    "path": "artifacts\\prospective_repair\\options_dependency_final_20260930\\daily_chunk500000.parquet",
+    "rows": 2010,
+    "date_statistics": {
+      "quote_time_min": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "quote_time_max": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "observation_time": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "Date": [
+        "2015-01-02 00:00:00",
+        "2022-12-29 00:00:00"
+      ]
+    },
+    "sha256": "8d24dca6c2997e13945aae0955c7a70c65f6862f9525410f612271b8fcdf1b42",
+    "scope": "parquet footer only; derivative, not new source"
+  },
+  {
+    "path": "artifacts\\prospective_repair\\options_dependency_final_20260930\\daily_chunk137111.parquet",
+    "rows": 2010,
+    "date_statistics": {
+      "quote_time_min": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "quote_time_max": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "observation_time": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "Date": [
+        "2015-01-02 00:00:00",
+        "2022-12-29 00:00:00"
+      ]
+    },
+    "sha256": "cd73a068c949e2d7564eaeeb497367b6f54321a4c6df24e8aca665e044d24d73",
+    "scope": "parquet footer only; derivative, not new source"
+  },
+  {
+    "path": "artifacts\\prospective_repair\\options_builder_chunk137111_20260930\\spy_daily_repaired.parquet",
+    "rows": 2010,
+    "date_statistics": {
+      "quote_time_min": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "quote_time_max": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "observation_time": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "Date": [
+        "2015-01-02 00:00:00",
+        "2022-12-29 00:00:00"
+      ]
+    },
+    "sha256": "2ba6af6d73f8246ecbeaec944c5005fe9584ba5c797a78fed4c0943729bca590",
+    "scope": "parquet footer only; derivative, not new source"
+  },
+  {
+    "path": "artifacts\\prospective_repair\\options_builder_20260930\\spy_daily_repaired.parquet",
+    "rows": 2010,
+    "date_statistics": {
+      "quote_time_min": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "quote_time_max": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "observation_time": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "Date": [
+        "2015-01-02 00:00:00",
+        "2022-12-29 00:00:00"
+      ]
+    },
+    "sha256": "3608bba2225956e40db515deea1e98c70a9d3c863ca8af5779c7da52bb7b7557",
+    "scope": "parquet footer only; derivative, not new source"
+  },
+  {
+    "path": "artifacts\\options_assumed_20261003\\run\\quote_daily.parquet",
+    "rows": 2010,
+    "date_statistics": {
+      "quote_time_min": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "quote_time_max": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "observation_time": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "Date": [
+        "2015-01-02 00:00:00",
+        "2022-12-29 00:00:00"
+      ]
+    },
+    "sha256": "63805376536ee12a4b91bc9bb5e708b404f60cbf605a80c769b582f33c6dbe75",
+    "scope": "parquet footer only; derivative, not new source"
+  },
+  {
+    "path": "artifacts\\options_assumed_20261003\\strict_run\\quote_daily.parquet",
+    "rows": 2010,
+    "date_statistics": {
+      "quote_time_min": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "quote_time_max": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "observation_time": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "Date": [
+        "2015-01-02 00:00:00",
+        "2022-12-29 00:00:00"
+      ]
+    },
+    "sha256": "6526890f103c1d81d138a36aa14ebc8348f23fa432eb3080db652d0e4856e236",
+    "scope": "parquet footer only; derivative, not new source"
+  },
+  {
+    "path": "artifacts\\options_assumed_20261003\\run\\panel.parquet",
+    "rows": 1953,
+    "date_statistics": {
+      "Date": [
+        "2015-03-31 00:00:00",
+        "2022-12-29 00:00:00"
+      ]
+    },
+    "sha256": "b8b2465b63a030e758145003799eaba6ce0c9498c7db84330d5e6993b9a2a5f9",
+    "scope": "parquet footer only; derivative, not new source"
+  },
+  {
+    "path": "artifacts\\options_assumed_20261003\\strict_run\\panel.parquet",
+    "rows": 1953,
+    "date_statistics": {
+      "Date": [
+        "2015-03-31 00:00:00",
+        "2022-12-29 00:00:00"
+      ]
+    },
+    "sha256": "b8b2465b63a030e758145003799eaba6ce0c9498c7db84330d5e6993b9a2a5f9",
+    "scope": "parquet footer only; derivative, not new source"
+  },
+  {
+    "path": "artifacts\\options_assumed_20261003\\final_run\\quote_daily.parquet",
+    "rows": 2010,
+    "date_statistics": {
+      "quote_time_min": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "quote_time_max": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "observation_time": [
+        "2015-01-02 21:00:00+00:00",
+        "2022-12-29 21:00:00+00:00"
+      ],
+      "Date": [
+        "2015-01-02 00:00:00",
+        "2022-12-29 00:00:00"
+      ]
+    },
+    "sha256": "ddd446504a3d866d725cef8574257e9ecd6db48299b0df5c0dfa107cc48c3a02",
+    "scope": "parquet footer only; derivative, not new source"
+  },
+  {
+    "path": "artifacts\\options_assumed_20261003\\final_run\\panel.parquet",
+    "rows": 1953,
+    "date_statistics": {
+      "Date": [
+        "2015-03-31 00:00:00",
+        "2022-12-29 00:00:00"
+      ]
+    },
+    "sha256": "b8b2465b63a030e758145003799eaba6ce0c9498c7db84330d5e6993b9a2a5f9",
+    "scope": "parquet footer only; derivative, not new source"
+  }
+]

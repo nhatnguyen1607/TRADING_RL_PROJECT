@@ -1,0 +1,19 @@
+# Post-2023 independent evaluation audit
+
+INDEPENDENT_TEST_BLOCKED. This is a scoped repository audit, not a claim about data held outside the repository.
+
+The unchanged raw `data/external/spy_eod_total.csv` hash matches the previous full-file audit, whose last quote date is2023-12-29. The options daily CSV is a derivative, not a new vendor source; SPY_price_from_options.csv is not an authentic substitute for market OHLC. A filename inventory of all41 files under data found no added source of quotes after2023 or2026 prices. See POST2023_AUDIT.json and its references to OPTIONS_CLOCK_EVIDENCE.json. Do not infer post2023 quote coverage from option expiration dates after2023.
+
+Existing authenticated Yahoo raw snapshots contain252 price sessions for each of SPY/SH/TLT in2024, with retrieval-vintage adjusted prices.2024 is already part of the repository's2020-2024 meta-gate development (`METAGATE_DEVELOPMENT_RESULTS.md`; fold4 test interval in `artifacts/upgrade_v1/metagate/configs/fold4_selection.json`). It cannot simply be renamed untouched.2025 is prohibited and no2025 panel/strategy output was opened. The approved existing multiyear raw Yahoo snapshots were inspected only for bounded2024 data coverage, not strategy outcomes.
+
+Quote timestamps describe observations. File dates and current creation/aggregation/retrieval times do not establish historical vendor delivery, publication or revisions. Delivery/revision timestamps and license/entitlement remain unrecovered. No claim is made that historical use rights have been verified. No new acquisition, redistribution, proxy quote construction or synthetic OHLC is performed.
+
+Minimum supplemental package for a genuinely unused, non2025 future period:
+
+- SPY/SH/TLT daily vendor price files: symbol, session_date, timezone, open/high/low/close/volume, adjusted_close or adjustment factors and corporate-action metadata; observation timestamp, available_at, retrieval timestamp, revision/vintage IDs, source URL/vendor and SHA256. Same exchange calendar, no fabricated missing bars.
+- SPY option chain files: symbol, QUOTE_DATE, QUOTE_UNIXTIME (and source timezone), contract/expiry/strike identity, C_VOLUME, P_VOLUME, C_IV, P_IV, STRIKE_DISTANCE_PCT; explicit missing-value semantics and daily completeness information. Contract identifiers allow duplicate auditing. Preserve original quote clocks. At least20 eligible prior quote sessions and at least30 usable prior market feature sessions, with additional warmup for the inherited technical builder (prefer at least90 prior sessions), before the evaluation period. The complete frozen2015+ history may provide these lookbacks when the extension is contiguous.
+- Separate authenticated delivery/release receipts: batch/contract/session linkage, available_at with timezone, final panel/batch completion, vendor revision history, file hashes and retrieval receipts. If actual timing is unavailable, a separately preregistered assumption experiment is possible, but cannot be certified PIT.
+- A license/entitlement document identifying dataset/vendor, permitted research use/publication and redistribution restrictions. Quote timestamps alone do not document these rights.
+- A dated declaration and repository/access audit showing that the proposed outcomes were not used for model/gate selection. Declare execution start/end, calendar, stale/missing rules, acceptance criteria and code/checkpoint/config hash BEFORE opening performance. At least one complete calendar year (approximately252 sessions) is proposed for useful precision, not claimed to guarantee statistical power. No automatic new evaluation is authorized by this manifest alone.
+
+If supplied, audit metadata and eligibility first without inspecting strategy returns. Since the current study may select no candidate, passing this data audit would not retroactively authorize tuning another gate on the new period. Preserve negative outcomes.

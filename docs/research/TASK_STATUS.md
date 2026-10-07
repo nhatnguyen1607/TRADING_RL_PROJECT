@@ -595,3 +595,7 @@ EXISTS_AND_VERIFIED: strict five-seed checkpoints/ledger/score. New bounded-cap 
 ## Options cap study completion ? 2026-10-05
 
 PASS_WITH_LIMITATIONS / NEGATIVE_SELECTION_RESULT / NO_INDEPENDENT_HOLDOUT. Five seeds,25 immutable experts,395 common validation sessions; caps0.30/0.50 both fail preregistered cost<=incumbent despite improved mean wealth/Sharpe. Retain0.15 without expanding grid.32 software tests across two receipts PASS,25 checkpoint/40 historical logs and50 action-ledger validation replays PASS. Original373 and1112 protected source/CORE48 files unchanged.2023 data sufficient under assumptions but previously used for selection; no independent policy evaluation. Vendor timestampsUNKNOWN;2025 CLOSED. See options_cap_validation_20261005/REPORT.md.
+
+## Options v2 cost-preview gate preregistration - 2026-10-07
+
+NEW_AND_JUSTIFIED delta to verified expert/ledger/score capabilities: non-neural Fixed/Options mean-variance proxy minus actual smoothed-order fee preview. Existing learned AC/DQN gates and costs are not novel claims. Exactly H=5/20, two retrospective 2020 development folds, five frozen expert seeds; no retraining. New cost reference Fixed is explicit and does not revise the old cap<=0.15 cost rule or selection. 38 tests PASS. INDEPENDENT_TEST_BLOCKED: quotes end2023, 2024 already development, vendor delivery/revision/license UNKNOWN,2025 CLOSED. See options_v2_20261007/PREREGISTRATION.md. Candidate outcomes not yet generated.
