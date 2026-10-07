@@ -1,0 +1,16 @@
+completed fold 0 seed 11
+completed fold 0 seed 22
+completed fold 0 seed 33
+completed fold 0 seed 44
+completed fold 0 seed 55
+completed fold 1 seed 11
+completed fold 1 seed 22
+completed fold 1 seed 33
+completed fold 1 seed 44
+completed fold 1 seed 55
+bootstrap V2_H5 Fixed50_50
+bootstrap V2_H5 MetaCap0.15
+bootstrap V2_H5 OptionsEnsemble
+bootstrap V2_H20 Fixed50_50
+bootstrap V2_H20 MetaCap0.15
+bootstrap V2_H20 OptionsEnsemble

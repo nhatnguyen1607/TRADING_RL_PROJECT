@@ -1,0 +1,18 @@
+{
+  "parent_commit": "4561c3a904189607c6daee99be8e2ed1991a17cb",
+  "execution_commit": "fa3295e40007cb604ecb1f39da4c5f9f6ce4bb12",
+  "verification_commit": "5f846a8195b7c410b69fb635706337c58764b0da",
+  "files": {
+    "artifacts\\options_assumed_20261003\\strict_run\\MANIFEST.json": "b6da1c3351ddbfd111deb408681df585f9aa9255d5af850aefb12b84473e49e1",
+    "artifacts\\options_assumed_20261003\\strict_run\\CONFIG.json": "e957568f1b6f76229dd0afca9bb324388ef75c1b8052e636ce39034019f92ae1",
+    "artifacts\\options_assumed_20261003\\strict_run\\APPLIED_CONFIG.json": "8c95c20a8e88f3b74ae59b1653406ea9bb57a553138bf739916a16fba72611ab",
+    "artifacts\\options_assumed_20261003\\strict_run\\SCALER.json": "9ad3ea2c49e62d534f4647837b34235a778bafa11b5e8aa62b489322cf393432",
+    "artifacts\\options_assumed_20261003\\strict_run\\SPLIT.json": "f33719dda1d2d2a7b3113f534197fb1bbaf46f905369e43108fbe2fb69458057",
+    "artifacts\\options_assumed_20261003\\strict_run\\TIMELINE.csv": "d719a33c53e144ae32e7df17c6630fa2b1b10e7e419a8948292d673d0a02df0e",
+    "artifacts\\options_assumed_20261003\\strict_run\\SOURCES.json": "dae9487fb59a1f91f670793579bca43b6c95a3a6652742171e975d8bf4b661e0"
+  },
+  "preregistration_sha256": "0e2febaccdcad8636db391490d2609fa3884c0cb25fa7b469179c96a14ab8d22",
+  "selected_horizon": null,
+  "selection_status": "NO_CANDIDATE",
+  "unique_checkpoints": 25
+}

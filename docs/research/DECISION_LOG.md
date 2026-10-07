@@ -538,3 +538,7 @@ PASS_WITH_LIMITATIONS / NEGATIVE_SELECTION_RESULT / NO_INDEPENDENT_HOLDOUT. Five
 ## Options v2 cost-preview gate preregistration - 2026-10-07
 
 NEW_AND_JUSTIFIED delta to verified expert/ledger/score capabilities: non-neural Fixed/Options mean-variance proxy minus actual smoothed-order fee preview. Existing learned AC/DQN gates and costs are not novel claims. Exactly H=5/20, two retrospective 2020 development folds, five frozen expert seeds; no retraining. New cost reference Fixed is explicit and does not revise the old cap<=0.15 cost rule or selection. 38 tests PASS. INDEPENDENT_TEST_BLOCKED: quotes end2023, 2024 already development, vendor delivery/revision/license UNKNOWN,2025 CLOSED. See options_v2_20261007/PREREGISTRATION.md. Candidate outcomes not yet generated.
+
+## Options v2 cost-preview study completed - 2026-10-07
+
+NO_CANDIDATE / INDEPENDENT_TEST_BLOCKED. Both H=5/20 fail the locked two-fold2020 development criteria; no parameter expansion or expert training.38 tests PASS;100 neural passes,40 gate passes,100 saved-action ledger replays verified.1290 protected files and original373 baseline hashes preserved. Existing expert checkpoint selection through2021 makes development retrospective, not OOF; options delivery/revision/license unresolved and no post2023 option extension.2025 CLOSED. See options_v2_20261007/REPORT.md and all retained negative results.

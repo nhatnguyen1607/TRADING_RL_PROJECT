@@ -1,0 +1,6 @@
+item,status,reason,required,next_action
+v2_promotion,NO_CANDIDATE,Both registered horizons fail development criteria,No more selection within this study,Retain negative result
+independent_post2023_test,INDEPENDENT_TEST_BLOCKED,Local quotes end2023 and2024 has prior development exposure,Unused non2025 price/quote period with audited selection history,Metadata audit and separate lock only if an eligible method exists
+historical_PIT_certification,BLOCKED,Vendor delivery and revision timestamps not recovered,Authenticated vendor delivery/completion/vintage records,Do not equate quote timestamps with availability
+data_rights_verification,UNKNOWN,License or entitlement record not found,Vendor/license research and publication permissions,Do not claim verified rights or redistribute raw data
+current_Word_checksum,UNKNOWN,Previously supplied DOCX path absent,Current path if checksum audit is requested,No Word edit performed

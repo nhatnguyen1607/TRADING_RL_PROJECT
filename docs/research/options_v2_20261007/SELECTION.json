@@ -1,0 +1,24 @@
+{
+  "selected_horizon": null,
+  "status": "NO_CANDIDATE",
+  "audit": [
+    {
+      "model": "V2_H5",
+      "fold0_guard": false,
+      "fold1_guard": false,
+      "cost_guard": false,
+      "eligible": false,
+      "score": 0.9338793297569146
+    },
+    {
+      "model": "V2_H20",
+      "fold0_guard": false,
+      "fold1_guard": false,
+      "cost_guard": false,
+      "eligible": false,
+      "score": 0.9428727988067043
+    }
+  ],
+  "selected_at": "2026-10-07T08:35:58.544198+00:00",
+  "independent_test": "INDEPENDENT_TEST_BLOCKED"
+}

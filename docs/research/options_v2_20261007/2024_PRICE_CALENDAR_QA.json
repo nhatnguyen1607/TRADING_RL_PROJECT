@@ -1,0 +1,33 @@
+{
+  "status": "PRICE_CALENDAR_ONLY_NOT_AN_ELIGIBLE_TEST",
+  "sessions": 252,
+  "first": "2024-01-02 00:00:00",
+  "last": "2024-12-31 00:00:00",
+  "rows": [
+    {
+      "symbol": "SPY",
+      "duplicates": 0,
+      "weekends": 0,
+      "observed_SPY_calendar_match": true,
+      "missing_OHLC_AdjClose": 0
+    },
+    {
+      "symbol": "SH",
+      "duplicates": 0,
+      "weekends": 0,
+      "observed_SPY_calendar_match": true,
+      "missing_OHLC_AdjClose": 0
+    },
+    {
+      "symbol": "TLT",
+      "duplicates": 0,
+      "weekends": 0,
+      "observed_SPY_calendar_match": true,
+      "missing_OHLC_AdjClose": 0
+    }
+  ],
+  "calendar": "observed Yahoo SPY; no separately authenticated exchange release calendar",
+  "options_quotes_after2023": 0,
+  "strategy_evaluations": 0,
+  "lockbox_2025": "CLOSED"
+}

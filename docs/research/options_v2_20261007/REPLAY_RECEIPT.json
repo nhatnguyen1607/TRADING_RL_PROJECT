@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "git_sha": "5f846a8195b7c410b69fb635706337c58764b0da",
+  "seconds": 33.32018979999884,
+  "finished_at": "2026-10-07T08:38:30.064269+00:00",
+  "saved_action_log_replays": 100,
+  "preregistration_sha256": "0e2febaccdcad8636db391490d2609fa3884c0cb25fa7b469179c96a14ab8d22",
+  "same_locked_source": true,
+  "lockbox_2025": "CLOSED"
+}

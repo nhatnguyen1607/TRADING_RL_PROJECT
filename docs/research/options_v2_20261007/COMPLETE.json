@@ -1,0 +1,17 @@
+{
+  "status": "PASS_WITH_LIMITATIONS",
+  "git_sha": "fa3295e40007cb604ecb1f39da4c5f9f6ce4bb12",
+  "finished_at": "2026-10-07T08:42:17.714131+00:00",
+  "seconds": 428.4075918999988,
+  "expert_replays": 100,
+  "gate_replays": 40,
+  "log_roundtrips": 100,
+  "train_calls": 0,
+  "independent_test_evaluations": 0,
+  "historical": {
+    "matched": 373,
+    "original_sha": "40da5866d145765e2d21c0c2dbfde036a1bc9fff"
+  },
+  "protected_files": 1290,
+  "lockbox_2025": "CLOSED"
+}
