@@ -613,3 +613,8 @@ EXISTS_AND_VERIFIED: frozen experts, bounded overlay and canonical ledger. NEW_A
 
 Diagnostic180 logs and40 offline/private-online parity checks PASS. Old beta hits cap921/1265 rows,330 with nonpositive options score advantage. NEW_AND_JUSTIFIED single PositiveEvidence15 removes neutral-evidence allocation and requires past gross benefit above incremental smoothed fee; cap0.15 unchanged.48 tests PASS. Both pre-existing cost ceilings retained, no grid or expert retraining. Candidate spec/source/input hashes locked before outcomes; selection restricted to reused2020 folds, not OOF. See options_evidence_20261008/CANDIDATE_SPEC.md. INDEPENDENT_TEST_BLOCKED.
 
+
+## Positive-evidence gate completed - 2026-10-08
+
+NO_CANDIDATE / INDEPENDENT_TEST_BLOCKED. Single registered PositiveEvidence15 improves equal-fold mean wealth by30.447183 USD and Sharpe by0.110467 versus Fixed, and passes both fold wealth/Sharpe/MDD guards, but mean cost53.565262 exceeds incumbent52.895581; retain negative eligibility and stop. No retraining, added grid or post2020 candidate evaluation.48 distinct tests PASS;180 diagnostic logs and50 candidate/comparator logs replayed, original373 and1452 protected hashes unchanged. Offline private-account proposals are not equivalent to ensemble account-input feedback; drifted-holdings costs and legacy Sortino limitations explicitly disclosed. Reports/CSV/commands in options_evidence_20261008; artifacts remain local,2025 CLOSED, no Word edit/push.
+

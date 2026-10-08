@@ -1,0 +1,34 @@
+{
+  "status": "NO_CANDIDATE",
+  "fold_checks": [
+    {
+      "fold": 0,
+      "wealth": true,
+      "sharpe": true,
+      "drawdown": true
+    },
+    {
+      "fold": 1,
+      "wealth": true,
+      "sharpe": true,
+      "drawdown": true
+    }
+  ],
+  "cost_checks": {
+    "Fixed50_50": true,
+    "MetaCap0.15": false
+  },
+  "independent_test": "BLOCKED",
+  "git_sha": "b1ef6a16fe4a30c0e95db4c6b95d6be667c46954",
+  "seconds": 66.73266329999933,
+  "finished_at": "2026-10-08T05:29:21.565558+00:00",
+  "logs": 50,
+  "gate_replays": 10,
+  "saved_target_replays": 50,
+  "historical": {
+    "matched": 373,
+    "original_sha": "40da5866d145765e2d21c0c2dbfde036a1bc9fff"
+  },
+  "protected_files": 1452,
+  "lockbox_2025": "CLOSED"
+}

@@ -1,0 +1,37 @@
+{
+  "status": "PASS_WITH_LIMITATIONS",
+  "finished_at": "2026-10-08T05:34:35.709489+00:00",
+  "seconds": 40.49667230000159,
+  "historical": {
+    "matched": 373,
+    "original_sha": "40da5866d145765e2d21c0c2dbfde036a1bc9fff"
+  },
+  "protected_files": 1452,
+  "candidate_logs": 50,
+  "diagnostic_logs": 180,
+  "source_hashes_unchanged": true,
+  "candidate_selection": {
+    "status": "NO_CANDIDATE",
+    "fold_checks": [
+      {
+        "fold": 0,
+        "wealth": true,
+        "sharpe": true,
+        "drawdown": true
+      },
+      {
+        "fold": 1,
+        "wealth": true,
+        "sharpe": true,
+        "drawdown": true
+      }
+    ],
+    "cost_checks": {
+      "Fixed50_50": true,
+      "MetaCap0.15": false
+    },
+    "independent_test": "BLOCKED"
+  },
+  "lockbox_2025": "CLOSED",
+  "source_lock_sha256": "676597a5960c06615bd0ca2d24a2474ba114a1d5590ed09828378226f270aa47"
+}
