@@ -1,0 +1,50 @@
+{
+  "status": "INDEPENDENT_TEST_BLOCKED",
+  "raw_hash": "245841a96854a037ff640266768e9046ae5bc0d28472859461d47ee93024ee7e",
+  "raw_last_session": "2023-12-29",
+  "bounded_daily_last_session": "2022-12-29 00:00:00",
+  "file_inventory": [
+    "data\\.gitkeep"
+  ],
+  "added_names": [],
+  "calendar": {
+    "extra": [
+      "2018-12-05",
+      "2022-01-17",
+      "2022-02-21",
+      "2022-04-15",
+      "2022-05-30",
+      "2022-06-20",
+      "2022-07-04",
+      "2022-09-05",
+      "2022-11-24",
+      "2022-12-26"
+    ],
+    "missing": [
+      "2016-04-18",
+      "2017-09-27",
+      "2019-03-01",
+      "2019-05-24",
+      "2019-06-07",
+      "2019-09-30",
+      "2020-06-18",
+      "2020-11-27",
+      "2020-12-24",
+      "2022-05-11",
+      "2022-06-17",
+      "2022-06-24",
+      "2022-12-16"
+    ]
+  },
+  "references": {
+    "docs/research/options_v2_20261007/POST2023_AUDIT.json": "88d8c1b6d306746250c6cc6bc427a872dad702c92e57554dea23a9b7c0a711be",
+    "docs/research/manuscript_audit_20260929/OPTIONS_CLOCK_EVIDENCE.json": "54bafb8d97419bb6ed4e38f58c6d4766e9cb3a78f8cc8635293783d606c1e934",
+    "artifacts/upgrade_v1/metagate/configs/fold4_selection.json": "95a57244a2e1d4c87f0c0cf080a93e44f75ca311a36eb6094823ce43bd6c2006",
+    "docs/research/METAGATE_DEVELOPMENT_RESULTS.md": "c201cc7dd7afc99fc80a49e04acae46a6cc9ddad11521758435638fce70d46c2"
+  },
+  "vendor_delivery": "UNKNOWN",
+  "vendor_revision": "UNKNOWN",
+  "rights": "UNKNOWN",
+  "lockbox_2025": "CLOSED",
+  "strategy_evaluation_after_2020": false
+}

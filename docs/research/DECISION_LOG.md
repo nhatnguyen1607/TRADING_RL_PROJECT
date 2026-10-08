@@ -547,3 +547,8 @@ NO_CANDIDATE / INDEPENDENT_TEST_BLOCKED. Both H=5/20 fail the locked two-fold202
 
 EXISTS_AND_VERIFIED: frozen experts, bounded overlay and canonical ledger. NEW_AND_JUSTIFIED diagnostic delta: explicit account-input feedback versus private-book proposal replay, constant15/static comparators, drift and Sortino definitions. 43 tests PASS; 1452 protected hashes plus original373 match. Diagnostic bootstrap blocks10/20/40 fixed before outputs; candidate not yet specified or run. See options_evidence_20261008/DIAGNOSTIC_PROTOCOL.md. Independent test remains BLOCKED; no2025 access.
 
+
+## Positive-evidence gate locked - 2026-10-08
+
+Diagnostic180 logs and40 offline/private-online parity checks PASS. Old beta hits cap921/1265 rows,330 with nonpositive options score advantage. NEW_AND_JUSTIFIED single PositiveEvidence15 removes neutral-evidence allocation and requires past gross benefit above incremental smoothed fee; cap0.15 unchanged.48 tests PASS. Both pre-existing cost ceilings retained, no grid or expert retraining. Candidate spec/source/input hashes locked before outcomes; selection restricted to reused2020 folds, not OOF. See options_evidence_20261008/CANDIDATE_SPEC.md. INDEPENDENT_TEST_BLOCKED.
+

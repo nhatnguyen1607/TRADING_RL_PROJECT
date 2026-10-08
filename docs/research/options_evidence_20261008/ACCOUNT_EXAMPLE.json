@@ -1,0 +1,37 @@
+{
+  "feedback": {
+    "date": "2020-01-21 00:00:00",
+    "decision_cutoff": "2020-01-17 00:00:00",
+    "model": "DQN",
+    "action": 3,
+    "private_account": "[0.6499999999999999, 0.15000000000000002, 0.05, 0.15000000000000002]",
+    "supplied_account": "[0.4675000011920929, 0.20624999701976776, 0.10625000298023224, 0.2199999988079071]",
+    "outer_previous_weights": "[0.20624999746680256, 0.1062500012665987, 0.2200000012665987]",
+    "expert_target": "[0.0, 0.0, 0.699999988079071]",
+    "expert_smoothed": "[0.10000000000000002, 0.0, 0.2]",
+    "ensemble": "MetaCap0.15",
+    "seed": 11,
+    "fold": 0
+  },
+  "offline": {
+    "date": "2020-01-21 00:00:00",
+    "decision_cutoff": "2020-01-17 00:00:00",
+    "previous_weights": [
+      0.15000000000000002,
+      0.05,
+      0.15000000000000002
+    ],
+    "action_index": 0,
+    "target_weights": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "executed_weights": [
+      0.10000000000000002,
+      0.0,
+      0.10000000000000002
+    ]
+  },
+  "meaning": "First DQN action difference for this fold/seed/mode; same frozen weights and market state"
+}
