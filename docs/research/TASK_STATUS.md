@@ -628,3 +628,8 @@ NEW_AND_JUSTIFIED recursive cash/adjusted-price-unit ledger extends the prior lo
 
 PASS_WITH_LIMITATIONS / NO_CANDIDATE / INDEPENDENT_TEST_BLOCKED. Exact post-fee target sizing from drifted cash/units replayed all50 frozen policy traces twice; independent saved-log identities PASS.57 tests PASS. PositiveEvidence15 mean cost55.695988 <=Fixed57.073116 but >MetaCap0.15 54.408565, retaining negative gate verdict with unchanged criteria. New-minus-old per-seed/fold metrics and paired CIs exported. Same beta/targets, no gate-feedback rerun, no training/new beta or2025 access. Original373,25 selected checkpoints and1769 protected entries preserved. See options_self_financing_20261008/REPORT.md.
 
+
+## Private self-financing end-to-end inference locked - 2026-10-08
+
+NEW_AND_JUSTIFIED integration replaces frozen policy traces with chronological re-query of all25 original checkpoints. Recompute private account fractions, expert/branch proposals, completed-history scores and both locked beta rules. All decisions precede next-close reads; PositiveEvidence15 fee preview uses exact self-financing sizing at decision-known prices (zero-move forecast). No expert retraining/new beta/grid.63 tests PASS,1865 protected files locked before outcomes. Five seeds/two already-seen2020 folds; original cost gate unchanged and evaluated against fresh incumbent. See options_sf_e2e_20261008/PROTOCOL.md.
+

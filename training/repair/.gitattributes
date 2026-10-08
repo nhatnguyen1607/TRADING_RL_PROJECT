@@ -12,3 +12,4 @@ options_evidence_finalize.py -text
 self_financing.py -text
 options_self_financing.py -text
 self_financing_verify.py -text
+options_sf_e2e.py -text

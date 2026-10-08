@@ -1,0 +1,18 @@
+{
+  "command": [
+    "python",
+    "-m",
+    "unittest",
+    "tests.repair.test_options_sf_e2e",
+    "tests.repair.test_self_financing",
+    "tests.repair.test_options_positive_evidence",
+    "tests.repair.test_options_evidence",
+    "tests.repair.test_options_v2",
+    "tests.repair.test_options_cap_study",
+    "tests.repair.test_options_cap_contract",
+    "tests.repair.test_options_assumed",
+    "tests.repair.test_protocol"
+  ],
+  "exit_code": 0,
+  "seconds": 41.42566969999996
+}
