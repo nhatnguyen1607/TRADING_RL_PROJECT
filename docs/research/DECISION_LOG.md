@@ -542,3 +542,8 @@ NEW_AND_JUSTIFIED delta to verified expert/ledger/score capabilities: non-neural
 ## Options v2 cost-preview study completed - 2026-10-07
 
 NO_CANDIDATE / INDEPENDENT_TEST_BLOCKED. Both H=5/20 fail the locked two-fold2020 development criteria; no parameter expansion or expert training.38 tests PASS;100 neural passes,40 gate passes,100 saved-action ledger replays verified.1290 protected files and original373 baseline hashes preserved. Existing expert checkpoint selection through2021 makes development retrospective, not OOF; options delivery/revision/license unresolved and no post2023 option extension.2025 CLOSED. See options_v2_20261007/REPORT.md and all retained negative results.
+
+## Options account-state and evidence-gate diagnostic lock - 2026-10-08
+
+EXISTS_AND_VERIFIED: frozen experts, bounded overlay and canonical ledger. NEW_AND_JUSTIFIED diagnostic delta: explicit account-input feedback versus private-book proposal replay, constant15/static comparators, drift and Sortino definitions. 43 tests PASS; 1452 protected hashes plus original373 match. Diagnostic bootstrap blocks10/20/40 fixed before outputs; candidate not yet specified or run. See options_evidence_20261008/DIAGNOSTIC_PROTOCOL.md. Independent test remains BLOCKED; no2025 access.
+

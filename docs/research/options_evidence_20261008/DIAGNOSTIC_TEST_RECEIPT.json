@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python",
+    "-m",
+    "unittest",
+    "tests.repair.test_options_evidence",
+    "tests.repair.test_options_v2",
+    "tests.repair.test_options_cap_study",
+    "tests.repair.test_options_cap_contract",
+    "tests.repair.test_options_assumed",
+    "tests.repair.test_protocol"
+  ],
+  "exit_code": 0,
+  "seconds": 118.47044710000046
+}
