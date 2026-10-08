@@ -618,3 +618,8 @@ Diagnostic180 logs and40 offline/private-online parity checks PASS. Old beta hit
 
 NO_CANDIDATE / INDEPENDENT_TEST_BLOCKED. Single registered PositiveEvidence15 improves equal-fold mean wealth by30.447183 USD and Sharpe by0.110467 versus Fixed, and passes both fold wealth/Sharpe/MDD guards, but mean cost53.565262 exceeds incumbent52.895581; retain negative eligibility and stop. No retraining, added grid or post2020 candidate evaluation.48 distinct tests PASS;180 diagnostic logs and50 candidate/comparator logs replayed, original373 and1452 protected hashes unchanged. Offline private-account proposals are not equivalent to ensemble account-input feedback; drifted-holdings costs and legacy Sortino limitations explicitly disclosed. Reports/CSV/commands in options_evidence_20261008; artifacts remain local,2025 CLOSED, no Word edit/push.
 
+
+## Self-financing accounting control locked - 2026-10-08
+
+NEW_AND_JUSTIFIED recursive cash/adjusted-price-unit ledger extends the prior local drift diagnostic. Freeze existing beta/post-smoothing target paths for five comparators, five seeds and two2020 folds; no policy re-query or training. Solve post-fee target/value fixed point and charge actual buy/sell notional against drifted holdings.57 tests PASS (9 new); source/config/protected1769 hashes locked before outcomes. Same candidate.select cost/wealth/Sharpe/MDD thresholds. Already-seen development,2025 CLOSED. See options_self_financing_20261008/PROTOCOL.md.
+

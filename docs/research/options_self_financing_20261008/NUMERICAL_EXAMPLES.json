@@ -1,0 +1,221 @@
+[
+  {
+    "previous_value": 100.0,
+    "pretrade_equity": 100.0,
+    "next_value": 99.930048965724,
+    "gross_return": 0.0,
+    "net_return": -0.0006995103427600569,
+    "cost_fraction": 0.0006995103427600681,
+    "cost_dollars": 0.06995103427600681,
+    "turnover": 0.6995103427600681,
+    "cash_before": 100.0,
+    "cash_after": 29.979014689717186,
+    "previous_weights": [
+      0.0
+    ],
+    "pretrade_holdings": [
+      0.0
+    ],
+    "pretrade_weights": [
+      0.0
+    ],
+    "target_weights": [
+      0.7
+    ],
+    "executed_weights": [
+      0.7000000000000001
+    ],
+    "units_before": [
+      0.0
+    ],
+    "units_after": [
+      6.9951034276006805
+    ],
+    "trade_dollars": [
+      69.95103427600681
+    ],
+    "posttrade_holdings": [
+      69.95103427600681
+    ],
+    "previous_prices": [
+      10.0
+    ],
+    "execution_prices": [
+      10.0
+    ],
+    "terminal_order_cancelled": false,
+    "cashflow_residual": 0.0,
+    "equity_residual": 0.0,
+    "example": "initial_buy",
+    "old_target_change_turnover": 0.7,
+    "old_target_change_fee": 0.06999999999999999,
+    "old_equity": 99.92999999999999
+  },
+  {
+    "previous_value": 100.0,
+    "pretrade_equity": 107.0,
+    "next_value": 106.99789852897028,
+    "gross_return": 0.07000000000000006,
+    "net_return": 0.06997898528970281,
+    "cost_fraction": 1.963991616561494e-05,
+    "cost_dollars": 0.0021014710297207985,
+    "turnover": 0.01963991616561494,
+    "cash_before": 30.0,
+    "cash_after": 32.09936955869108,
+    "previous_weights": [
+      0.7
+    ],
+    "pretrade_holdings": [
+      77.0
+    ],
+    "pretrade_weights": [
+      0.719626168224299
+    ],
+    "target_weights": [
+      0.7
+    ],
+    "executed_weights": [
+      0.7000000000000001
+    ],
+    "units_before": [
+      7.0
+    ],
+    "units_after": [
+      6.808957179116291
+    ],
+    "trade_dollars": [
+      -2.1014710297207984
+    ],
+    "posttrade_holdings": [
+      74.8985289702792
+    ],
+    "previous_prices": [
+      10.0
+    ],
+    "execution_prices": [
+      11.0
+    ],
+    "terminal_order_cancelled": false,
+    "cashflow_residual": 3.552713678800501e-15,
+    "equity_residual": 0.0,
+    "example": "unchanged_target_drift_sale",
+    "old_target_change_turnover": 0.0,
+    "old_target_change_fee": 0.0,
+    "old_equity": 107.0
+  },
+  {
+    "previous_value": 100.0,
+    "pretrade_equity": 102.0,
+    "next_value": 101.94541637508748,
+    "gross_return": 0.020000000000000018,
+    "net_return": 0.01945416375087472,
+    "cost_fraction": 0.0005351335775737867,
+    "cost_dollars": 0.054583624912526246,
+    "turnover": 0.5351335775737868,
+    "cash_before": 30.0,
+    "cash_after": 30.58362491252623,
+    "previous_weights": [
+      0.4,
+      0.3
+    ],
+    "pretrade_holdings": [
+      48.0,
+      24.0
+    ],
+    "pretrade_weights": [
+      0.47058823529411764,
+      0.23529411764705882
+    ],
+    "target_weights": [
+      0.2,
+      0.5
+    ],
+    "executed_weights": [
+      0.20000000000000004,
+      0.5000000000000001
+    ],
+    "units_before": [
+      4.0,
+      3.0
+    ],
+    "units_after": [
+      1.6990902729181248,
+      6.371588523442968
+    ],
+    "trade_dollars": [
+      -27.610916724982502,
+      26.972708187543745
+    ],
+    "posttrade_holdings": [
+      20.389083275017498,
+      50.972708187543745
+    ],
+    "previous_prices": [
+      10.0,
+      10.0
+    ],
+    "execution_prices": [
+      12.0,
+      8.0
+    ],
+    "terminal_order_cancelled": false,
+    "cashflow_residual": 0.0,
+    "equity_residual": 0.0,
+    "example": "mixed_buy_sell",
+    "old_target_change_turnover": 0.4,
+    "old_target_change_fee": 0.0408,
+    "old_equity": 101.95920000000001
+  },
+  {
+    "previous_value": 100.0,
+    "pretrade_equity": 107.0,
+    "next_value": 107.0,
+    "gross_return": 0.07000000000000006,
+    "net_return": 0.07000000000000006,
+    "cost_fraction": 0.0,
+    "cost_dollars": 0.0,
+    "turnover": 0.0,
+    "cash_before": 30.0,
+    "cash_after": 30.0,
+    "previous_weights": [
+      0.7
+    ],
+    "pretrade_holdings": [
+      77.0
+    ],
+    "pretrade_weights": [
+      0.719626168224299
+    ],
+    "target_weights": [
+      0.7
+    ],
+    "executed_weights": [
+      0.719626168224299
+    ],
+    "units_before": [
+      7.0
+    ],
+    "units_after": [
+      7.0
+    ],
+    "trade_dollars": [
+      0.0
+    ],
+    "posttrade_holdings": [
+      77.0
+    ],
+    "previous_prices": [
+      10.0
+    ],
+    "execution_prices": [
+      11.0
+    ],
+    "terminal_order_cancelled": true,
+    "cashflow_residual": 0.0,
+    "equity_residual": 0.0,
+    "example": "terminal_cancel",
+    "old_target_change_turnover": 0.0,
+    "old_target_change_fee": 0.0,
+    "old_equity": 107.0
+  }
+]

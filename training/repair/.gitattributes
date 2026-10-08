@@ -9,3 +9,5 @@ options_evidence_verify.py -text
 options_positive_evidence.py -text
 options_evidence_tables.py -text
 options_evidence_finalize.py -text
+self_financing.py -text
+options_self_financing.py -text

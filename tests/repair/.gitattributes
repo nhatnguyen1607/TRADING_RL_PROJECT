@@ -3,3 +3,4 @@ test_options_cap_contract.py -text
 test_options_v2.py -text
 test_options_evidence.py -text
 test_options_positive_evidence.py -text
+test_self_financing.py -text
