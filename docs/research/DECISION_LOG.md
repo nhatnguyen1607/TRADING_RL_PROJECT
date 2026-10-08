@@ -562,3 +562,8 @@ NO_CANDIDATE / INDEPENDENT_TEST_BLOCKED. Single registered PositiveEvidence15 im
 
 NEW_AND_JUSTIFIED recursive cash/adjusted-price-unit ledger extends the prior local drift diagnostic. Freeze existing beta/post-smoothing target paths for five comparators, five seeds and two2020 folds; no policy re-query or training. Solve post-fee target/value fixed point and charge actual buy/sell notional against drifted holdings.57 tests PASS (9 new); source/config/protected1769 hashes locked before outcomes. Same candidate.select cost/wealth/Sharpe/MDD thresholds. Already-seen development,2025 CLOSED. See options_self_financing_20261008/PROTOCOL.md.
 
+
+## Self-financing accounting control completed - 2026-10-08
+
+PASS_WITH_LIMITATIONS / NO_CANDIDATE / INDEPENDENT_TEST_BLOCKED. Exact post-fee target sizing from drifted cash/units replayed all50 frozen policy traces twice; independent saved-log identities PASS.57 tests PASS. PositiveEvidence15 mean cost55.695988 <=Fixed57.073116 but >MetaCap0.15 54.408565, retaining negative gate verdict with unchanged criteria. New-minus-old per-seed/fold metrics and paired CIs exported. Same beta/targets, no gate-feedback rerun, no training/new beta or2025 access. Original373,25 selected checkpoints and1769 protected entries preserved. See options_self_financing_20261008/REPORT.md.
+

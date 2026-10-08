@@ -1,0 +1,47 @@
+{
+  "legacy": {
+    "status": "NO_CANDIDATE",
+    "fold_checks": [
+      {
+        "fold": 0,
+        "wealth": true,
+        "sharpe": true,
+        "drawdown": true
+      },
+      {
+        "fold": 1,
+        "wealth": true,
+        "sharpe": true,
+        "drawdown": true
+      }
+    ],
+    "cost_checks": {
+      "Fixed50_50": true,
+      "MetaCap0.15": false
+    },
+    "independent_test": "BLOCKED"
+  },
+  "self_financing": {
+    "status": "NO_CANDIDATE",
+    "fold_checks": [
+      {
+        "fold": 0,
+        "wealth": true,
+        "sharpe": true,
+        "drawdown": true
+      },
+      {
+        "fold": 1,
+        "wealth": true,
+        "sharpe": true,
+        "drawdown": true
+      }
+    ],
+    "cost_checks": {
+      "Fixed50_50": true,
+      "MetaCap0.15": false
+    },
+    "independent_test": "BLOCKED"
+  },
+  "thresholds": "UNCHANGED; same reference models under each ledger; no numerical ceiling retuned"
+}

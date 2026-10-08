@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "seconds": 13.281425000001036,
+  "finished_at": "2026-10-08T08:28:33.417080+00:00",
+  "logs": 50,
+  "historical": {
+    "matched": 373,
+    "original_sha": "40da5866d145765e2d21c0c2dbfde036a1bc9fff"
+  },
+  "protected_files": 1769,
+  "sources_unchanged": true,
+  "lockbox_2025": "CLOSED"
+}

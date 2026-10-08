@@ -1,0 +1,12 @@
+{
+  "artifacts\\options_assumed_20261003\\strict_run\\APPLIED_CONFIG.json": "8c95c20a8e88f3b74ae59b1653406ea9bb57a553138bf739916a16fba72611ab",
+  "artifacts\\options_assumed_20261003\\strict_run\\CONFIG.json": "e957568f1b6f76229dd0afca9bb324388ef75c1b8052e636ce39034019f92ae1",
+  "artifacts\\options_assumed_20261003\\strict_run\\SCALER.json": "9ad3ea2c49e62d534f4647837b34235a778bafa11b5e8aa62b489322cf393432",
+  "artifacts\\options_assumed_20261003\\strict_run\\SPLIT.json": "f33719dda1d2d2a7b3113f534197fb1bbaf46f905369e43108fbe2fb69458057",
+  "artifacts\\options_assumed_20261003\\strict_run\\MANIFEST.json": "b6da1c3351ddbfd111deb408681df585f9aa9255d5af850aefb12b84473e49e1",
+  "artifacts\\options_assumed_20261003\\strict_run\\SOURCES.json": "dae9487fb59a1f91f670793579bca43b6c95a3a6652742171e975d8bf4b661e0",
+  "artifacts\\options_assumed_20261003\\strict_run\\TIMELINE.csv": "d719a33c53e144ae32e7df17c6630fa2b1b10e7e419a8948292d673d0a02df0e",
+  "artifacts\\options_assumed_20261003\\strict_run\\CALENDAR_AUDIT.json": "ee7ae8e970659804780e5b977482c928888c2a037a451259c69693046c4cab07",
+  "artifacts\\options_assumed_20261003\\strict_run\\panel.parquet": "b8b2465b63a030e758145003799eaba6ce0c9498c7db84330d5e6993b9a2a5f9",
+  "artifacts\\options_assumed_20261003\\strict_run\\quote_daily.parquet": "6526890f103c1d81d138a36aa14ebc8348f23fa432eb3080db652d0e4856e236"
+}
