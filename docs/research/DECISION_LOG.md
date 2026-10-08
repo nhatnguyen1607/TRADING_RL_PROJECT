@@ -572,3 +572,8 @@ PASS_WITH_LIMITATIONS / NO_CANDIDATE / INDEPENDENT_TEST_BLOCKED. Exact post-fee 
 
 NEW_AND_JUSTIFIED integration replaces frozen policy traces with chronological re-query of all25 original checkpoints. Recompute private account fractions, expert/branch proposals, completed-history scores and both locked beta rules. All decisions precede next-close reads; PositiveEvidence15 fee preview uses exact self-financing sizing at decision-known prices (zero-move forecast). No expert retraining/new beta/grid.63 tests PASS,1865 protected files locked before outcomes. Five seeds/two already-seen2020 folds; original cost gate unchanged and evaluated against fresh incumbent. See options_sf_e2e_20261008/PROTOCOL.md.
 
+
+## Private self-financing end-to-end inference completed - 2026-10-08
+
+NO_CANDIDATE / INDEPENDENT_TEST_BLOCKED; technical PASS_WITH_LIMITATIONS.25 frozen checkpoints re-queried over5 seeds/two2020 folds;20 full deterministic passes,100 saved expert/comparator logs independently verified.0/6325 expert action changes (seed44 0/1265); recomputed nonterminal beta differs341 Meta rows and483 Positive rows versus frozen-decision accounting control. Fresh Positive cost55.695893 <=Fixed57.073116 but >fresh Meta54.407186; unchanged gate fails, stop.63 tests PASS;373 historical,25 checkpoint and1865 protected hashes preserved. No retraining/new beta/grid/Word/push/2025. See options_sf_e2e_20261008/REPORT.md and daily/seed44 comparisons.
+

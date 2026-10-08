@@ -1,0 +1,8 @@
+{
+  "decisions": 6325,
+  "changed_actions": 0,
+  "bit_identical_float32_accounts": 6057,
+  "maximum_float32_account_gap": 5.960464477539063e-08,
+  "seed44_decisions": 1265,
+  "seed44_action_changes": 0
+}
