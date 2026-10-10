@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "clock_rows": 1952,
+  "train_rows": 1198,
+  "validation_rows": 395,
+  "test_rows": 360,
+  "train_only_refit_identical_parameters_new_lineage": true,
+  "panel_sha256": "b8b2465b63a030e758145003799eaba6ce0c9498c7db84330d5e6993b9a2a5f9",
+  "scaler_sha256": "8c4c66dccadf5dba302feeccf216cfecebd7563c16f8f761098b14c8ad60d683",
+  "delivery_revision": "UNKNOWN",
+  "max_date": "2022-12-29 00:00:00"
+}

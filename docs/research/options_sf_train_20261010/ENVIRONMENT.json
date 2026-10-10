@@ -1,0 +1,13 @@
+{
+  "python": "3.13.5",
+  "torch": "2.9.1+cpu",
+  "numpy": "2.1.3",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "device": "cpu",
+  "cuda_available": false,
+  "threads_per_fit": 1,
+  "workers": 3,
+  "platform": "Windows-11-10.0.22631-SP0",
+  "launch_sha": "a1f80d761845fb742c135fd0b52d17bbd76bae67"
+}
