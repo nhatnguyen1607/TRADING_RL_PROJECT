@@ -3,7 +3,8 @@ import argparse,json,time
 from pathlib import Path
 import numpy as np
 import pandas as pd
-from training.repair.options_sf_train import ROOT,load,o,e2e,write,csv,sha256,verify_hashes
+import torch
+from training.repair.options_sf_train import ROOT,load,o,e2e,environment,write,csv,sha256,verify_hashes
 from training.repair.options_sf_e2e_verify import load as read_log
 from training.v1.statistics import METRICS
 
@@ -12,9 +13,20 @@ def verify(root):
     registry=json.loads((root/'REGISTRY_LOCK.json').read_text());opening=json.loads((out/'OPEN.json').read_text())
     assert opening['registry_hash']==sha256(root/'REGISTRY_LOCK.json')
     assert pd.Timestamp(opening['opened_at'])>=pd.Timestamp(registry['locked_at'])>pd.Timestamp(lock['locked_at'])
+    torch.set_num_threads(1);validation_checks=[]
     for fit in registry['fits']:
         complete=json.loads((Path(fit['checkpoint']).parent/'COMPLETE.json').read_text())
         assert pd.Timestamp(complete['finished_at'])<=pd.Timestamp(registry['locked_at'])
+        assert sha256(fit['checkpoint'])==fit['checkpoint_hash']
+        state=torch.load(fit['checkpoint'],map_location='cpu',weights_only=False)
+        assert (state['model'],state['seed'],state['epoch'],state['pilot'])==(fit['model'],fit['seed'],fit['best_epoch'],False)
+        env=environment(panel,split['validation_start'],split['validation_end'],fit['seed'],'validation_replay',fit['model'])
+        agent=o.core.make_agent(env,o.ALGORITHMS[fit['model']]);o.core.restore(agent,state['state'])
+        replay=o.core.evaluate(env,agent,o.ALGORITHMS[fit['model']]);actual=o.ledger_metrics(replay)
+        expected=complete['history'][fit['best_epoch']-1]['validation']
+        for metric in METRICS:np.testing.assert_allclose(actual[metric],expected[metric],atol=1e-9,rtol=1e-12)
+        validation_checks.append(dict(model=fit['model'],seed=fit['seed'],best_epoch=fit['best_epoch'],sessions=len(replay),
+            maximum_metric_difference=max(abs(actual[k]-expected[k]) for k in METRICS),status='PASS'))
     manifest=pd.read_csv(out/'LOG_MANIFEST.csv');results=pd.read_csv(out/'PER_SEED.csv');checks=[]
     for r in manifest.itertuples():
         assert sha256(r.path)==r.sha256;log=read_log(r.path)
@@ -67,6 +79,7 @@ def verify(root):
     assert json.loads((out/'COST_GATE.json').read_text())==e2e.candidate.select(results.loc[results.group=='development'])
     verify_hashes(lock['protected']);verify_hashes(lock['source']);verify_hashes(lock['inputs'])
     csv(root/'SAVED_LOG_CHECKS.csv',pd.DataFrame(checks))
+    csv(root/'VALIDATION_REPLAY_CHECKS.csv',pd.DataFrame(validation_checks))
     write(root/'SAVED_VERIFICATION.json',dict(status='PASS',logs=len(checks),seconds=time.perf_counter()-started,
         historical=o.core.preserve(),protected=len(lock['protected']),at=o.now()))
 
