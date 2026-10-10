@@ -1,0 +1,8 @@
+{
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "logical_cpus": 20,
+  "ram_bytes": 16869548032,
+  "device": "CPU",
+  "threads_per_fit": 1,
+  "max_concurrent_fits": 3
+}
