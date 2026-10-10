@@ -13,7 +13,7 @@ def verify(root):
     registry=json.loads((root/'REGISTRY_LOCK.json').read_text());opening=json.loads((out/'OPEN.json').read_text())
     assert opening['registry_hash']==sha256(root/'REGISTRY_LOCK.json')
     assert pd.Timestamp(opening['opened_at'])>=pd.Timestamp(registry['locked_at'])>pd.Timestamp(lock['locked_at'])
-    torch.set_num_threads(1);validation_checks=[]
+    torch.set_num_threads(1);validation_checks=[];resume_checks=[]
     for fit in registry['fits']:
         complete=json.loads((Path(fit['checkpoint']).parent/'COMPLETE.json').read_text())
         assert pd.Timestamp(complete['finished_at'])<=pd.Timestamp(registry['locked_at'])
@@ -27,6 +27,35 @@ def verify(root):
         for metric in METRICS:np.testing.assert_allclose(actual[metric],expected[metric],atol=1e-9,rtol=1e-12)
         validation_checks.append(dict(model=fit['model'],seed=fit['seed'],best_epoch=fit['best_epoch'],sessions=len(replay),
             maximum_metric_difference=max(abs(actual[k]-expected[k]) for k in METRICS),status='PASS'))
+        def expected_updates(epoch):
+            return {'DQN':1168*epoch//4-15,'OptionsDQN':1168*epoch//4-15,
+                    'AC':293*epoch,'SAC':1168*epoch-127,'OptionsPPO':40*epoch}[fit['model']]
+        for checkpoint,epoch in [(state['state'],fit['best_epoch'])]:
+            for name,value in checkpoint.items():
+                if isinstance(value,dict) and 'param_groups' in value:
+                    steps=[int(x['step']) for x in value['state'].values() if 'step' in x]
+                    assert steps and set(steps)=={expected_updates(epoch)},(fit['model'],name,steps,epoch)
+        resume=torch.load(Path(fit['checkpoint']).parent/'RESUME.pt',map_location='cpu',weights_only=False)
+        for name,value in resume['agent'].items():
+            if isinstance(value,dict) and 'param_groups' in value:
+                steps=[int(x['step']) for x in value['state'].values() if 'step' in x]
+                assert steps and set(steps)=={expected_updates(20)}
+        memory=resume['attributes'].get('memory',[]);sampled=0
+        if fit['model'] in ['DQN','OptionsDQN','SAC']:
+            expected_length=min(23360,50000 if fit['model']=='SAC' else 20000)
+            assert len(memory)==expected_length
+            features=cfg['core_features']+(o.OPTIONS if fit['model'].startswith('Options') else [])
+            market=panel.loc[:split['train_end'],features].to_numpy(dtype=np.float32)
+            for j in [0,len(memory)//2,len(memory)-1]:
+                a,action,reward,b,done=memory[j];k=(23360-len(memory)+j)%1168
+                np.testing.assert_array_equal(a[:,:-4],market[k:k+30]);np.testing.assert_array_equal(b[:,:-4],market[k+1:k+31])
+                assert 0<=action<8 and np.isfinite(reward) and bool(done)==(k==1167);sampled+=1
+        if fit['model'] in ['DQN','OptionsDQN']:
+            assert resume['attributes']['learn_step']==23360
+            np.testing.assert_allclose(resume['attributes']['epsilon'],.985**20,rtol=1e-14)
+        resume_checks.append(dict(model=fit['model'],seed=fit['seed'],selected_optimizer_updates=expected_updates(fit['best_epoch']),
+            final_optimizer_updates=expected_updates(20),replay_transitions=len(memory),sampled_market_windows_checked=sampled,status='PASS'))
+        del resume
     manifest=pd.read_csv(out/'LOG_MANIFEST.csv');results=pd.read_csv(out/'PER_SEED.csv');checks=[]
     for r in manifest.itertuples():
         assert sha256(r.path)==r.sha256;log=read_log(r.path)
@@ -80,6 +109,7 @@ def verify(root):
     verify_hashes(lock['protected']);verify_hashes(lock['source']);verify_hashes(lock['inputs'])
     csv(root/'SAVED_LOG_CHECKS.csv',pd.DataFrame(checks))
     csv(root/'VALIDATION_REPLAY_CHECKS.csv',pd.DataFrame(validation_checks))
+    csv(root/'RESUME_STATE_CHECKS.csv',pd.DataFrame(resume_checks))
     write(root/'SAVED_VERIFICATION.json',dict(status='PASS',logs=len(checks),seconds=time.perf_counter()-started,
         historical=o.core.preserve(),protected=len(lock['protected']),at=o.now()))
 
