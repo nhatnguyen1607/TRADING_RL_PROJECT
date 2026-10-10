@@ -1,0 +1,4 @@
+training/repair/sf_training_env.py -text
+training/repair/options_sf_train.py -text
+training/repair/options_sf_train_evaluate.py -text
+tests/repair/test_sf_training.py -text

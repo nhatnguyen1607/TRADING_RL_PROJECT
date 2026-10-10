@@ -1,0 +1,9 @@
+{
+  "tests": 66,
+  "result": "PASS",
+  "seconds": 35.541,
+  "post_account_rounding_narrow_tests": 3,
+  "post_account_rounding_seconds": 5.461,
+  "command": "python -m unittest tests.repair.test_sf_training tests.repair.test_options_sf_e2e tests.repair.test_self_financing tests.repair.test_options_positive_evidence tests.repair.test_options_evidence tests.repair.test_options_v2 tests.repair.test_options_cap_study tests.repair.test_options_cap_contract tests.repair.test_options_assumed tests.repair.test_protocol",
+  "at": "2026-10-10T12:57:50.173169+00:00"
+}

@@ -638,3 +638,7 @@ NEW_AND_JUSTIFIED integration replaces frozen policy traces with chronological r
 
 NO_CANDIDATE / INDEPENDENT_TEST_BLOCKED; technical PASS_WITH_LIMITATIONS.25 frozen checkpoints re-queried over5 seeds/two2020 folds;20 full deterministic passes,100 saved expert/comparator logs independently verified.0/6325 expert action changes (seed44 0/1265); recomputed nonterminal beta differs341 Meta rows and483 Positive rows versus frozen-decision accounting control. Fresh Positive cost55.695893 <=Fixed57.073116 but >fresh Meta54.407186; unchanged gate fails, stop.63 tests PASS;373 historical,25 checkpoint and1865 protected hashes preserved. No retraining/new beta/grid/Word/push/2025. See options_sf_e2e_20261008/REPORT.md and daily/seed44 comparisons.
 
+
+## Fresh self-financing training preregistered - 2026-10-10
+
+EXISTS_BUT_PARTIAL integration: retain agents, features, splits, 20 epochs/teacher0 and original beta/cost gate; replace training/validation ledger consistently with existing self-financing inference. Part A quantified full-precision small beta/cost changes, no old-decision input found.66 tests PASS plus3 final narrow tests. Lock snapshot before separate pilot, then25 fresh fits; 2020 and2021-2022 development/exploratory only. See options_sf_train_20261010/PREREGISTRATION.md. No2025/Word/push.
