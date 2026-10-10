@@ -1,0 +1,6 @@
+model,n,max_abs_beta,median_abs_beta,beta_gt_1e6,beta_gt_1e3
+Constant15,1255,0.0,0.0,0,0
+Fixed50_50,1255,0.0,0.0,0,0
+MetaCap0.15,1255,0.00218642361445498,0.0,298,21
+OptionsEnsemble,1255,0.0,0.0,0,0
+PositiveEvidence15,1255,0.0014522813074666577,0.0,381,13

@@ -1,0 +1,29 @@
+{
+  "fits": [
+    {
+      "model": "DQN",
+      "seconds": 6.625625700000455
+    },
+    {
+      "model": "AC",
+      "seconds": 5.494282800000292
+    },
+    {
+      "model": "SAC",
+      "seconds": 74.8006179999993
+    },
+    {
+      "model": "OptionsDQN",
+      "seconds": 5.490879400000267
+    },
+    {
+      "model": "OptionsPPO",
+      "seconds": 3.7998261999991882
+    }
+  ],
+  "seconds": 128.45455870000023,
+  "estimated_serial_25_fit_seconds": 9621.12320999995,
+  "scope": "5 algorithms x 1 epoch plus validation, seed11; NOT production fits",
+  "git_sha": "17c69b87c514ca5cbc720a194f68fb42df5b6007",
+  "python": "3.13.5"
+}
