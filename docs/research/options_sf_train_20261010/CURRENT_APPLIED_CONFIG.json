@@ -1,0 +1,644 @@
+{
+  "environment_class": "training.repair.sf_training_env.SelfFinancingEnv",
+  "config_lock_sha256": "dc51b8787459ebfe434a9ac1e8ecf37468c98f77586cbb16d2a310e1abcfe56e",
+  "reference_file": "APPLIED_CONFIG.json is the unchanged ORIGINAL architecture reference, NOT the current environment/git receipt",
+  "account_order": [
+    "cash",
+    "SPY",
+    "SH",
+    "TLT"
+  ],
+  "ledger": "training.repair.self_financing.transition",
+  "models": {
+    "DQN": {
+      "algorithm": "DQN",
+      "state_shape": [
+        30,
+        52
+      ],
+      "feature_order": [
+        "SPY_Return",
+        "SPY_Dist_SMA20",
+        "SPY_Dist_SMA50",
+        "SPY_Open_rel",
+        "SPY_High_rel",
+        "SPY_Low_rel",
+        "SPY_Vol_rel",
+        "SPY_RSI",
+        "SPY_MACD",
+        "SPY_Momentum_10",
+        "SPY_Momentum_20",
+        "SPY_Momentum_60",
+        "SPY_Volatility_20",
+        "SPY_SMA20_Slope",
+        "SPY_SMA50_Slope",
+        "SPY_Trend_Regime",
+        "SH_Return",
+        "SH_Dist_SMA20",
+        "SH_Dist_SMA50",
+        "SH_Open_rel",
+        "SH_High_rel",
+        "SH_Low_rel",
+        "SH_Vol_rel",
+        "SH_RSI",
+        "SH_MACD",
+        "SH_Momentum_10",
+        "SH_Momentum_20",
+        "SH_Momentum_60",
+        "SH_Volatility_20",
+        "SH_SMA20_Slope",
+        "SH_SMA50_Slope",
+        "SH_Trend_Regime",
+        "TLT_Return",
+        "TLT_Dist_SMA20",
+        "TLT_Dist_SMA50",
+        "TLT_Open_rel",
+        "TLT_High_rel",
+        "TLT_Low_rel",
+        "TLT_Vol_rel",
+        "TLT_RSI",
+        "TLT_MACD",
+        "TLT_Momentum_10",
+        "TLT_Momentum_20",
+        "TLT_Momentum_60",
+        "TLT_Volatility_20",
+        "TLT_SMA20_Slope",
+        "TLT_SMA50_Slope",
+        "TLT_Trend_Regime"
+      ],
+      "templates": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.699999988079071,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.699999988079071,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.699999988079071
+        ],
+        [
+          0.44999998807907104,
+          0.0,
+          0.25
+        ],
+        [
+          0.20000000298023224,
+          0.25,
+          0.25
+        ],
+        [
+          0.0,
+          0.4000000059604645,
+          0.30000001192092896
+        ],
+        [
+          0.30000001192092896,
+          0.20000000298023224,
+          0.20000000298023224
+        ]
+      ],
+      "modules": {
+        "policy_net": "DQN(\n  (input_norm): LayerNorm((52,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(52, 64, batch_first=True)\n  (feature_layer): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (value_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n  (advantage_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n)",
+        "target_net": "DQN(\n  (input_norm): LayerNorm((52,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(52, 64, batch_first=True)\n  (feature_layer): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (value_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n  (advantage_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n)",
+        "loss_fn": "SmoothL1Loss()"
+      },
+      "optimizers": {
+        "optimizer": {
+          "lr": 0.0003,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0001,
+          "amsgrad": false,
+          "maximize": false,
+          "foreach": null,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "decoupled_weight_decay": true
+        }
+      }
+    },
+    "AC": {
+      "algorithm": "AC_TD",
+      "state_shape": [
+        30,
+        52
+      ],
+      "feature_order": [
+        "SPY_Return",
+        "SPY_Dist_SMA20",
+        "SPY_Dist_SMA50",
+        "SPY_Open_rel",
+        "SPY_High_rel",
+        "SPY_Low_rel",
+        "SPY_Vol_rel",
+        "SPY_RSI",
+        "SPY_MACD",
+        "SPY_Momentum_10",
+        "SPY_Momentum_20",
+        "SPY_Momentum_60",
+        "SPY_Volatility_20",
+        "SPY_SMA20_Slope",
+        "SPY_SMA50_Slope",
+        "SPY_Trend_Regime",
+        "SH_Return",
+        "SH_Dist_SMA20",
+        "SH_Dist_SMA50",
+        "SH_Open_rel",
+        "SH_High_rel",
+        "SH_Low_rel",
+        "SH_Vol_rel",
+        "SH_RSI",
+        "SH_MACD",
+        "SH_Momentum_10",
+        "SH_Momentum_20",
+        "SH_Momentum_60",
+        "SH_Volatility_20",
+        "SH_SMA20_Slope",
+        "SH_SMA50_Slope",
+        "SH_Trend_Regime",
+        "TLT_Return",
+        "TLT_Dist_SMA20",
+        "TLT_Dist_SMA50",
+        "TLT_Open_rel",
+        "TLT_High_rel",
+        "TLT_Low_rel",
+        "TLT_Vol_rel",
+        "TLT_RSI",
+        "TLT_MACD",
+        "TLT_Momentum_10",
+        "TLT_Momentum_20",
+        "TLT_Momentum_60",
+        "TLT_Volatility_20",
+        "TLT_SMA20_Slope",
+        "TLT_SMA50_Slope",
+        "TLT_Trend_Regime"
+      ],
+      "templates": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.699999988079071,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.699999988079071,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.699999988079071
+        ],
+        [
+          0.44999998807907104,
+          0.0,
+          0.25
+        ],
+        [
+          0.20000000298023224,
+          0.25,
+          0.25
+        ],
+        [
+          0.0,
+          0.4000000059604645,
+          0.30000001192092896
+        ],
+        [
+          0.30000001192092896,
+          0.20000000298023224,
+          0.20000000298023224
+        ]
+      ],
+      "modules": {
+        "model": "ActorCritic(\n  (input_norm): LayerNorm((52,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(52, 64, batch_first=True)\n  (shared_layers): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (actor_mean): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n  (critic): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n)"
+      },
+      "optimizers": {
+        "optimizer": {
+          "lr": 0.0003,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0001,
+          "amsgrad": false,
+          "maximize": false,
+          "foreach": null,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "decoupled_weight_decay": true
+        }
+      }
+    },
+    "SAC": {
+      "algorithm": "SAC",
+      "state_shape": [
+        30,
+        52
+      ],
+      "feature_order": [
+        "SPY_Return",
+        "SPY_Dist_SMA20",
+        "SPY_Dist_SMA50",
+        "SPY_Open_rel",
+        "SPY_High_rel",
+        "SPY_Low_rel",
+        "SPY_Vol_rel",
+        "SPY_RSI",
+        "SPY_MACD",
+        "SPY_Momentum_10",
+        "SPY_Momentum_20",
+        "SPY_Momentum_60",
+        "SPY_Volatility_20",
+        "SPY_SMA20_Slope",
+        "SPY_SMA50_Slope",
+        "SPY_Trend_Regime",
+        "SH_Return",
+        "SH_Dist_SMA20",
+        "SH_Dist_SMA50",
+        "SH_Open_rel",
+        "SH_High_rel",
+        "SH_Low_rel",
+        "SH_Vol_rel",
+        "SH_RSI",
+        "SH_MACD",
+        "SH_Momentum_10",
+        "SH_Momentum_20",
+        "SH_Momentum_60",
+        "SH_Volatility_20",
+        "SH_SMA20_Slope",
+        "SH_SMA50_Slope",
+        "SH_Trend_Regime",
+        "TLT_Return",
+        "TLT_Dist_SMA20",
+        "TLT_Dist_SMA50",
+        "TLT_Open_rel",
+        "TLT_High_rel",
+        "TLT_Low_rel",
+        "TLT_Vol_rel",
+        "TLT_RSI",
+        "TLT_MACD",
+        "TLT_Momentum_10",
+        "TLT_Momentum_20",
+        "TLT_Momentum_60",
+        "TLT_Volatility_20",
+        "TLT_SMA20_Slope",
+        "TLT_SMA50_Slope",
+        "TLT_Trend_Regime"
+      ],
+      "templates": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.699999988079071,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.699999988079071,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.699999988079071
+        ],
+        [
+          0.44999998807907104,
+          0.0,
+          0.25
+        ],
+        [
+          0.20000000298023224,
+          0.25,
+          0.25
+        ],
+        [
+          0.0,
+          0.4000000059604645,
+          0.30000001192092896
+        ],
+        [
+          0.30000001192092896,
+          0.20000000298023224,
+          0.20000000298023224
+        ]
+      ],
+      "modules": {
+        "actor": "ActorCritic(\n  (input_norm): LayerNorm((52,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(52, 64, batch_first=True)\n  (shared_layers): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (actor_mean): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n  (critic): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n)",
+        "q1": "DQN(\n  (input_norm): LayerNorm((52,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(52, 64, batch_first=True)\n  (feature_layer): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (value_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n  (advantage_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n)",
+        "q2": "DQN(\n  (input_norm): LayerNorm((52,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(52, 64, batch_first=True)\n  (feature_layer): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (value_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n  (advantage_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n)",
+        "target_q1": "DQN(\n  (input_norm): LayerNorm((52,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(52, 64, batch_first=True)\n  (feature_layer): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (value_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n  (advantage_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n)",
+        "target_q2": "DQN(\n  (input_norm): LayerNorm((52,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(52, 64, batch_first=True)\n  (feature_layer): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (value_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n  (advantage_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n)"
+      },
+      "optimizers": {
+        "actor_optimizer": {
+          "lr": 0.0003,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0001,
+          "amsgrad": false,
+          "maximize": false,
+          "foreach": null,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "decoupled_weight_decay": true
+        },
+        "q_optimizer": {
+          "lr": 0.0003,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0001,
+          "amsgrad": false,
+          "maximize": false,
+          "foreach": null,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "decoupled_weight_decay": true
+        }
+      }
+    },
+    "OptionsDQN": {
+      "algorithm": "DQN",
+      "state_shape": [
+        30,
+        55
+      ],
+      "feature_order": [
+        "SPY_Return",
+        "SPY_Dist_SMA20",
+        "SPY_Dist_SMA50",
+        "SPY_Open_rel",
+        "SPY_High_rel",
+        "SPY_Low_rel",
+        "SPY_Vol_rel",
+        "SPY_RSI",
+        "SPY_MACD",
+        "SPY_Momentum_10",
+        "SPY_Momentum_20",
+        "SPY_Momentum_60",
+        "SPY_Volatility_20",
+        "SPY_SMA20_Slope",
+        "SPY_SMA50_Slope",
+        "SPY_Trend_Regime",
+        "SH_Return",
+        "SH_Dist_SMA20",
+        "SH_Dist_SMA50",
+        "SH_Open_rel",
+        "SH_High_rel",
+        "SH_Low_rel",
+        "SH_Vol_rel",
+        "SH_RSI",
+        "SH_MACD",
+        "SH_Momentum_10",
+        "SH_Momentum_20",
+        "SH_Momentum_60",
+        "SH_Volatility_20",
+        "SH_SMA20_Slope",
+        "SH_SMA50_Slope",
+        "SH_Trend_Regime",
+        "TLT_Return",
+        "TLT_Dist_SMA20",
+        "TLT_Dist_SMA50",
+        "TLT_Open_rel",
+        "TLT_High_rel",
+        "TLT_Low_rel",
+        "TLT_Vol_rel",
+        "TLT_RSI",
+        "TLT_MACD",
+        "TLT_Momentum_10",
+        "TLT_Momentum_20",
+        "TLT_Momentum_60",
+        "TLT_Volatility_20",
+        "TLT_SMA20_Slope",
+        "TLT_SMA50_Slope",
+        "TLT_Trend_Regime",
+        "Options_SPY_PutCallRatio_Z20",
+        "Options_SPY_ATM_PutCallRatio_Z20",
+        "Options_SPY_IVSkew_Z20"
+      ],
+      "templates": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.699999988079071,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.699999988079071,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.699999988079071
+        ],
+        [
+          0.44999998807907104,
+          0.0,
+          0.25
+        ],
+        [
+          0.20000000298023224,
+          0.25,
+          0.25
+        ],
+        [
+          0.0,
+          0.4000000059604645,
+          0.30000001192092896
+        ],
+        [
+          0.30000001192092896,
+          0.20000000298023224,
+          0.20000000298023224
+        ]
+      ],
+      "modules": {
+        "policy_net": "DQN(\n  (input_norm): LayerNorm((55,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(55, 64, batch_first=True)\n  (feature_layer): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (value_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n  (advantage_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n)",
+        "target_net": "DQN(\n  (input_norm): LayerNorm((55,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(55, 64, batch_first=True)\n  (feature_layer): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (value_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n  (advantage_stream): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n)",
+        "loss_fn": "SmoothL1Loss()"
+      },
+      "optimizers": {
+        "optimizer": {
+          "lr": 0.0003,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0001,
+          "amsgrad": false,
+          "maximize": false,
+          "foreach": null,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "decoupled_weight_decay": true
+        }
+      }
+    },
+    "OptionsPPO": {
+      "algorithm": "AC_PPO",
+      "state_shape": [
+        30,
+        55
+      ],
+      "feature_order": [
+        "SPY_Return",
+        "SPY_Dist_SMA20",
+        "SPY_Dist_SMA50",
+        "SPY_Open_rel",
+        "SPY_High_rel",
+        "SPY_Low_rel",
+        "SPY_Vol_rel",
+        "SPY_RSI",
+        "SPY_MACD",
+        "SPY_Momentum_10",
+        "SPY_Momentum_20",
+        "SPY_Momentum_60",
+        "SPY_Volatility_20",
+        "SPY_SMA20_Slope",
+        "SPY_SMA50_Slope",
+        "SPY_Trend_Regime",
+        "SH_Return",
+        "SH_Dist_SMA20",
+        "SH_Dist_SMA50",
+        "SH_Open_rel",
+        "SH_High_rel",
+        "SH_Low_rel",
+        "SH_Vol_rel",
+        "SH_RSI",
+        "SH_MACD",
+        "SH_Momentum_10",
+        "SH_Momentum_20",
+        "SH_Momentum_60",
+        "SH_Volatility_20",
+        "SH_SMA20_Slope",
+        "SH_SMA50_Slope",
+        "SH_Trend_Regime",
+        "TLT_Return",
+        "TLT_Dist_SMA20",
+        "TLT_Dist_SMA50",
+        "TLT_Open_rel",
+        "TLT_High_rel",
+        "TLT_Low_rel",
+        "TLT_Vol_rel",
+        "TLT_RSI",
+        "TLT_MACD",
+        "TLT_Momentum_10",
+        "TLT_Momentum_20",
+        "TLT_Momentum_60",
+        "TLT_Volatility_20",
+        "TLT_SMA20_Slope",
+        "TLT_SMA50_Slope",
+        "TLT_Trend_Regime",
+        "Options_SPY_PutCallRatio_Z20",
+        "Options_SPY_ATM_PutCallRatio_Z20",
+        "Options_SPY_IVSkew_Z20"
+      ],
+      "templates": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.699999988079071,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.699999988079071,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.699999988079071
+        ],
+        [
+          0.44999998807907104,
+          0.0,
+          0.25
+        ],
+        [
+          0.20000000298023224,
+          0.25,
+          0.25
+        ],
+        [
+          0.0,
+          0.4000000059604645,
+          0.30000001192092896
+        ],
+        [
+          0.30000001192092896,
+          0.20000000298023224,
+          0.20000000298023224
+        ]
+      ],
+      "modules": {
+        "model": "ActorCritic(\n  (input_norm): LayerNorm((55,), eps=1e-05, elementwise_affine=True)\n  (encoder): GRU(55, 64, batch_first=True)\n  (shared_layers): Sequential(\n    (0): LayerNorm((64,), eps=1e-05, elementwise_affine=True)\n    (1): Linear(in_features=64, out_features=64, bias=True)\n    (2): ReLU()\n  )\n  (actor_mean): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=8, bias=True)\n  )\n  (critic): Sequential(\n    (0): Linear(in_features=64, out_features=64, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=64, out_features=1, bias=True)\n  )\n)"
+      },
+      "optimizers": {
+        "optimizer": {
+          "lr": 0.0003,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0001,
+          "amsgrad": false,
+          "maximize": false,
+          "foreach": null,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "decoupled_weight_decay": true
+        }
+      }
+    }
+  }
+}

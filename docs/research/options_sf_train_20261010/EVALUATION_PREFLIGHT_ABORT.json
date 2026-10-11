@@ -1,0 +1,10 @@
+{
+  "at": "2026-10-11T04:34:33.423724+00:00",
+  "stage": "BEFORE_EVALUATION_OPEN",
+  "status": "PREFLIGHT_ABORT_NO_RESULTS",
+  "reason": "Presentation metadata exporter used tolist on a list; corrected exporter only. Uncommitted report change then correctly rejected by clean_sha before OPEN.",
+  "registry_hash": "093dd337c3f2cd485f9845b4341d269d293777ebd5c61fd335e08504a0aca76e",
+  "training_changed": false,
+  "policy_changed": false,
+  "checkpoint_selection_changed": false
+}
