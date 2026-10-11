@@ -48,11 +48,13 @@ def main():
     assert dispatch and all(r['exit_code']==0 for r in dispatch[-1]['results'])
     runtime=dict(pilot=json.loads((ROOT/'PILOT_RECEIPT.json').read_text()),
         dispatch_wall_seconds=sum(r['seconds'] for r in dispatch),sum_fit_wall_seconds=complete['training_seconds'],
-        evaluation_seconds=complete['evaluation_seconds'],saved_verification_seconds=verified['seconds'])
+        evaluation_seconds=complete['evaluation_seconds'],saved_verification_seconds=verified['seconds'],
+        interrupted_dispatch_wall_seconds=None,total_dispatch_wall_seconds=None,
+        scope='Completed resumed dispatcher only; original dispatcher was interrupted without completion receipt. Fit seconds preserve completed epoch work, excluding any abandoned partial epoch and startup hash checks.')
     write_once(DOC/'RUNTIME.json',json.dumps(runtime,indent=2))
     costs=per[per.group=='development'].groupby('model').transaction_cost.mean()
     paired_mean=paired.groupby(['group','model','comparator'])[METRICS].mean().reset_index()
-    text=f'''# Fresh self-financing training and evaluation — 2026-10-10
+    text=f'''# Fresh self-financing training and evaluation — started2026-10-10, resumed2026-10-11
 
 **{gate['status']} / INDEPENDENT_TEST_BLOCKED. Technical PASS_WITH_LIMITATIONS.** All25 NEW expert fits completed20 epochs each (500 epochs,584000 training transitions), selected solely by validation. All eight requested comparator rows ran with matching seeds, dates, self-financing books and fees. No beta grid, historical checkpoint substitution, Word/Table2 edit, push or2025 evaluation.
 
@@ -86,7 +88,7 @@ Common360 sessions2021-07-28–2022-12-29. This separately preregistered descrip
 
 ## Unchanged cost gate and paired comparisons
 
-The exact original candidate.select function uses the two2020 folds: each fold seed-mean candidate wealth>Fixed, Sharpe>=Fixed and signed MDD>=Fixed; equal-fold/seed mean dollars<=Fixed AND<=MetaCap0.15, tolerance1e-12. No old USD ceiling is used. Fresh costs: Positive {costs['PositiveEvidence15']:.17g}, Fixed {costs['Fixed50_50']:.17g}, Meta {costs['MetaCap0.15']:.17g}, Constant15 {costs['Constant15']:.17g}. Gate receipt:
+The exact original candidate.select function tests PositiveEvidence15 on the two2020 folds: each fold seed-mean candidate wealth>Fixed, Sharpe>=Fixed and signed MDD>=Fixed; equal-fold/seed mean dollars<=Fixed AND<=MetaCap0.15, tolerance1e-12. MetaCap0.15 remains the incumbent, not a substitute candidate promoted after viewing results. No old USD ceiling is used. Fresh costs: Positive {costs['PositiveEvidence15']:.17g}, Fixed {costs['Fixed50_50']:.17g}, Meta {costs['MetaCap0.15']:.17g}, Constant15 {costs['Constant15']:.17g}. Gate receipt:
 
 ```json
 {json.dumps(gate,indent=2)}
@@ -104,7 +106,7 @@ PAIRED_CI.csv supplies95% shared-day paired moving-block intervals, block length
 
 Original373-file preservation receipt: {json.dumps(complete['historical'])}. All25 old checkpoints and {complete['protected']} protected paths match their original hashes, including CORE48 and prior experiments. New artifacts live only under artifacts/options_sf_train_20261010 and this report namespace.
 
-Pilot: five algorithms x one epoch plus validation, seed11, never production checkpoints. Pilot first-epoch serial estimate2.6725 hours for25 fits was approximate (buffer growth/concurrency overhead excluded). Actual parallel dispatch wall time {runtime['dispatch_wall_seconds']:.3f}s; summed per-fit wall times {complete['training_seconds']:.3f}s overlap and must not be read as wall time. Evaluation {complete['evaluation_seconds']:.3f}s; saved verification {verified['seconds']:.3f}s. Exact pilot details and environment are in RUNTIME.json, PILOT_RECEIPT.json and ENVIRONMENT.json. CPU, one Torch thread/fit, at most three concurrent fits.
+Pilot: five algorithms x one epoch plus validation, seed11, never production checkpoints. Pilot first-epoch serial estimate2.6725 hours for25 fits was approximate (buffer growth/concurrency overhead excluded). The original dispatcher was interrupted without a completion receipt; its exact wall duration and total all-attempt dispatch duration are UNKNOWN. On2026-10-11,23 complete fits were retained; SAC44 resumed after epoch17 and SAC55 after epoch11. Completed RESUMED dispatcher wall time {runtime['dispatch_wall_seconds']:.3f}s; summed per-fit recorded wall times {complete['training_seconds']:.3f}s overlap and exclude abandoned partial epochs/startup hash checks, so are not total wall time. Evaluation {complete['evaluation_seconds']:.3f}s; saved verification {verified['seconds']:.3f}s. Exact pilot details and environment are in RUNTIME.json, PILOT_RECEIPT.json and ENVIRONMENT.json. CPU, one Torch thread/fit, initially three concurrent fits and two on resume.
 
 ## Limits and manuscript use
 

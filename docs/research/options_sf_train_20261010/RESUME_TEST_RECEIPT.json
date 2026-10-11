@@ -1,0 +1,8 @@
+{
+  "command": "python -m unittest tests.repair.test_sf_training",
+  "tests": 3,
+  "status": "PASS",
+  "seconds": 5.937,
+  "client_date": "2026-10-11",
+  "scope": "post-interruption numerical ledger, train/validation/replay parity, optimizer/replay/RNG continuation for five algorithms"
+}
