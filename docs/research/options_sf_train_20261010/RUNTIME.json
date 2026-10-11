@@ -1,0 +1,38 @@
+{
+  "pilot": {
+    "fits": [
+      {
+        "model": "DQN",
+        "seconds": 6.625625700000455
+      },
+      {
+        "model": "AC",
+        "seconds": 5.494282800000292
+      },
+      {
+        "model": "SAC",
+        "seconds": 74.8006179999993
+      },
+      {
+        "model": "OptionsDQN",
+        "seconds": 5.490879400000267
+      },
+      {
+        "model": "OptionsPPO",
+        "seconds": 3.7998261999991882
+      }
+    ],
+    "seconds": 128.45455870000023,
+    "estimated_serial_25_fit_seconds": 9621.12320999995,
+    "scope": "5 algorithms x 1 epoch plus validation, seed11; NOT production fits",
+    "git_sha": "17c69b87c514ca5cbc720a194f68fb42df5b6007",
+    "python": "3.13.5"
+  },
+  "dispatch_wall_seconds": 861.3946077999999,
+  "sum_fit_wall_seconds": 21043.2967027,
+  "evaluation_seconds": 157.7158458999993,
+  "saved_verification_seconds": 62.968194799999765,
+  "interrupted_dispatch_wall_seconds": null,
+  "total_dispatch_wall_seconds": null,
+  "scope": "Completed resumed dispatcher only; original dispatcher was interrupted without completion receipt. Fit seconds preserve completed epoch work, excluding any abandoned partial epoch and startup hash checks."
+}

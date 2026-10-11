@@ -1,0 +1,96 @@
+{
+  "parent": "8d88fbe116c8a6b826a8aac69b838ed9470c5845",
+  "branch": "research/options-self-financing-train-20261010",
+  "config_lock_sha256": "dc51b8787459ebfe434a9ac1e8ecf37468c98f77586cbb16d2a310e1abcfe56e",
+  "registry_sha256": "093dd337c3f2cd485f9845b4341d269d293777ebd5c61fd335e08504a0aca76e",
+  "evaluation_open": {
+    "opened_at": "2026-10-11T04:35:16.162943+00:00",
+    "registry_hash": "093dd337c3f2cd485f9845b4341d269d293777ebd5c61fd335e08504a0aca76e",
+    "git_sha": "10745dcb6df08a88de71a5054573f093c87788a9"
+  },
+  "dispatches": [
+    {
+      "path": "artifacts\\options_sf_train_20261010\\dispatch\\2026-10-10T130042917061+0000\\START.json",
+      "started_at": "2026-10-10T13:00:42.923120+00:00",
+      "workers": 3,
+      "lock_sha256": "dc51b8787459ebfe434a9ac1e8ecf37468c98f77586cbb16d2a310e1abcfe56e",
+      "git_sha": "a1f80d761845fb742c135fd0b52d17bbd76bae67",
+      "pilot": {
+        "fits": [
+          {
+            "model": "DQN",
+            "seconds": 6.625625700000455
+          },
+          {
+            "model": "AC",
+            "seconds": 5.494282800000292
+          },
+          {
+            "model": "SAC",
+            "seconds": 74.8006179999993
+          },
+          {
+            "model": "OptionsDQN",
+            "seconds": 5.490879400000267
+          },
+          {
+            "model": "OptionsPPO",
+            "seconds": 3.7998261999991882
+          }
+        ],
+        "seconds": 128.45455870000023,
+        "estimated_serial_25_fit_seconds": 9621.12320999995,
+        "scope": "5 algorithms x 1 epoch plus validation, seed11; NOT production fits",
+        "git_sha": "17c69b87c514ca5cbc720a194f68fb42df5b6007",
+        "python": "3.13.5"
+      },
+      "policy": "same 25 fits; resume completed epochs only"
+    },
+    {
+      "path": "artifacts\\options_sf_train_20261010\\dispatch\\2026-10-11T041739433105+0000\\START.json",
+      "started_at": "2026-10-11T04:17:39.433327+00:00",
+      "workers": 2,
+      "lock_sha256": "dc51b8787459ebfe434a9ac1e8ecf37468c98f77586cbb16d2a310e1abcfe56e",
+      "git_sha": "617e4d06dbcae2e296a9253a01b1f568aa240b03",
+      "pilot": {
+        "fits": [
+          {
+            "model": "DQN",
+            "seconds": 6.625625700000455
+          },
+          {
+            "model": "AC",
+            "seconds": 5.494282800000292
+          },
+          {
+            "model": "SAC",
+            "seconds": 74.8006179999993
+          },
+          {
+            "model": "OptionsDQN",
+            "seconds": 5.490879400000267
+          },
+          {
+            "model": "OptionsPPO",
+            "seconds": 3.7998261999991882
+          }
+        ],
+        "seconds": 128.45455870000023,
+        "estimated_serial_25_fit_seconds": 9621.12320999995,
+        "scope": "5 algorithms x 1 epoch plus validation, seed11; NOT production fits",
+        "git_sha": "17c69b87c514ca5cbc720a194f68fb42df5b6007",
+        "python": "3.13.5"
+      },
+      "policy": "same 25 fits; resume completed epochs only"
+    }
+  ],
+  "historical": {
+    "matched": 373,
+    "original_sha": "40da5866d145765e2d21c0c2dbfde036a1bc9fff"
+  },
+  "protected_hashes_matched": 2028,
+  "old_checkpoints": 25,
+  "fresh_fits": 25,
+  "vendor_delivery_revision": "UNKNOWN",
+  "lockbox_2025": "CLOSED"
+}
