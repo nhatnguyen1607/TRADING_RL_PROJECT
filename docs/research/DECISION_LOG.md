@@ -585,3 +585,9 @@ EXISTS_BUT_PARTIAL integration: retain agents, features, splits, 20 epochs/teach
 ## Fresh self-financing training completed - 2026-10-11
 
 EXISTS_AND_VERIFIED technical integration; PASS_WITH_LIMITATIONS / NO_CANDIDATE / INDEPENDENT_TEST_BLOCKED.25 new expert fits x20 epochs, teacher0, seeds11/22/33/44/55; separate train-only scaler and snapshot.23 fits retained after interruption; SAC44/55 resumed only remaining epochs.150 logs over two2020 folds and360-session2021-2022 window pass exact repeated inference, expert environment parity and independent saved-book checks.25 selected validation replays reproduce all metrics exactly; optimizer/replay checks PASS.66 tests plus final3 and post-resume3 PASS. Positive development costs58.268527 <=Fixed59.342458 but >fresh Meta55.331689: unchanged gate fails; stop, no grid. All373 historical,25 old checkpoint and2028 protected hashes match. No Word/Table2/push/2025. These are new-trained results, not old25-checkpoint replay or independent confirmation. See options_sf_train_20261010/REPORT.md, CONFIG_LOCK.json, CSVs, receipts and runtime limits.
+
+
+## One outer no-trade rule preregistered - 2026-10-14
+
+NEW_AND_JUSTIFIED execution delta; reuse25 frozen self-financing checkpoints. Diagnostic completed before registration: beta same-book signed fee difference0.964121 USD per2020 fold/seed is much smaller than gross Options/Meta gap213.625018 USD; not causal attribution. Exactly one cost break-even HOLD rule, window20/minhistory5, horizon1/multiplier1, unchanged cap0.15/delta0.05/risky0.70 and original acceptance/cost gate.72 tests PASS plus6 narrow repeats. Source/spec/config hashes locked before candidate outcomes; evaluate two2020 folds first and stop on any gate failure. Independent options test BLOCKED, vendor delivery/revision/license UNKNOWN, no2025/Word/push. See options_outer_notrade_20261011/CANDIDATE_SPEC.md and CONFIG_LOCK.json.
+

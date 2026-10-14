@@ -4,3 +4,6 @@ training/repair/options_sf_train_evaluate.py -text
 tests/repair/test_sf_training.py -text
 training/repair/sf_train_dispatch.py -text
 training/repair/sf_train_saved_checks.py -text
+training/repair/options_notrade_diagnostic.py -text
+training/repair/options_outer_notrade.py -text
+tests/repair/test_options_outer_notrade.py -text

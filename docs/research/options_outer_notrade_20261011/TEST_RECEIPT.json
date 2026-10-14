@@ -1,0 +1,19 @@
+{
+  "command": [
+    "C:\\Users\\ADMIN\\anaconda3\\python.exe",
+    "-m",
+    "unittest",
+    "tests.repair.test_options_outer_notrade"
+  ],
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "......\n----------------------------------------------------------------------\nRan 6 tests in 1.422s\n\nOK\n",
+  "seconds": 6.372901499998989,
+  "previous_full_suite": {
+    "tests": 72,
+    "status": "PASS",
+    "seconds": 106.137,
+    "command": "python -m unittest tests.repair.test_options_outer_notrade tests.repair.test_sf_training tests.repair.test_options_sf_e2e tests.repair.test_self_financing tests.repair.test_options_positive_evidence tests.repair.test_options_evidence tests.repair.test_options_v2 tests.repair.test_options_cap_study tests.repair.test_options_cap_contract tests.repair.test_options_assumed tests.repair.test_protocol"
+  },
+  "distinction": "6 narrow tests repeated after adding movement-only override assertion; no candidate market outcomes opened"
+}

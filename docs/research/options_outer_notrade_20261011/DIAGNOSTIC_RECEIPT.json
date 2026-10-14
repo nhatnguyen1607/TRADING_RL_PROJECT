@@ -1,0 +1,10 @@
+{
+  "seconds": 36.11886449999929,
+  "finished_at": "2026-10-14T08:00:07.720035+00:00",
+  "protected": 3193,
+  "historical": {
+    "matched": 373,
+    "original_sha": "40da5866d145765e2d21c0c2dbfde036a1bc9fff"
+  },
+  "candidate_evaluated": false
+}
