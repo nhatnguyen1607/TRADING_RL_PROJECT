@@ -1,0 +1,36 @@
+{
+  "seconds": 177.6919472999998,
+  "finished_at": "2026-10-14T08:09:48.423347+00:00",
+  "git_sha": "d334345f472a8be579e82e89253e34102297308b",
+  "gate": {
+    "status": "NO_CANDIDATE",
+    "fold_checks": [
+      {
+        "fold": 0,
+        "wealth": false,
+        "sharpe": false,
+        "drawdown": true
+      },
+      {
+        "fold": 1,
+        "wealth": true,
+        "sharpe": true,
+        "drawdown": true
+      }
+    ],
+    "cost_checks": {
+      "Fixed50_50": true,
+      "MetaCap0.15": true
+    },
+    "independent_test": "BLOCKED"
+  },
+  "historical": {
+    "matched": 373,
+    "original_sha": "40da5866d145765e2d21c0c2dbfde036a1bc9fff"
+  },
+  "protected": 3193,
+  "checkpoint_count": 25,
+  "trained": false,
+  "vendor_delivery_revision": "UNKNOWN",
+  "lockbox_2025": "CLOSED"
+}

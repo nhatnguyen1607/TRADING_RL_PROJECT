@@ -1,0 +1,11 @@
+group,fold,seed,sessions,cash_units_equity,forecast_and_fee,prior_score,smoothing,hold_risk_beta,availability
+development,0,11,125,PASS,PASS,PASS,PASS,PASS,PASS
+development,0,22,125,PASS,PASS,PASS,PASS,PASS,PASS
+development,0,33,125,PASS,PASS,PASS,PASS,PASS,PASS
+development,0,44,125,PASS,PASS,PASS,PASS,PASS,PASS
+development,0,55,125,PASS,PASS,PASS,PASS,PASS,PASS
+development,1,11,128,PASS,PASS,PASS,PASS,PASS,PASS
+development,1,22,128,PASS,PASS,PASS,PASS,PASS,PASS
+development,1,33,128,PASS,PASS,PASS,PASS,PASS,PASS
+development,1,44,128,PASS,PASS,PASS,PASS,PASS,PASS
+development,1,55,128,PASS,PASS,PASS,PASS,PASS,PASS
