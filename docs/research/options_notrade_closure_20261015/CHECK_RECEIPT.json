@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "logs": 50,
+  "candidate_days": 1265,
+  "protected_paths": 3298,
+  "seconds": 61.62674740000148,
+  "checks": [
+    "cash/units/price continuity",
+    "actual fee and sizing",
+    "gross/net compounding",
+    "exact dollar/log-gap decomposition",
+    "all-month coverage",
+    "saved metrics",
+    "unchanged guard"
+  ],
+  "no_policy_evaluation": true,
+  "no_training": true,
+  "python": "3.13.5",
+  "numpy": "2.1.3",
+  "pandas": "2.2.3"
+}

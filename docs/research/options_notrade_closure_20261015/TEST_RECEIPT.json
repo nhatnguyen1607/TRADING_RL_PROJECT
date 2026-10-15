@@ -1,0 +1,6 @@
+{
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.019s\n\nOK\n",
+  "scope": "4 analysis-only tests; no full suite/training/policy replay"
+}
