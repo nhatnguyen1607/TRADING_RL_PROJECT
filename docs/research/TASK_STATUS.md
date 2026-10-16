@@ -1,5 +1,9 @@
 # TASK_STATUS.md
 
+## MarginalSleeveEvidence15 completed — 2026-10-16
+
+NO_CANDIDATE / INDEPENDENT_TEST_BLOCKED. Single preregistered rule locked at f42b1e35750c6a54127d0d1658baad06f246e329;5 seeds x2 reused2020 folds,50 logs,1265 candidate days. All per-fold Fixed wealth/Sharpe/MDD guards pass, but cost58.417748 USD exceeds same-run Meta55.331689 (Fixed59.342458): unchanged cost veto, STOP. Candidate equal-fold wealth10341.696996 versus Fixed10335.129564; paired block20 wealth CI[-1.013307,17.620120], not superiority evidence.20 tests PASS; exact repeat inference/incumbent replay, independent shifted-evidence and saved-ledger checks PASS.373 historical/25 checkpoint/3358 protected hashes MATCH. Runner99.375s; no training/reselection/new grid/2021-2022 candidate/2025/Word/Table2/push. Vendor delivery/revision UNKNOWN. Full per-fold/seed, paired10/20/40-block CI, logs and locked provenance in options_marginal_sleeve_20261016/REPORT.md and artifacts namespace. Final evidence commit follows source lock; working tree must be clean at handoff.
+
 ## MarginalSleeveEvidence15 implementation preflight — 2026-10-16
 
 EXISTS_AND_VERIFIED implementation of the single proposal from dd8e0716fa5877c5aebacc0f3dc29f055a805923. No formula/guard changes.20 narrow tests PASS;25 frozen SF checkpoints, train-only scaler exact moments plus future-feature mutation,125/128-session calendars and protected hashes PASS. Timing clarified as completed close/fees before23:30 decision, next-close outcomes only enter following decision. CONFIG_LOCK and preflight receipts in options_marginal_sleeve_20261016 precede candidate outcomes. Authorised next phase: exactly5 seeds x2 reused2020 folds; no training/grid/2021-2022 candidate/independent test. INDEPENDENT_TEST_BLOCKED; vendor delivery/revision UNKNOWN.

@@ -1,0 +1,325 @@
+model,comparator,metric,delta,ci_low,ci_high,block_length,samples,seed,scope,fold
+MarginalSleeveEvidence15,Fixed50_50,total_return,0.0006567432517251698,-0.0003636017935965288,0.0017547081059525562,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,final_wealth,6.567432517251291,-3.636017935964901,17.547081059526498,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,annualized_return,0.001391766241995232,-0.0007636826468787837,0.003758311797655237,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,sharpe,0.018033452960807717,-0.019902156456857698,0.05116042722245981,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,sortino,0.024517380290056012,-0.030587393553173664,0.08125021398742228,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,max_drawdown,0.00020769602187287184,-6.123470488115529e-05,0.0008718159078118171,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,turnover,-0.0007315456511626309,-0.0009316355516421678,-0.0002920962182264241,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,transaction_cost,-0.9247094307298127,-1.1683356499883968,-0.3669370254791993,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,total_return,-0.004501085876031076,-0.008264639218522619,-0.0016807146607890208,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,final_wealth,-45.01085876031357,-82.64639218522584,-16.807146607889646,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,annualized_return,-0.009491669124606125,-0.01778173169988556,-0.0034387513887927834,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,sharpe,-0.14021353674238735,-0.22496542346049003,-0.06353516144742494,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,sortino,-0.20050541177069525,-0.4006844765531182,-0.07921760975752916,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,max_drawdown,-0.0019876476148679156,-0.00330727100544015,-0.0001943352102464873,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,turnover,0.0024872525800140946,0.0017028578671518795,0.0033216378972100724,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,transaction_cost,3.086058895224575,2.0685078601228746,4.097222538409336,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,total_return,-0.0038812160905690313,-0.0074340123397222384,-0.0006077919072446363,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,final_wealth,-38.81216090569069,-74.34012339722108,-6.077919072446356,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,annualized_return,-0.008246567015964976,-0.016250553851494563,-0.0011671079534053186,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,sharpe,-0.11983465804519544,-0.20821050348080775,-0.0384660121470831,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,sortino,-0.1712648028737902,-0.3676727116456959,-0.043519419628783744,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,max_drawdown,-0.001938524385094731,-0.0035356091369748554,-0.00021278653158618926,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,turnover,0.003778652729603503,0.003044882072607947,0.004614539649866654,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,transaction_cost,4.762010215311797,3.8033319154918406,5.796444868151948,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,total_return,-0.025204771162263565,-0.0533228095140595,-0.0031769105264742906,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,final_wealth,-252.0477116226375,-533.228095140593,-31.769105264743317,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,annualized_return,-0.05585767774617191,-0.12444995329368744,-0.009424334721998712,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,sharpe,-0.3877302791945276,-0.9559718141692084,0.06972666437617331,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,sortino,-0.512815608890935,-1.3811838012721669,0.2984967595187159,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,max_drawdown,-0.0039198738230375105,-0.008133856425753587,0.012969197940991647,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,turnover,-0.0013904462669344503,-0.005833026744966755,0.0012586160973108264,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,transaction_cost,-2.536029161427706,-8.406309413224694,0.880642145078785,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,total_return,0.0006567432517251698,-0.00010133068622954168,0.0017620120160880604,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,final_wealth,6.567432517251291,-1.013306862297077,17.62012016088033,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,annualized_return,0.001391766241995232,-0.0002110833386117349,0.0037851600747156673,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,sharpe,0.018033452960807717,-0.021551560665426368,0.054387529576875364,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,sortino,0.024517380290056012,-0.037887523416979096,0.0749421768657942,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,max_drawdown,0.00020769602187287184,-0.00017232991149069253,0.0006654779393878554,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,turnover,-0.0007315456511626309,-0.0009864309421531163,-0.00025877594440713945,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,transaction_cost,-0.9247094307298127,-1.2265392018692327,-0.33494597739856574,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,total_return,-0.004501085876031076,-0.008421223678272409,-0.002200260428897066,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,final_wealth,-45.01085876031357,-84.21223678272159,-22.00260428897233,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,annualized_return,-0.009491669124606125,-0.018414011360715583,-0.004501966894352512,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,sharpe,-0.14021353674238735,-0.2243049625114252,-0.06662199735425378,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,sortino,-0.20050541177069525,-0.3920731317160652,-0.0869626118654976,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,max_drawdown,-0.0019876476148679156,-0.003388325295573807,-0.0003887567649524515,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,turnover,0.0024872525800140946,0.0016315704469352286,0.0035783805044760494,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,transaction_cost,3.086058895224575,1.9848721299416399,4.389548766338469,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,total_return,-0.0038812160905690313,-0.007995701045140914,-0.000895343882980579,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,final_wealth,-38.81216090569069,-79.95701045140841,-8.953438829805203,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,annualized_return,-0.008246567015964976,-0.01758087800767792,-0.001626706830746788,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,sharpe,-0.11983465804519544,-0.21460415235574581,-0.04409861210024065,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,sortino,-0.1712648028737902,-0.3890752906473948,-0.053232831440915764,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,max_drawdown,-0.001938524385094731,-0.003573541945667402,-0.0003439188475729447,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,turnover,0.003778652729603503,0.0030621222781736807,0.004707292656864427,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,transaction_cost,4.762010215311797,3.820938959988589,5.9165721026452704,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,total_return,-0.025204771162263565,-0.056106085070144994,-0.007239181950195642,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,final_wealth,-252.0477116226375,-561.0608507014502,-72.39181950195626,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,annualized_return,-0.05585767774617191,-0.13719740269207287,-0.018556945788837556,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,sharpe,-0.3877302791945276,-0.9558718147038464,-0.041775147891947556,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,sortino,-0.512815608890935,-1.35461910351756,0.16275304950132413,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,max_drawdown,-0.0039198738230375105,-0.009146452712591844,0.010756192530080025,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,turnover,-0.0013904462669344503,-0.006106478561091835,0.0017850888583658905,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,transaction_cost,-2.536029161427706,-8.664479983245466,1.1297819047354718,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,total_return,0.0006567432517251698,0.00024087499518080568,0.001725770439411294,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,final_wealth,6.567432517251291,2.408749951810978,17.257704394114295,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,annualized_return,0.001391766241995232,0.0004508063966321008,0.003745568165127276,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,sharpe,0.018033452960807717,-0.011971064177366894,0.04746563504075912,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,sortino,0.024517380290056012,-0.026766802585923108,0.06075896803892464,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,max_drawdown,0.00020769602187287184,-0.0001789421118641419,0.0006753722545778522,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,turnover,-0.0007315456511626309,-0.0010261657007310406,-0.00035880375781148716,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,transaction_cost,-0.9247094307298127,-1.263316929193159,-0.4589427204878982,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,total_return,-0.004501085876031076,-0.008288705677487395,-0.0031811233370478095,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,final_wealth,-45.01085876031357,-82.88705677487455,-31.811233370479574,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,annualized_return,-0.009491669124606125,-0.018082686720200636,-0.0066494148348909,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,sharpe,-0.14021353674238735,-0.2100472354298104,-0.07775257160192511,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,sortino,-0.20050541177069525,-0.36949444831993244,-0.09950745171551197,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,max_drawdown,-0.0019876476148679156,-0.003627262315220598,-0.0008526651524331243,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,turnover,0.0024872525800140946,0.0018104334542385146,0.0036248768059892926,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,transaction_cost,3.086058895224575,2.178149798141196,4.428312752701377,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,total_return,-0.0038812160905690313,-0.0077842061215241095,-0.0016283034913950232,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,final_wealth,-38.81216090569069,-77.84206121524076,-16.283034913951475,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,annualized_return,-0.008246567015964976,-0.016818591047573318,-0.0030472174870845624,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,sharpe,-0.11983465804519544,-0.18935558284859838,-0.05313905776633677,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,sortino,-0.1712648028737902,-0.4419201456392072,-0.06317176118930531,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,max_drawdown,-0.001938524385094731,-0.0038141966517666287,-0.0009077412399920731,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,turnover,0.003778652729603503,0.0033077278275616437,0.004793655940957303,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,transaction_cost,4.762010215311797,4.112568643606347,6.024943830167436,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,total_return,-0.025204771162263565,-0.054170189741495574,-0.012865221279886811,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,final_wealth,-252.0477116226375,-541.7018974149568,-128.65221279887092,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,annualized_return,-0.05585767774617191,-0.13114076537457772,-0.030284575851395004,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,sharpe,-0.3877302791945276,-0.8205417978777214,-0.12516512828888315,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,sortino,-0.512815608890935,-1.0896916289989105,-0.015184548751904732,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,max_drawdown,-0.0039198738230375105,-0.010521051338257377,0.005814755534217083,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,turnover,-0.0013904462669344503,-0.004553327250593699,0.0016912256202286104,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,transaction_cost,-2.536029161427706,-6.744551517475285,1.3319363751776951,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,gross_dollar_pnl,5.642723086525223,-4.393458553441444,16.71022644943651,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,gross_dollar_pnl,-41.924799865082605,-79.42948583923666,-13.80249079967276,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,gross_dollar_pnl,-34.050150690373016,-69.24776874508373,-1.4068408608657847,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,gross_dollar_pnl,-254.58374078406138,-535.1375626276358,-35.69353290842493,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,gross_dollar_pnl,5.642723086525223,-1.6163238513539908,16.55104643803402,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,gross_dollar_pnl,-41.924799865082605,-80.86694207085313,-19.512234792904103,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,gross_dollar_pnl,-34.050150690373016,-74.84472373926815,-4.374615293410888,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,gross_dollar_pnl,-254.58374078406138,-566.5590867348888,-76.62035336831158,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,gross_dollar_pnl,5.642723086525223,1.7166268970954264,16.102769079211047,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+MarginalSleeveEvidence15,MetaCap0.15,gross_dollar_pnl,-41.924799865082605,-79.20012529012673,-28.952271565980038,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+MarginalSleeveEvidence15,Constant15,gross_dollar_pnl,-34.050150690373016,-72.40411230231778,-10.643443056216066,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+MarginalSleeveEvidence15,OptionsEnsemble,gross_dollar_pnl,-254.58374078406138,-545.4151764017303,-133.91254973436313,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+MarginalSleeveEvidence15,Fixed50_50,total_return,0.001100415577877635,-0.0008532728769234138,0.003114768089679516,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,final_wealth,11.004155778777204,-8.532728769235245,31.14768089679559,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,annualized_return,0.0023480280262472425,-0.0018833076479313337,0.006766417261817318,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,sharpe,0.025885073228099742,-0.03848886527696425,0.08003891471948273,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,sortino,0.03361473208947485,-0.06274740840043602,0.11106014270089624,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,max_drawdown,0.0003086334540820315,-7.716987769025434e-05,0.001660940479289,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,turnover,-0.0009263859957592407,-0.0012536630232170352,-0.0004216509292569246,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,transaction_cost,-1.1553581184253545,-1.5592420345214013,-0.5480279011181873,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,total_return,-0.006669846341960994,-0.013521960561335965,-0.0015449736256292687,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,final_wealth,-66.69846341961056,-135.21960561336064,-15.449736256291636,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,annualized_return,-0.0143228885314719,-0.03031356086286264,-0.0031799382451099998,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,sharpe,-0.12655103940301515,-0.25054612383839875,-0.03142621081617542,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,sortino,-0.19013814343347812,-0.4146208505077856,-0.04648764978319425,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,max_drawdown,-0.0019839381233508063,-0.004770623008485296,0.000509041317653761,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,turnover,0.0023754309697119474,0.0014384980964989831,0.003259561961384021,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,transaction_cost,2.8874164261966726,1.6572441717643078,3.9772763729588085,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,total_return,-0.005779590633572786,-0.01288736428193838,6.899256308933552e-06,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,final_wealth,-57.79590633572661,-128.8736428193834,0.06899256308852057,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,annualized_return,-0.012512320257543869,-0.02903664875578147,0.0001302462212472939,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,sharpe,-0.1035315264274208,-0.2256288009407614,-0.0013870077457152153,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,sortino,-0.16321132598227694,-0.390939782165303,-0.011994359622833716,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,max_drawdown,-0.0018648719510946377,-0.004909098265809276,0.000702673870586099,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,turnover,0.003622548988301305,0.002571881886659893,0.0046208896985479786,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,transaction_cost,4.506060793155548,3.1418552891784732,5.7277419371213325,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,total_return,-0.039862593640770876,-0.09215985286367871,-0.000317951666118164,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,final_wealth,-398.62593640770865,-921.5985286367888,-3.179516661182454,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,annualized_return,-0.09024776586946137,-0.22529310373379413,-0.00507450301926452,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,sharpe,-0.27472322851200026,-0.947505496851216,0.22780557864684894,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,sortino,-0.3921170951209094,-1.5891040975188342,0.22086838919617516,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,max_drawdown,-0.0002646205385779671,-0.012325514919434927,0.02645915746289026,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,turnover,-0.0029241150945717234,-0.009737518658921928,0.001385750886572636,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,transaction_cost,-5.020846901139599,-14.096640672946254,0.6970562231485434,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,total_return,0.001100415577877635,-0.0002241336245843266,0.0029073803908780875,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,final_wealth,11.004155778777204,-2.2413362458424215,29.07380390878033,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,annualized_return,0.0023480280262472425,-0.0005027685625624389,0.006296028507814037,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,sharpe,0.025885073228099742,-0.046453677504485244,0.08240888556196843,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,sortino,0.03361473208947485,-0.08016382367060647,0.10827078112660196,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,max_drawdown,0.0003086334540820315,-0.00024155324558201296,0.001191654057945356,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,turnover,-0.0009263859957592407,-0.001303806553057147,-0.0003376301431321639,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,transaction_cost,-1.1553581184253545,-1.5582342361397064,-0.45412450950475947,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,total_return,-0.006669846341960994,-0.013951730317034951,-0.0027885775326210996,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,final_wealth,-66.69846341961056,-139.51730317035057,-27.885775326212574,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,annualized_return,-0.0143228885314719,-0.031096153646423697,-0.006143848656961391,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,sharpe,-0.12655103940301515,-0.23970368646496062,-0.03364137361470779,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,sortino,-0.19013814343347812,-0.40921796780948816,-0.0486146087844125,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,max_drawdown,-0.0019839381233508063,-0.0046779040793556124,0.000420792472596978,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,turnover,0.0023754309697119474,0.0015918120661101835,0.0032974986060381765,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,transaction_cost,2.8874164261966726,1.8570703689362982,3.9248387546580084,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,total_return,-0.005779590633572786,-0.013607499714500636,-0.0003677588757030701,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,final_wealth,-57.79590633572661,-136.07499714500676,-3.677588757029401,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,annualized_return,-0.012512320257543869,-0.030873855087199784,-0.0007457306962841743,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,sharpe,-0.1035315264274208,-0.23063364628354122,-0.014570941078119688,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,sortino,-0.16321132598227694,-0.37956476314941745,-0.030069687838872178,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,max_drawdown,-0.0018648719510946377,-0.004779878845993775,0.00048608293875144207,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,turnover,0.003622548988301305,0.0025818746721018434,0.0047885028531499405,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,transaction_cost,4.506060793155548,3.152703677619855,5.963214433098758,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,total_return,-0.039862593640770876,-0.09831857785218213,-0.006961525385887488,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,final_wealth,-398.62593640770865,-983.1857785218194,-69.61525385887545,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,annualized_return,-0.09024776586946137,-0.24643369286080327,-0.021354106650239957,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,sharpe,-0.27472322851200026,-0.8977151324306429,0.18141765741297702,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,sortino,-0.3921170951209094,-1.5295137862370691,0.15644149166532365,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,max_drawdown,-0.0002646205385779671,-0.01162036178485309,0.022586066162870858,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,turnover,-0.0029241150945717234,-0.009966598976110474,0.0024466009190217564,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,transaction_cost,-5.020846901139599,-14.329828066455212,1.6338501969187857,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,total_return,0.001100415577877635,0.0002989863973999512,0.002742391571438631,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,final_wealth,11.004155778777204,2.9898639740009005,27.423915714387835,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,annualized_return,0.0023480280262472425,0.0005528259176188537,0.006234863744450284,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,sharpe,0.025885073228099742,-0.041362180925152155,0.05987358488975573,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,sortino,0.03361473208947485,-0.075778412401628,0.06934212743096325,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,max_drawdown,0.0003086334540820315,-0.0003547004174254357,0.001137128576191039,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,turnover,-0.0009263859957592407,-0.0013060125080179505,-0.00026249092837072463,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,transaction_cost,-1.1553581184253545,-1.5823783079733804,-0.3467415236869173,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,total_return,-0.006669846341960994,-0.013522477353870417,-0.004322361367086865,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,final_wealth,-66.69846341961056,-135.22477353870303,-43.22361367086732,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,annualized_return,-0.0143228885314719,-0.030250272961299722,-0.0090946018721707,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,sharpe,-0.12655103940301515,-0.19902025603504944,-0.04840623938175014,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,sortino,-0.19013814343347812,-0.34053544423400617,-0.0498193930412096,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,max_drawdown,-0.0019839381233508063,-0.004298451425938359,-0.00015247182429741963,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,turnover,0.0023754309697119474,0.0021634304645627342,0.0029805069673045546,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,transaction_cost,2.8874164261966726,2.50935588845599,3.5563019791796724,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,total_return,-0.005779590633572786,-0.013168567475374449,-0.0014845019644339533,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,final_wealth,-57.79590633572661,-131.6856747537426,-14.845019644341768,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,annualized_return,-0.012512320257543869,-0.0295990830149734,-0.002885671183026265,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,sharpe,-0.1035315264274208,-0.1852155602879935,-0.03053475304697874,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,sortino,-0.16321132598227694,-0.3162418602143063,-0.029968660634262657,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,max_drawdown,-0.0018648719510946377,-0.004427005198176653,-1.918259568283014e-05,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,turnover,0.003622548988301305,0.002899628596220443,0.0046773165464403885,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Constant15,transaction_cost,4.506060793155548,3.525165109467739,5.8658759482347085,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,total_return,-0.039862593640770876,-0.09392017831881541,-0.016849600901898146,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,final_wealth,-398.62593640770865,-939.2017831881536,-168.4960090189831,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,annualized_return,-0.09024776586946137,-0.23156043235047272,-0.04021702976523127,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,sharpe,-0.27472322851200026,-0.7519898818472591,-0.014381512669139788,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,sortino,-0.3921170951209094,-1.180854450519774,-0.08010009788432929,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,max_drawdown,-0.0002646205385779671,-0.011055483896717089,0.01516908588166086,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,turnover,-0.0029241150945717234,-0.00814720023201251,0.002186497410276164,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,transaction_cost,-5.020846901139599,-12.246413249310708,1.9489941335143808,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,gross_dollar_pnl,9.848797660355899,-9.640747046785709,30.03322758804587,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,gross_dollar_pnl,-63.8110469934054,-132.6005979515279,-14.062290344305204,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+MarginalSleeveEvidence15,Constant15,gross_dollar_pnl,-53.289845542565445,-123.64264329625877,4.466017289926264,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,gross_dollar_pnl,-403.6467833088411,-930.378491038401,-10.188257250730215,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,gross_dollar_pnl,9.848797660355899,-2.9713455717943416,27.63833979644254,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,gross_dollar_pnl,-63.8110469934054,-136.26488708108866,-25.192029236100808,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+MarginalSleeveEvidence15,Constant15,gross_dollar_pnl,-53.289845542565445,-131.28929205860166,0.6922762644570825,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,gross_dollar_pnl,-403.6467833088411,-986.0004047778326,-74.85928754288834,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,gross_dollar_pnl,9.848797660355899,2.2381171074953,26.201981279528347,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+MarginalSleeveEvidence15,MetaCap0.15,gross_dollar_pnl,-63.8110469934054,-132.0974850361998,-40.10634036487013,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+MarginalSleeveEvidence15,Constant15,gross_dollar_pnl,-53.289845542565445,-126.64444146993598,-9.237765632178114,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+MarginalSleeveEvidence15,OptionsEnsemble,gross_dollar_pnl,-403.6467833088411,-944.2400718949356,-167.01426659001834,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+MarginalSleeveEvidence15,Fixed50_50,total_return,0.00021307092557270105,-0.0005538397663311393,0.0012189431601708487,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,final_wealth,2.130709255727197,-5.538397663309479,12.18943160170838,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,annualized_return,0.0004355044577432077,-0.0011419638453207107,0.0024978459449115043,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,sharpe,0.01018183269351558,-0.03556121149200056,0.051666656782753895,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,sortino,0.015420028490637172,-0.05154025839812108,0.0978659351934397,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,max_drawdown,0.00010675858966371216,-0.0003841690362592929,0.0004536862688054352,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,turnover,-0.000536705306566021,-0.0009022969235565447,0.00014908120645830284,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,transaction_cost,-0.6940607430342638,-1.1283844900850828,0.19152305274708586,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,total_return,-0.002332325410101156,-0.004736039879240939,-0.00010388176625065527,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,final_wealth,-23.323254101012935,-47.360398792408475,-1.0388176625066166,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,annualized_return,-0.004660449717740357,-0.00943902154897621,-0.00015690901687868034,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,sharpe,-0.15387603408175987,-0.27213414349968496,-0.03152091285172996,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,sortino,-0.21087268010791227,-0.5473396075842492,-0.017305330177122758,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,max_drawdown,-0.001991357106385025,-0.0029900769864386356,-4.2795217710012005e-05,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,turnover,0.0025990741903162487,0.0013969205162889138,0.00395966139247966,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,transaction_cost,3.284701364252477,1.7460791383372283,4.990695241986499,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,total_return,-0.0019828415475652717,-0.004459954218048465,0.0005904450524671213,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,final_wealth,-19.828415475652946,-44.59954218048447,5.904450524669522,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,annualized_return,-0.003980813774386083,-0.008698237431057073,0.0013134478719387746,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,sharpe,-0.13613778966297008,-0.27381099509334395,-0.0038231739792591343,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,sortino,-0.17931827976530357,-0.5204294110680862,0.04933581395333375,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,max_drawdown,-0.002012176819094824,-0.003389570439368062,5.563773966654576e-05,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,turnover,0.003934756470905701,0.0030380590814822876,0.005070195433901236,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,transaction_cost,5.017959637468046,3.851690234538865,6.4769209906749134,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,total_return,-0.010546948683756252,-0.0288322307520351,0.00725897099861642,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,final_wealth,-105.46948683756455,-288.32230752035133,72.58970998616262,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,annualized_return,-0.02146758962288242,-0.05892630032364378,0.014810389141813686,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,sharpe,-0.5007373298770553,-1.4407003533020117,0.3256511282756913,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,sortino,-0.6335141226609605,-1.9584259058692566,0.9697799211830482,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,max_drawdown,-0.007575127107497061,-0.012595922837412366,0.007612719619196217,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,turnover,0.00014322256070282285,-0.005041788678175549,0.00370705538011023,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,transaction_cost,-0.05121142171581283,-6.669197671487534,4.2803103851221005,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,total_return,0.00021307092557270105,-0.0003342512225869442,0.0013071890955889168,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,final_wealth,2.130709255727197,-3.3425122258697684,13.071890955887188,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,annualized_return,0.0004355044577432077,-0.0006724736992401208,0.0026606734615833337,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,sharpe,0.01018183269351558,-0.02428847059988432,0.05151377332997511,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,sortino,0.015420028490637172,-0.030128008706151847,0.09777908246697427,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,max_drawdown,0.00010675858966371216,-0.00032898972919202845,0.000530272530483195,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,turnover,-0.000536705306566021,-0.0009689151762925696,0.00010911540715561666,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,transaction_cost,-0.6940607430342638,-1.2026479187063135,0.1444256794158804,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,total_return,-0.002332325410101156,-0.004631334571301556,-0.0001732766035996173,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,final_wealth,-23.323254101012935,-46.31334571301822,-1.7327660359974113,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,annualized_return,-0.004660449717740357,-0.008949083734553642,-0.00018394734100543372,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,sharpe,-0.15387603408175987,-0.2713729167075162,-0.04390323102927679,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,sortino,-0.21087268010791227,-0.5322037562100962,-0.028744812857388342,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,max_drawdown,-0.001991357106385025,-0.0034147152599036997,-0.0003681332076945774,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,turnover,0.0025990741903162487,0.001073011302022382,0.004399691628314128,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,transaction_cost,3.284701364252477,1.394042145904943,5.454241670603232,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,total_return,-0.0019828415475652717,-0.004357495061686959,0.00031826134581666634,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,final_wealth,-19.828415475652946,-43.57495061687136,3.182613458166403,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,annualized_return,-0.003980813774386083,-0.008387972447586002,0.000679334621542492,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,sharpe,-0.13613778966297008,-0.27231920782629476,-0.02040559830639703,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,sortino,-0.17931827976530357,-0.5698073829561225,0.015606504963177385,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,max_drawdown,-0.002012176819094824,-0.003742946087887113,-0.0003738981339651156,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,turnover,0.003934756470905701,0.002814502152022369,0.00517617312432388,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,transaction_cost,5.017959637468046,3.56770269402697,6.561894203684263,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,total_return,-0.010546948683756252,-0.027222258245367226,0.003943604248479997,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,final_wealth,-105.46948683756455,-272.22258245366834,39.43604248479998,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,annualized_return,-0.02146758962288242,-0.053792452001866414,0.008167215462071097,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,sharpe,-0.5007373298770553,-1.3657023348538053,0.027388225058342902,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,sortino,-0.6335141226609605,-1.8040000084616867,0.5177571497242688,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,max_drawdown,-0.007575127107497061,-0.012617398763540223,0.004408261831577096,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,turnover,0.00014322256070282285,-0.0049170362777381385,0.0032761045735302395,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,transaction_cost,-0.05121142171581283,-6.57655755161036,3.606300268621858,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,total_return,0.00021307092557270105,-0.00021853685924570686,0.0012800760528645185,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,final_wealth,2.130709255727197,-2.1853685924549153,12.80076052864569,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,annualized_return,0.0004355044577432077,-0.00046430689731611496,0.002552183902319315,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,sharpe,0.01018183269351558,-0.007411614525031242,0.052912596217532734,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,sortino,0.015420028490637172,-0.011205614590691882,0.08223962607660584,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,max_drawdown,0.00010675858966371216,-0.0001982445407763233,0.0005924786313583894,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,turnover,-0.000536705306566021,-0.0009518801622736441,-0.00013337713362984125,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,transaction_cost,-0.6940607430342638,-1.1708021551894876,-0.17058488353119947,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,total_return,-0.002332325410101156,-0.005008708325719842,-0.0003488138890998714,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,final_wealth,-23.323254101012935,-50.087083257198174,-3.488138890997331,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,annualized_return,-0.004660449717740357,-0.009652299691781446,-0.0005201757549408371,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,sharpe,-0.15387603408175987,-0.267879355081192,-0.05142287887212893,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,sortino,-0.21087268010791227,-0.4957196872831748,-0.05220243428640102,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,max_drawdown,-0.001991357106385025,-0.0042014889066757325,-0.0007601785073841566,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,turnover,0.0025990741903162487,0.0011801888126593688,0.0047042732005560285,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,transaction_cost,3.284701364252477,1.4703619287841074,5.774369318912866,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,total_return,-0.0019828415475652717,-0.004366712800950486,6.6008093602319e-05,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,final_wealth,-19.828415475652946,-43.66712800950408,0.6600809360227126,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,annualized_return,-0.003980813774386083,-0.008193194503533707,0.00016311663150612795,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,sharpe,-0.13613778966297008,-0.24579961199162628,-0.028543318767435363,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,sortino,-0.17931827976530357,-0.742900177759249,-0.017029059847313368,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,max_drawdown,-0.002012176819094824,-0.004404828945622315,-0.0007587047229884171,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,turnover,0.003934756470905701,0.002937369847709964,0.005319214805797957,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Constant15,transaction_cost,5.017959637468046,3.737351555262088,6.680437616110443,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,total_return,-0.010546948683756252,-0.028124122882565075,0.0037414059958590373,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,final_wealth,-105.46948683756455,-281.2412288256488,37.414059958590954,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,annualized_return,-0.02146758962288242,-0.05504951340620822,0.007697012526812267,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,sharpe,-0.5007373298770553,-1.2136036970878754,-0.005719490566143453,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,sortino,-0.6335141226609605,-1.4917825623396028,0.2747985847856341,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,max_drawdown,-0.007575127107497061,-0.017536931551052234,0.0013938730880408328,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,turnover,0.00014322256070282285,-0.0038576959315135832,0.0031697742348327715,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,transaction_cost,-0.05121142171581283,-5.198977859550147,3.389228251906264,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,gross_dollar_pnl,1.4366485126945179,-5.9512535860146,11.473386804307188,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,gross_dollar_pnl,-20.03855273675987,-43.56688678685595,1.203724271069774,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+MarginalSleeveEvidence15,Constant15,gross_dollar_pnl,-14.810455838180616,-39.196648309245134,10.611933747692945,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,gross_dollar_pnl,-105.52069825928169,-288.86456536705793,68.37280886200504,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,gross_dollar_pnl,1.4366485126945179,-3.7713002826459223,12.200990607542428,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,gross_dollar_pnl,-20.03855273675987,-40.85768961629924,0.08320011800817921,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+MarginalSleeveEvidence15,Constant15,gross_dollar_pnl,-14.810455838180616,-37.330573905449604,8.103558523710587,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,gross_dollar_pnl,-105.52069825928169,-269.7340779384493,34.514844579127235,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+MarginalSleeveEvidence15,Fixed50_50,gross_dollar_pnl,1.4366485126945179,-2.7611932409871733,11.82127919890101,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+MarginalSleeveEvidence15,MetaCap0.15,gross_dollar_pnl,-20.03855273675987,-44.65072161529595,-1.2957625102773898,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+MarginalSleeveEvidence15,Constant15,gross_dollar_pnl,-14.810455838180616,-37.69534483592326,4.515505342618359,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+MarginalSleeveEvidence15,OptionsEnsemble,gross_dollar_pnl,-105.52069825928169,-280.1528822141639,33.92970064002097,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1

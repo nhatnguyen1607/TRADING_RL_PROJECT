@@ -1,0 +1,7 @@
+fold,metric,mean_candidate_minus_fixed,required,seeds_positive,seeds_negative
+0,final_wealth,11.004155778776113,>0,3,2
+0,sharpe,0.025885073228099537,>=0,3,2
+0,max_drawdown,0.0003086334540820301,>=0,2,3
+1,final_wealth,2.130709255727197,>0,3,2
+1,sharpe,0.010181832693515535,>=0,3,2
+1,max_drawdown,0.00010675858966371354,>=0,3,2

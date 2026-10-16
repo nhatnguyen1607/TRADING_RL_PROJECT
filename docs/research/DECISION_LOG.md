@@ -1,5 +1,9 @@
 # DECISION_LOG.md
 
+## 2026-10-16 — marginal sleeve cost veto, stop
+
+MarginalSleeveEvidence15 is NO_CANDIDATE under the unchanged preregistered gate. Both2020 folds pass mean Fixed wealth/Sharpe/MDD guards, but equal-fold dollar fees58.417748 exceed incumbent Meta55.331689 from this exact run (while below Fixed59.342458). Do not rescue with pooled performance or lower Fixed fees. No mapping/window/cap/grid revision and no additional evaluation. Five seeds,25 frozen SF-trained checkpoints, same ledger/availability. Source-lock f42b1e35750c6a54127d0d1658baad06f246e329; report options_marginal_sleeve_20261016/REPORT.md. Independent test remains BLOCKED, no historical PIT certification or Word change.
+
 ## 2026-10-16 — implement only MarginalSleeveEvidence15
 
 User-authorised separate evaluation of the prior single preregistered paired-net Constant15-minus-Fixed rule. Completed-close timing semantics clarified without additional lag or formula changes. Reuse independent private SF books and exact25 checkpoints; no old log policy inputs.20 narrow tests and input/scaler/checkpoint preflight PASS before opening results. Freeze code/config before5-seed/two-fold2020 replay. Original per-fold wealth/Sharpe/MDD plus both cost guards remain unchanged; stop on failure. Development only, independent test BLOCKED. See options_marginal_sleeve_20261016/TIMING_PROTOCOL.md and CONFIG_LOCK.json.
