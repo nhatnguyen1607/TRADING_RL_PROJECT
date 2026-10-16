@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "files": 87,
+  "git_index_matches_output_sha256": true,
+  "working_bytes_matches_output_sha256": true,
+  "change": "Disable Git newline conversion ONLY for new artifact namespace; preserve original output bytes/hashes. No policy or outcome changed.",
+  "excluded_runtime_cache": [
+    "docs\\research\\options_marginal_sleeve_20261016\\__pycache__\\BUILD_REPORT.cpython-313.pyc"
+  ],
+  "note": "Original OUTPUT_MANIFEST also recorded a runtime pycache file; preserve receipt, use PORTABLE_OUTPUT_MANIFEST for Git checkout verification. Direct report file invocation initially failed import before verification; module invocation completed. Intentional CRLF CSV bytes pass diff check with cr-at-eol.",
+  "report_command": "python -m docs.research.options_marginal_sleeve_20261016.BUILD_REPORT --root <new-run> --doc <new-report-directory>"
+}
