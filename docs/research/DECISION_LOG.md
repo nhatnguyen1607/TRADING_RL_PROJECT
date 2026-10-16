@@ -1,5 +1,9 @@
 # DECISION_LOG.md
 
+## 2026-10-16 — implement only MarginalSleeveEvidence15
+
+User-authorised separate evaluation of the prior single preregistered paired-net Constant15-minus-Fixed rule. Completed-close timing semantics clarified without additional lag or formula changes. Reuse independent private SF books and exact25 checkpoints; no old log policy inputs.20 narrow tests and input/scaler/checkpoint preflight PASS before opening results. Freeze code/config before5-seed/two-fold2020 replay. Original per-fold wealth/Sharpe/MDD plus both cost guards remain unchanged; stop on failure. Development only, independent test BLOCKED. See options_marginal_sleeve_20261016/TIMING_PROTOCOL.md and CONFIG_LOCK.json.
+
 ## D064 - Deliver completed strict options experiment; retain uncertainty (2026-10-03)
 
 Complete the user-authorized assumed-availability reduced-feature experiment:

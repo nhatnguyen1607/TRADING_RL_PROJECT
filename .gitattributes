@@ -7,3 +7,6 @@ training/repair/sf_train_saved_checks.py -text
 training/repair/options_notrade_diagnostic.py -text
 training/repair/options_outer_notrade.py -text
 tests/repair/test_options_outer_notrade.py -text
+training/repair/options_marginal_sleeve.py -text
+training/repair/options_marginal_preflight.py -text
+tests/repair/test_options_marginal_sleeve.py -text

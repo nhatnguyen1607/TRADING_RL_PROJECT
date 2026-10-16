@@ -1,5 +1,9 @@
 # TASK_STATUS.md
 
+## MarginalSleeveEvidence15 implementation preflight — 2026-10-16
+
+EXISTS_AND_VERIFIED implementation of the single proposal from dd8e0716fa5877c5aebacc0f3dc29f055a805923. No formula/guard changes.20 narrow tests PASS;25 frozen SF checkpoints, train-only scaler exact moments plus future-feature mutation,125/128-session calendars and protected hashes PASS. Timing clarified as completed close/fees before23:30 decision, next-close outcomes only enter following decision. CONFIG_LOCK and preflight receipts in options_marginal_sleeve_20261016 precede candidate outcomes. Authorised next phase: exactly5 seeds x2 reused2020 folds; no training/grid/2021-2022 candidate/independent test. INDEPENDENT_TEST_BLOCKED; vendor delivery/revision UNKNOWN.
+
 ## Completed options assumed-timing five-seed experiment (2026-10-03)
 
 OPTIONS_ASSUMED_STRICT_STATUS=COMPLETE_EXPLORATORY_WITH_ASSUMPTIONS
