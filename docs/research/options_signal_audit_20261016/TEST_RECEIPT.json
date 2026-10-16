@@ -1,0 +1,9 @@
+{
+  "command": "python -m unittest docs.research.options_signal_audit_20261016.TEST_AUDIT",
+  "tests": 7,
+  "result": "PASS",
+  "test_seconds": 0.054,
+  "cases": "4 inherited analysis arithmetic tests;3 new regime-lag/signal-time/closed-path tests",
+  "training": false,
+  "candidate_execution": false
+}

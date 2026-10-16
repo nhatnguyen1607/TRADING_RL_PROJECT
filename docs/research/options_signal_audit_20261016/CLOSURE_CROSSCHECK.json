@@ -1,0 +1,25 @@
+{
+  "numeric_discrepancies": 0,
+  "long_hold": {
+    "fold": "0",
+    "seed": "33",
+    "start": "2020-01-13 00:00:00",
+    "end": "2020-06-30 00:00:00",
+    "sessions": 118,
+    "reasons": "{\"HOLD\": 117, \"TERMINAL\": 1}",
+    "terminal_sessions": 1,
+    "units": "[2.9551232762153963, 10.681171472483678, 7.288237118834845]",
+    "cash": 7445.792280492199,
+    "candidate_net_return": 0.007242637698872345,
+    "meta_net_return": 0.016887058069032346,
+    "right_censored": true
+  },
+  "wording_corrections": [
+    "118 no-order sessions comprise117 HOLD plus1 TERMINAL; right-censored, not118 discretionary decisions",
+    "prior report says independent folds in one sentence; these are separately reset development windows, NOT statistically independent histories"
+  ],
+  "code_references": [
+    "training/repair/options_outer_notrade.py:40-54",
+    "training/repair/self_financing.py:5-44"
+  ]
+}

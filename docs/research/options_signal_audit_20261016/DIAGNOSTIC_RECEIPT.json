@@ -1,0 +1,10 @@
+{
+  "seconds": 85.33520309999994,
+  "logs": 50,
+  "candidate_days": 1265,
+  "aligned_signal_pairs": 1255,
+  "protected_paths": 3324,
+  "old_results": "MATCH",
+  "evaluated_new_policy": false,
+  "trained": false
+}

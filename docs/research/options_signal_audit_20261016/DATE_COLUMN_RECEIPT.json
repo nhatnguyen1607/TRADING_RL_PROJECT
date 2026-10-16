@@ -1,0 +1,72 @@
+{
+  "input_inventory_hash": "861859701b96d66f40638621c0866694e982804e7bfc63f1cdde45b873e49d82",
+  "output_inventory_hash": "aa3d863740b33c315e91fa22922763d58ec5fc49ee3b88e1135b255c9dafec56",
+  "seconds": 0.28555800000049203,
+  "checks": [
+    {
+      "path": "data\\external\\EMB_data.csv",
+      "sha256": "81d39c838c922c83ebcfc810422bfd02fe4dd3f6b020cfc7014367c76f6b41e7",
+      "date_column": "Date",
+      "start": "2008-01-01 00:00:00",
+      "end": "2024-08-19 00:00:00",
+      "dates": 4340,
+      "matching_file_copies": 2
+    },
+    {
+      "path": "data\\external\\HYG_data.csv",
+      "sha256": "b65b9380e205e40f728e0a3940b3a8274189051db4dce656b1c4f15ea6f78c0c",
+      "date_column": "Date",
+      "start": "2007-04-11 00:00:00",
+      "end": "2024-08-19 00:00:00",
+      "dates": 4529,
+      "matching_file_copies": 2
+    },
+    {
+      "path": "data\\external\\LQD_data.csv",
+      "sha256": "52f5efec86c388a8913bc2214018a9ed02c266ba4a5883edc6dd4f984e25b673",
+      "date_column": "Date",
+      "start": "2007-04-11 00:00:00",
+      "end": "2024-08-19 00:00:00",
+      "dates": 4529,
+      "matching_file_copies": 2
+    },
+    {
+      "path": "data\\external\\TLT_data.csv",
+      "sha256": "09fa92ccfc2f09d256b928259a0d29b2a4f2471517276a6412407fae553c282d",
+      "date_column": "Date",
+      "start": "2007-04-11 00:00:00",
+      "end": "2024-08-19 00:00:00",
+      "dates": 4529,
+      "matching_file_copies": 2
+    },
+    {
+      "path": "data\\external\\SPY_price_from_options.csv",
+      "sha256": "77db3923067a727393a8b05009724ce3466cc7f7acc2fdde0aa7209100d59872",
+      "date_column": "Date",
+      "start": "2015-01-02 00:00:00",
+      "end": "2022-12-30 00:00:00",
+      "dates": 2011,
+      "matching_file_copies": 2
+    },
+    {
+      "path": "data\\external\\sh_eod_2015_2023.csv",
+      "sha256": "a3b782cdfd68d5b7f7a7e75ac5a0a8f2f5e2a90d88520cf687e6ab128831f387",
+      "date_column": "Price",
+      "start": "2015-01-02 00:00:00",
+      "end": "2023-12-29 00:00:00",
+      "dates": 2264,
+      "matching_file_copies": 2
+    },
+    {
+      "path": "data\\external\\options_features_daily.csv",
+      "sha256": "8c8e0b88db0702de7263c80b383faf48dd027c63427078efb946e1954dfe4404",
+      "date_column": "Date",
+      "start": "2015-01-01 00:00:00",
+      "end": "2022-12-30 00:00:00",
+      "dates": 2087,
+      "matching_file_copies": 2
+    }
+  ],
+  "scope": "Only first date column in seven small existing local source CSVs; no OHLC/features/outcomes evaluated; no2025 dates",
+  "classification_fix": "Unreferenced artifact origin is unresolved, not automatically a generated derivative"
+}
