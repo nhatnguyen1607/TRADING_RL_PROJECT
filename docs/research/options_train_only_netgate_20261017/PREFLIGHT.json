@@ -1,0 +1,27 @@
+{
+  "seconds": 78.2809814000002,
+  "test_seconds": 11.356222700000217,
+  "test_command": [
+    "C:\\Users\\ADMIN\\anaconda3\\python.exe",
+    "-m",
+    "unittest",
+    "tests.repair.test_train_only_netgate",
+    "tests.repair.test_options_sf_e2e",
+    "tests.repair.test_self_financing",
+    "tests.repair.test_options_marginal_sleeve"
+  ],
+  "status": "PASS",
+  "expert_scaler_train_only": "EXACT_AND_FUTURE_MUTATION_PASS",
+  "checkpoint_count": 25,
+  "protected": 3452,
+  "historical": {
+    "matched": 373,
+    "original_sha": "40da5866d145765e2d21c0c2dbfde036a1bc9fff"
+  },
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "torch": "2.9.1+cpu",
+  "gate_fit_run": false,
+  "gate_evaluation_run": false,
+  "finished_at": "2026-10-17T13:49:26.889468+00:00"
+}

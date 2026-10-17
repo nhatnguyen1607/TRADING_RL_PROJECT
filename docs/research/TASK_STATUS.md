@@ -1,5 +1,9 @@
 # TASK_STATUS.md
 
+## TrainOnlyNetGate15 preflight — 2026-10-17
+
+NEW_AND_JUSTIFIED single learned outer-beta delta, not a re-run of previous rejected gates. Five-parameter sigmoid,4 locked inputs, exact self-financing net objective and numerical gradients. Gate-fit2015-05-13..2018-12-31, gate-validation2019 within original TRAIN; frozen expert-selection dependence on2020 explicitly retained.26 narrow tests PASS; expert scaler/25 checkpoint/calendar/protected preflight PASS. Config/spec source lock precedes any gate fit. Full cached-vs-synchronous selected-path parity required for every seed before sole2020 evaluation. Original cost/per-fold guards unchanged. Independent test BLOCKED; no new feature/grid/Word/2025/push. See options_train_only_netgate_20261017/EXPERIMENT_PREREGISTRATION.md and CONFIG_LOCK.json.
+
 ## MarginalSleeveEvidence15 completed — 2026-10-16
 
 NO_CANDIDATE / INDEPENDENT_TEST_BLOCKED. Single preregistered rule locked at f42b1e35750c6a54127d0d1658baad06f246e329;5 seeds x2 reused2020 folds,50 logs,1265 candidate days. All per-fold Fixed wealth/Sharpe/MDD guards pass, but cost58.417748 USD exceeds same-run Meta55.331689 (Fixed59.342458): unchanged cost veto, STOP. Candidate equal-fold wealth10341.696996 versus Fixed10335.129564; paired block20 wealth CI[-1.013307,17.620120], not superiority evidence.20 tests PASS; exact repeat inference/incumbent replay, independent shifted-evidence and saved-ledger checks PASS.373 historical/25 checkpoint/3358 protected hashes MATCH. Runner99.375s; no training/reselection/new grid/2021-2022 candidate/2025/Word/Table2/push. Vendor delivery/revision UNKNOWN. Full per-fold/seed, paired10/20/40-block CI, logs and locked provenance in options_marginal_sleeve_20261016/REPORT.md and artifacts namespace. Final evidence commit follows source lock; working tree must be clean at handoff.

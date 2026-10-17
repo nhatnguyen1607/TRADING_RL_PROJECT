@@ -1,5 +1,9 @@
 # DECISION_LOG.md
 
+## 2026-10-17 — lock one TrainOnlyNetGate15 experiment
+
+User authorizes one learned outer gate after prior NO_CANDIDATE results. Use four available inputs and beta=.15*sigmoid(linear),20 Adam updates via finite differences of the exact full chronological candidate net-equity objective. No surrogate ledger/fixed candidate decisions. Private expert trajectory reuse requires measured full re-query/account parity. New gate selection uses2019 nested validation, not2020; inherited expert validation already used2020, so all results remain exploratory.26 preflight tests PASS before fitting; selected registry must lock before evaluating5 seeds x2 folds once. Keep original cost gate and stop on failure; technical mismatch BLOCKED. No expert retraining, independent-test claim,2025,Word or push.
+
 ## 2026-10-16 — marginal sleeve cost veto, stop
 
 MarginalSleeveEvidence15 is NO_CANDIDATE under the unchanged preregistered gate. Both2020 folds pass mean Fixed wealth/Sharpe/MDD guards, but equal-fold dollar fees58.417748 exceed incumbent Meta55.331689 from this exact run (while below Fixed59.342458). Do not rescue with pooled performance or lower Fixed fees. No mapping/window/cap/grid revision and no additional evaluation. Five seeds,25 frozen SF-trained checkpoints, same ledger/availability. Source-lock f42b1e35750c6a54127d0d1658baad06f246e329; report options_marginal_sleeve_20261016/REPORT.md. Independent test remains BLOCKED, no historical PIT certification or Word change.
