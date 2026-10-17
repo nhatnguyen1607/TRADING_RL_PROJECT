@@ -11,8 +11,8 @@ from training.repair import train_only_netgate as g
 
 def report(root,doc):
     start=time.perf_counter();m=g.m
-    complete=json.loads((root/'COMPLETE.json').read_text());lock=json.loads((g.DOC/'CONFIG_LOCK.json').read_text())
-    registry=json.loads((root/'GATE_REGISTRY_LOCK.json').read_text());identity=m.sha256(g.DOC/'CONFIG_LOCK.json')
+    complete=json.loads((root/'COMPLETE.json').read_text());lock=json.loads(g.LOCK.read_text())
+    registry=json.loads((root/'GATE_REGISTRY_LOCK.json').read_text());identity=m.sha256(g.LOCK)
     assert registry['identity']==identity
     selected={};fit_checks=[]
     for fit in registry['fits']:
@@ -111,7 +111,7 @@ Only independent private expert/Fixed/Options proposals are cached. Expert actio
 
 ## Preflight and timeline
 
-26 narrow tests PASS (6 new gate tests,6 e2e,9 numeric self-financing,5 previous marginal evidence). Tests deliberately inject unavailable quotes/release times and future score rows; the pipeline rejects them. Current-row outcomes cannot affect current inputs/targets; future feature mutation leaves past decisions unchanged. A deliberately discontinuous-price test first exposed the expected ledger rejection; its fixture was split into rejection and valid-prefix assertions before preflight lock. No market gate outcome informed that test change. Numeric gradient direction, exact net objective including fees, seed reproducibility, beta/cap/delta, terminal and cash conservation pass.
+27 narrow tests PASS (7 new gate tests,6 e2e,9 numeric self-financing,5 previous marginal evidence). Tests deliberately inject unavailable quotes/release times and future score rows; the pipeline rejects them. Current-row outcomes cannot affect current inputs/targets; future feature mutation leaves past decisions unchanged. A deliberately discontinuous-price test first exposed the expected ledger rejection; its fixture was split into rejection and valid-prefix assertions before preflight lock. No market gate outcome informed that test change. Numeric gradient direction, exact net objective including fees, seed reproducibility, beta/cap/delta, terminal and cash conservation pass. During the first technical training attempt, inspection found numpy integer/boolean stream metadata serialized as strings. The run was stopped BEFORE any2020 evaluation, preserved under run/, and a lossless native-type conversion plus JSON roundtrip/replay test was committed and relocked. No formula, optimizer, split, threshold or selection criterion changed; restart uses identical seeds/configuration. AMENDMENT_NATIVE_TYPES and its receipt document this technical restart, including preserved checkpoints and runtime limits. Only run_native_types is the completed result; no cherry-picking between attempts.
 
 Expert scaler train-only moments are recomputed exactly for verification, future-feature mutation cannot change them; it is not replaced. All25 frozen CP hashes/seed/epoch identities and prior selection criteria match. Four chronological intervals have916/252/125/128 executions. Each gate scaler is reverified from stored fit inputs; all selected optimizer/checkpoint and validation histories pass saved audit.
 
@@ -159,7 +159,7 @@ CI is conditional on fitted realized paths, not a fresh policy rerun on resample
 
 Runner reported runtime {complete['seconds']:.3f}s, including all fits, joint parity, one evaluation, bootstrap and input checks; per-fit/step runtimes retained. PREFLIGHT and VERIFICATION provide separate test/saved-audit runtimes.373 original hashes,25 frozen SF checkpoint hashes and {complete['protected']} protected paths MATCH. New5 gate checkpoints are separate from old25 experts. CONFIG_LOCK, CHECKPOINT_AUDIT, GATE_CHECKPOINT_AUDIT, LOG_MANIFEST and output manifest bind provenance. No old artifact changed.
 
-Use RERUN.ps1 with a NEW directory; it tests then executes the sole locked protocol. Report command: python -m training.repair.train_only_netgate_report --root NEW_RUN --doc NEW_REPORT. Training resumes only completed steps under identical identity; an evaluation-opening receipt cannot be overwritten or silently reopened. Final Git handoff SHA is the commit containing this report, distinct from the locked source SHA above.
+Use RERUN_NATIVE_TYPES.ps1 with a NEW directory; it tests then executes the sole locked protocol under CONFIG_LOCK_NATIVE_TYPES.json. The initial RERUN.ps1/CONFIG_LOCK.json are preserved technical-attempt evidence. Report command: python -m training.repair.train_only_netgate_report --root NEW_RUN --doc NEW_REPORT. Training resumes only completed steps under identical identity; an evaluation-opening receipt cannot be overwritten or silently reopened. Final Git handoff SHA is the commit containing this report, distinct from the locked source SHA above.
 
 INDEPENDENT_TEST_BLOCKED persists: vendor delivery/revision/rights and an audited unused common options/equity interval are still absent.2023/2024 are not assumed independent and2025 stays closed. Any favourable result is DEVELOPMENT_CANDIDATE_ONLY, not paper evidence of confirmed superiority; any failed guard is NO_CANDIDATE. Word/Table2 unchanged.
 '''

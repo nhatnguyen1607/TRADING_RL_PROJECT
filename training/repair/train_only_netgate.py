@@ -10,7 +10,8 @@ from training.repair import options_marginal_sleeve as m
 
 NAME='TrainOnlyNetGate15'
 DOC=Path('docs/research/options_train_only_netgate_20261017')
-ROOT=Path('artifacts/options_train_only_netgate_20261017/run')
+ROOT=Path('artifacts/options_train_only_netgate_20261017/run_native_types')
+LOCK=DOC/'CONFIG_LOCK_NATIVE_TYPES.json'
 FEATURES=[*m.e.d.o.OPTIONS,'prior_options_minus_base_score']
 CONFIG=dict(name=NAME,features=FEATURES,seeds=[11,22,33,44,55],folds=m.CONFIG['folds'],
     fit=dict(fold=-2,start='2015-05-13',end='2018-12-31'),
@@ -48,6 +49,14 @@ def scaler_fit(stream):
 def initial(seed):return np.r_[np.random.default_rng(seed).normal(0,.01,4),0.]
 
 
+def native(value):
+    """Lossless JSON types; never serialize numpy bool/int as truthy strings."""
+    if isinstance(value,np.generic):return value.item()
+    if isinstance(value,dict):return {k:native(v) for k,v in value.items()}
+    if isinstance(value,(list,tuple)):return [native(v) for v in value]
+    return value
+
+
 def beta(theta,x,scaler):
     if scaler['features']!=FEATURES:raise ValueError('Feature order')
     z=(np.asarray(x)-scaler['mean'])/scaler['scale'];logit=float(np.asarray(theta)[:4]@z+theta[4])
@@ -74,7 +83,7 @@ def make_stream(result,raw,timeline):
         meta.update(score_history_count=len(base.rows),score_history_end=None if not base.rows else base.rows[-1]['date'],**score)
         stream.append(dict(x=x.tolist(),base=r.target_weights,options=s.target_weights,p0=r.previous_prices,p1=r.execution_prices,meta=meta))
         base.rows.append(r.to_dict());opt.rows.append(s.to_dict())
-    return stream
+    return native(stream)
 
 
 def replay(stream,theta,scaler,record=True):
@@ -292,5 +301,5 @@ def run(root,lockpath):
 
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--output',type=Path,default=ROOT);p.add_argument('--lock',type=Path,default=DOC/'CONFIG_LOCK.json')
+    p=argparse.ArgumentParser();p.add_argument('--output',type=Path,default=ROOT);p.add_argument('--lock',type=Path,default=LOCK)
     a=p.parse_args();run(a.output,a.lock)

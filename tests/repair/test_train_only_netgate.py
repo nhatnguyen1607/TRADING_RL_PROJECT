@@ -1,4 +1,5 @@
 import copy
+import json
 import unittest
 from unittest.mock import patch
 import numpy as np
@@ -92,6 +93,18 @@ class TrainNetGateTests(unittest.TestCase):
         self.assertAlmostEqual(float(grad@direction),direct,6)
         log=g.replay(self.stream,theta,self.scaler);g.m.verify_book(log)
         self.assertTrue(log.beta.between(0,.15).all());self.assertEqual(log.cost_dollars.iloc[-1],0.)
+
+    def test_lossless_saved_stream_resume_types_and_policy(self):
+        original=copy.deepcopy(self.stream)
+        original[0]['meta']['seed']=np.int64(11)
+        original[0]['meta']['terminal_order_cancelled']=np.bool_(False)
+        saved=json.loads(json.dumps(g.native(original)))
+        self.assertIs(saved[0]['meta']['terminal_order_cancelled'],False)
+        self.assertIsInstance(saved[0]['meta']['seed'],int)
+        self.assertEqual(saved,self.stream)
+        a=g.replay(original,g.initial(11),self.scaler)
+        b=g.replay(saved,g.initial(11),self.scaler)
+        pd.testing.assert_frame_equal(a,b,check_exact=True)
 
 
 if __name__=='__main__':unittest.main()
