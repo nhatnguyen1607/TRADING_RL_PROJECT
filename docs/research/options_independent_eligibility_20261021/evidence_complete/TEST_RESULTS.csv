@@ -1,0 +1,15 @@
+test,status
+373 historical identities present and matched,PASS
+25 frozen expert checkpoint identities,PASS
+closed and mixed-year payloads rejected before opening,PASS
+exact 13 missing and 10 extra dates reproduced on frozen common-calendar interval,PASS
+calendar unique monotonic and before 2025,PASS
+quote aggregate unique and before 2025,PASS
+interior decisions use latest prior quote; first warmup quote exists; all ages <=7 days,PASS
+saved availability precedes decision,PASS
+no missing or extra date used as quote in saved repaired timeline,PASS
+no additional data-source filename since prior 41-file audit,PASS
+2023 direct selection artifact and 2024 development evidence,PASS
+raw full-file coverage receipt bound to unchanged raw source,PASS
+vendor delivery/license remain unrecovered,PASS
+all permitted protected hashes unchanged before/after,PASS

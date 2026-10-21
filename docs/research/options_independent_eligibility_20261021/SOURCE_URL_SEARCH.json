@@ -1,0 +1,6 @@
+{
+  "scope": "Small source/docs/metadata files; closed and2025-named paths excluded; no network",
+  "files_searched": 448,
+  "patterns": "kaggle\\.com/datasets|historicaloptiondata|optionsdx|spy_eod.{0,100}https|https.{0,100}spy_eod",
+  "matches": []
+}

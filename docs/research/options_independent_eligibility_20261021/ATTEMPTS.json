@@ -1,0 +1,21 @@
+{
+  "attempts": [
+    {
+      "output": "evidence",
+      "status": "ABORTED_IMPLEMENTATION_ERROR",
+      "reason": "Documentation copy lacks quote_daily.parquet; before-hash receipt preserved"
+    },
+    {
+      "output": "evidence_verified",
+      "status": "ABORTED_IMPLEMENTATION_ERROR",
+      "reason": "First panel session uses pre-panel warmup quote; assertion corrected"
+    },
+    {
+      "output": "evidence_complete",
+      "status": "PASS_WITH_LIMITATIONS",
+      "runtime_seconds": 40.268191999999544
+    }
+  ],
+  "policy_runs": 0,
+  "training_runs": 0
+}

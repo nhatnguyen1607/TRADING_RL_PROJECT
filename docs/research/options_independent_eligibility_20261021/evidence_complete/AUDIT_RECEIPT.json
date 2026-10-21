@@ -1,0 +1,19 @@
+{
+  "status": "PASS_WITH_LIMITATIONS",
+  "PIT": "ASSUMED_AVAILABILITY",
+  "actual_vendor_PIT": "UNKNOWN",
+  "INDEPENDENT_TEST": "BLOCKED",
+  "pass_count": 14,
+  "fail_count": 0,
+  "historical_files": 373,
+  "frozen_experts": 25,
+  "protected_checked": 4111,
+  "closed_exclusions": 1,
+  "runtime_seconds": 40.268191999999544,
+  "git_sha": "35645e2391785e8fc0331c0876d43f2bc876851c",
+  "audit_source_sha256": "cc586df36c64257c2bac05c029e676e25ce2c431cf1628add0ff25845bc01112",
+  "policy_runs": 0,
+  "training_runs": 0,
+  "lockbox_content_reads": 0,
+  "lockbox_content_hashes": 0
+}

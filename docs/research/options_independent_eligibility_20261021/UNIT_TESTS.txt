@@ -1,0 +1,11 @@
+test_frozen_source_paths_exist (__main__.AuditSafety.test_frozen_source_paths_exist) ... ok
+test_lockbox_hash_rejected_before_io (__main__.AuditSafety.test_lockbox_hash_rejected_before_io) ... ok
+test_lockbox_parse_rejected_before_io (__main__.AuditSafety.test_lockbox_parse_rejected_before_io) ... ok
+test_mixed_year_response_rejected (__main__.AuditSafety.test_mixed_year_response_rejected) ... ok
+test_receipt_metadata_allowed (__main__.AuditSafety.test_receipt_metadata_allowed) ... ok
+test_unnamed_mixed_panel_rejected (__main__.AuditSafety.test_unnamed_mixed_panel_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.004s
+
+OK
