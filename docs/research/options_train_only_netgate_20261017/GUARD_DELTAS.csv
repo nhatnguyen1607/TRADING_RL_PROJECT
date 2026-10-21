@@ -1,0 +1,7 @@
+fold,metric,mean_delta,positive_seeds,negative_seeds
+0,final_wealth,37.53994301859093,5,0
+0,sharpe,0.07297112459097324,5,0
+0,max_drawdown,0.0013617183108842802,3,2
+1,final_wealth,12.898094244013555,5,0
+1,sharpe,0.08966082642229507,5,0
+1,max_drawdown,0.0012906165709298599,5,0

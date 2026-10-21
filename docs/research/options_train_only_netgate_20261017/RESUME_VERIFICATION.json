@@ -1,0 +1,215 @@
+{
+  "seconds": 58.384219999999914,
+  "checks": [
+    {
+      "seed": 11,
+      "restored_step": 10,
+      "reproduced_step": 11,
+      "parameters": "EXACT_PASS",
+      "gradient": "EXACT_PASS",
+      "optimizer": "EXACT_PASS"
+    },
+    {
+      "seed": 22,
+      "restored_step": 10,
+      "reproduced_step": 11,
+      "parameters": "EXACT_PASS",
+      "gradient": "EXACT_PASS",
+      "optimizer": "EXACT_PASS"
+    },
+    {
+      "seed": 33,
+      "restored_step": 10,
+      "reproduced_step": 11,
+      "parameters": "EXACT_PASS",
+      "gradient": "EXACT_PASS",
+      "optimizer": "EXACT_PASS"
+    },
+    {
+      "seed": 44,
+      "restored_step": 10,
+      "reproduced_step": 11,
+      "parameters": "EXACT_PASS",
+      "gradient": "EXACT_PASS",
+      "optimizer": "EXACT_PASS"
+    },
+    {
+      "seed": 55,
+      "restored_step": 10,
+      "reproduced_step": 11,
+      "parameters": "EXACT_PASS",
+      "gradient": "EXACT_PASS",
+      "optimizer": "EXACT_PASS"
+    }
+  ],
+  "technical_restart_overlap": [
+    {
+      "seed": 11,
+      "step": 0,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 11,
+      "step": 1,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 11,
+      "step": 2,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 11,
+      "step": 3,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 11,
+      "step": 4,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 11,
+      "step": 5,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 11,
+      "step": 6,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 11,
+      "step": 7,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 11,
+      "step": 8,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 11,
+      "step": 9,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 11,
+      "step": 10,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 11,
+      "step": 11,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 11,
+      "step": 12,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 11,
+      "step": 13,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 11,
+      "step": 14,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 11,
+      "step": 15,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 11,
+      "step": 16,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 11,
+      "step": 17,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 11,
+      "step": 18,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 11,
+      "step": 19,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 11,
+      "step": 20,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 22,
+      "step": 0,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 22,
+      "step": 1,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 22,
+      "step": 2,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 22,
+      "step": 3,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 22,
+      "step": 4,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 22,
+      "step": 5,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 22,
+      "step": 6,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 22,
+      "step": 7,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 22,
+      "step": 8,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 22,
+      "step": 9,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 22,
+      "step": 10,
+      "state_metrics": "EXACT_PASS"
+    },
+    {
+      "seed": 22,
+      "step": 11,
+      "state_metrics": "EXACT_PASS"
+    }
+  ],
+  "source_sha256": "8fda77024310bca7ec04505a0ab4f8585ad306c7635a6838e82bb8d2a4dc0363",
+  "policy_parameters_modified": false,
+  "evaluation_rerun": false
+}

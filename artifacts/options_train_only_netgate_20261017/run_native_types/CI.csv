@@ -1,0 +1,325 @@
+model,comparator,metric,delta,ci_low,ci_high,block_length,samples,seed,scope,fold
+TrainOnlyNetGate15,Fixed50_50,total_return,0.0025219018631302687,0.0006668851365589848,0.004638940511559896,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,final_wealth,25.21901863130188,6.668851365589944,46.3894051155999,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,annualized_return,0.0053384423286921695,0.001322860930372115,0.010137075090231724,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,sharpe,0.08131597550663416,0.026915474119410067,0.1344995213199535,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,sortino,0.11582717578617974,0.028206562866743876,0.24215114488247694,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,max_drawdown,0.0013261674409070848,0.00038740520214782995,0.0022718969341245007,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,turnover,-0.0024892721998068107,-0.0029628374230179755,-0.0019218871319369177,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,transaction_cost,-3.131430273293759,-3.735566714903095,-2.387356182429525,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,total_return,-0.002635927264625977,-0.00493261106542619,-0.0009962003188374805,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,final_wealth,-26.35927264626298,-49.32611065426131,-9.962003188373007,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,annualized_return,-0.005544993037909188,-0.010604021146329275,-0.002034711077204492,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,sharpe,-0.0769310141965609,-0.1333659167091535,-0.023101764372301964,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,sortino,-0.10919561627457153,-0.22932756469614166,-0.030128332015389617,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,max_drawdown,-0.0008691761958337027,-0.001633226410047503,2.8296940237507665e-05,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,turnover,0.0007295260313699148,7.55756074414006e-05,0.0012645663031149925,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,transaction_cost,0.8793380526606285,0.03936014823524481,1.530510935042317,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,total_return,-0.0020160574791639324,-0.0038094269018102223,-0.0004394126880748083,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,final_wealth,-20.1605747916401,-38.094269018102935,-4.39412688074931,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,annualized_return,-0.004299890929268038,-0.008332838293379087,-0.0009237473192518639,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,sharpe,-0.056552135499368994,-0.10579764011063197,-0.013604853951737236,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,sortino,-0.07995500737766648,-0.1824386940802302,-0.012343565085188595,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,max_drawdown,-0.000820052966060518,-0.0017944337241947046,-8.735285579832364e-06,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,turnover,0.002020926180959323,0.0016268533840861487,0.0023769257100232553,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,transaction_cost,2.5552893727478505,2.047139392412634,2.9972511808012876,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,total_return,-0.023339612550858466,-0.04972195737759517,-0.0028373046086718327,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,final_wealth,-233.39612550858692,-497.21957377594885,-28.373046086718766,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,annualized_return,-0.05191100165947497,-0.11732334350303154,-0.008744961002231625,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,sharpe,-0.3244477566487012,-0.8590672819465547,0.11304537822023132,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,sortino,-0.4215058133948113,-1.228397361681124,0.3869937414400893,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,max_drawdown,-0.0028014024040032975,-0.0066502529900802415,0.013266543199385568,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,turnover,-0.00314817281557863,-0.007336050540798362,-0.000843245672674289,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,transaction_cost,-4.742750003991652,-10.30541819213181,-1.7046417315641897,10,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,total_return,0.0025219018631302687,0.001091199939960687,0.004846276754678591,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,final_wealth,25.21901863130188,10.911999399606747,48.46276754678715,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,annualized_return,0.0053384423286921695,0.0021480336153057353,0.010719758632867461,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,sharpe,0.08131597550663416,0.02983907651261055,0.13855887896261979,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,sortino,0.11582717578617974,0.03743328623827253,0.25392292724191823,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,max_drawdown,0.0013261674409070848,0.00041650963191872635,0.0022274508051584293,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,turnover,-0.0024892721998068107,-0.00304661806554377,-0.00190117045547266,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,transaction_cost,-3.131430273293759,-3.8031368778083885,-2.366537817235412,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,total_return,-0.002635927264625977,-0.004831583292311064,-0.001273501180093074,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,final_wealth,-26.35927264626298,-48.315832923111294,-12.735011800929717,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,annualized_return,-0.005544993037909188,-0.010630993467094223,-0.0026257891630081884,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,sharpe,-0.0769310141965609,-0.1304207271863296,-0.022985069628913064,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,sortino,-0.10919561627457153,-0.21946244475920193,-0.03052539314791163,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,max_drawdown,-0.0008691761958337027,-0.0016417705923675962,2.3145061327912613e-05,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,turnover,0.0007295260313699148,1.8352006767578637e-05,0.0014476617847868933,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,transaction_cost,0.8793380526606285,-0.03546162867066318,1.7164770232853046,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,total_return,-0.0020160574791639324,-0.0039728831265140275,-0.0006060150003288447,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,final_wealth,-20.1605747916401,-39.72883126514207,-6.060150003289348,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,annualized_return,-0.004299890929268038,-0.008851398079346668,-0.0012679120429211035,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,sharpe,-0.056552135499368994,-0.10860016158537227,-0.015242600746741008,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,sortino,-0.07995500737766648,-0.19497596888111837,-0.018674939953378957,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,max_drawdown,-0.000820052966060518,-0.0017802333184797107,-5.375249693349145e-05,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,turnover,0.002020926180959323,0.0016133374452629173,0.0024697210895570977,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,transaction_cost,2.5552893727478505,2.0316898540778654,3.1110421558222865,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,total_return,-0.023339612550858466,-0.052453853305534266,-0.006528656447542854,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,final_wealth,-233.39612550858692,-524.5385330553413,-65.28656447542829,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,annualized_return,-0.05191100165947497,-0.12827637431760094,-0.017180360295594763,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,sharpe,-0.3244477566487012,-0.8526908839101756,0.00038692504492384073,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,sortino,-0.4215058133948113,-1.2133279197902085,0.23407990055530958,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,max_drawdown,-0.0028014024040032975,-0.007348072672244112,0.011347047238355685,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,turnover,-0.00314817281557863,-0.007599782589462147,-0.00042608144726447375,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,transaction_cost,-4.742750003991652,-10.472804470224014,-1.5754508522170203,20,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,total_return,0.0025219018631302687,0.001570806156051341,0.004769654669366144,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,final_wealth,25.21901863130188,15.708061560514443,47.696546693661766,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,annualized_return,0.0053384423286921695,0.0030930112339478517,0.010395631340382036,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,sharpe,0.08131597550663416,0.033785740218535754,0.13012184674953464,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,sortino,0.11582717578617974,0.03791305216963406,0.26992574503272915,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,max_drawdown,0.0013261674409070848,0.0006313197251120964,0.002379360859979613,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,turnover,-0.0024892721998068107,-0.0031849550934166045,-0.0020390780912723327,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,transaction_cost,-3.131430273293759,-3.9712273555094635,-2.525419243543927,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,total_return,-0.002635927264625977,-0.005006002390776767,-0.0021728494009362956,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,final_wealth,-26.35927264626298,-50.06002390776812,-21.728494009362844,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,annualized_return,-0.005544993037909188,-0.010820320887595184,-0.004538955291958019,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,sharpe,-0.0769310141965609,-0.12153481660316694,-0.03869431084515679,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,sortino,-0.10919561627457153,-0.1955211307944437,-0.05611494585285268,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,max_drawdown,-0.0008691761958337027,-0.0017756118103487266,-0.00019031326641804215,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,turnover,0.0007295260313699148,0.00016460381988581268,0.0014721890351065492,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,transaction_cost,0.8793380526606285,0.12568981962550405,1.7640032740597993,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,total_return,-0.0020160574791639324,-0.00389303655888461,-0.0010249398053301059,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,final_wealth,-20.1605747916401,-38.93036558884764,-10.249398053300276,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,annualized_return,-0.004299890929268038,-0.008496205565180846,-0.0021310179004819176,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,sharpe,-0.056552135499368994,-0.09413765871828612,-0.021278483686876255,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,sortino,-0.07995500737766648,-0.22549192121919956,-0.027442214668575528,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,max_drawdown,-0.000820052966060518,-0.0018675226071785459,-0.00023778192636317652,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,turnover,0.002020926180959323,0.0017155681623159252,0.002566507392670733,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,transaction_cost,2.5552893727478505,2.148580362509679,3.217610527844567,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,total_return,-0.023339612550858466,-0.05029723103864563,-0.012165030997427747,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,final_wealth,-233.39612550858692,-502.9723103864562,-121.6503099742772,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,annualized_return,-0.05191100165947497,-0.12262065024382851,-0.029186629952786366,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,sharpe,-0.3244477566487012,-0.7342304336411515,-0.08558253210407539,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,sortino,-0.4215058133948113,-0.9805430743687805,0.10863676181461081,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,max_drawdown,-0.0028014024040032975,-0.008732635636769438,0.006569841226034424,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,turnover,-0.00314817281557863,-0.006150573583837815,-0.00045372256909602333,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,transaction_cost,-4.742750003991652,-8.831788518694555,-1.39250930415706,40,2000,11,conditional fitted policies/reused history; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,gross_dollar_pnl,22.08758835800853,3.752867207713557,43.454922330145905,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,gross_dollar_pnl,-25.479934593599296,-48.27164577366226,-9.168048434652272,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,gross_dollar_pnl,-17.605285418889707,-35.44335008804737,-1.9858507300718435,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,gross_dollar_pnl,-238.13887551257807,-503.1190587885861,-32.40775333900601,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,gross_dollar_pnl,22.08758835800853,7.970578497214321,45.68601719117169,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,gross_dollar_pnl,-25.479934593599296,-47.4228597394866,-12.125781876840387,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,gross_dollar_pnl,-17.605285418889707,-37.049531750840615,-3.612062905529325,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,gross_dollar_pnl,-238.13887551257807,-529.7863874769996,-71.9796402859763,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,gross_dollar_pnl,22.08758835800853,12.485741131568094,44.278511493851056,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+TrainOnlyNetGate15,MetaCap0.15,gross_dollar_pnl,-25.479934593599296,-48.686977586112036,-21.01824172577342,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+TrainOnlyNetGate15,Constant15,gross_dollar_pnl,-17.605285418889707,-36.14112739830387,-7.7681602239935525,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+TrainOnlyNetGate15,OptionsEnsemble,gross_dollar_pnl,-238.13887551257807,-508.7708267008894,-129.56452247481238,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,equal_fold
+TrainOnlyNetGate15,Fixed50_50,total_return,0.0037539943018591038,0.00034594897296681996,0.007637142366663456,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,final_wealth,37.53994301859166,3.4594897296682126,76.37142366663456,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,annualized_return,0.008088135040359296,0.0005322577691506376,0.01698403106479366,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,sharpe,0.07297112459097344,0.008109708812353698,0.14792048844753655,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,sortino,0.10861161871451186,0.006330778297578997,0.23952802662861314,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,max_drawdown,0.0013617183108842745,0.0001516080828598866,0.0033247205391849694,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,turnover,-0.0026324030270276563,-0.0031998384747448823,-0.0019339175654572952,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,transaction_cost,-3.2759289614303597,-4.005276018428303,-2.3624395759432364,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,total_return,-0.004016267617979526,-0.008300052626076687,-0.000947117213796786,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,final_wealth,-40.16267617979611,-83.00052626076513,-9.471172137967695,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,annualized_return,-0.008582781517359847,-0.018242348695235222,-0.0018626574831640986,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,sharpe,-0.07946498804014146,-0.17338616486587163,-0.00805730756958702,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,sortino,-0.11514125680844112,-0.2714940774085272,-0.009936505694665648,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,max_drawdown,-0.0009308532665485633,-0.002639750139500887,0.0002815580601741951,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,turnover,0.0006694139384435319,-0.00022412133343488008,0.0013287726720773438,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,transaction_cost,0.7668455831916674,-0.3826729137732544,1.5574882663874487,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,total_return,-0.003126011909591317,-0.006561030922303486,-0.00015710085515508268,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,final_wealth,-31.26011909591216,-65.61030922303489,-1.5710085515536953,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,annualized_return,-0.0067722132434318155,-0.014724109390656518,-0.00021851367475634527,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,sharpe,-0.05644547506454711,-0.11945960254470527,-0.0009891542470790013,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,sortino,-0.08821443935723994,-0.21144847747115747,-0.003670861771393621,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,max_drawdown,-0.0008117870942923947,-0.0026783961889311,0.0003972858720618731,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,turnover,0.0019165319570328895,0.0013627218682975006,0.0023776569072805854,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,transaction_cost,2.385489950150543,1.6730555209313942,2.9462892824724585,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,total_return,-0.03720901491678941,-0.08646460650649393,9.26373383027544e-05,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,final_wealth,-372.0901491678942,-864.6460650649369,0.9263733830282009,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,annualized_return,-0.08450765885534932,-0.21238362543428643,-0.004521624307723462,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,sharpe,-0.22763717714912657,-0.8642187608662587,0.26408179273593396,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,sortino,-0.3171202084958724,-1.4358950003337185,0.26591664651001,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,max_drawdown,0.0007884643182242759,-0.010438853837393201,0.025931944954091818,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,turnover,-0.004630132125840139,-0.01097700997555627,-0.0006768160079316951,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,transaction_cost,-7.141417744144604,-15.68487556223036,-1.782537690152345,10,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,total_return,0.0037539943018591038,0.0011254878605976534,0.008050890152436062,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,final_wealth,37.53994301859166,11.254878605975364,80.50890152435952,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,annualized_return,0.008088135040359296,0.002172414702036287,0.018272947615040405,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,sharpe,0.07297112459097344,-0.008860384394054009,0.15010951074042997,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,sortino,0.10861161871451186,-0.001504802085963427,0.2277017295111817,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,max_drawdown,0.0013617183108842745,9.087475535688503e-05,0.0031165538463246174,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,turnover,-0.0026324030270276563,-0.0032625851327758816,-0.001922455575118213,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,transaction_cost,-3.2759289614303597,-4.084677042443745,-2.347866555971912,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,total_return,-0.004016267617979526,-0.007885351616569924,-0.001731711558541847,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,final_wealth,-40.16267617979611,-78.85351616569969,-17.317115585418225,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,annualized_return,-0.008582781517359847,-0.01780784598612598,-0.0036468385501986535,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,sharpe,-0.07946498804014146,-0.15932104308490455,-0.010722297516845867,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,sortino,-0.11514125680844112,-0.26097548747975013,-0.018658889582943813,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,max_drawdown,-0.0009308532665485633,-0.002447324498031704,0.0003269395594715828,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,turnover,0.0006694139384435319,-0.00017494810649076875,0.0013673114839795923,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,transaction_cost,0.7668455831916674,-0.34505420072026405,1.5883008971542805,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,total_return,-0.003126011909591317,-0.0068172435574707,-0.0006774991641472132,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,final_wealth,-31.26011909591216,-68.17243557470802,-6.774991641474418,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,annualized_return,-0.0067722132434318155,-0.015732269695804955,-0.0013709185465152678,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,sharpe,-0.05644547506454711,-0.12192962057679418,-0.005890135763940261,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,sortino,-0.08821443935723994,-0.20750628283170605,-0.019920179040050848,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,max_drawdown,-0.0008117870942923947,-0.0025064552689374247,0.0003574492712023824,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,turnover,0.0019165319570328895,0.0013509794197830685,0.00251028925047778,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,transaction_cost,2.385489950150543,1.6504257117920926,3.109543542270307,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,total_return,-0.03720901491678941,-0.09188166937187153,-0.006845578704581772,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,final_wealth,-372.0901491678942,-918.8166937187175,-68.45578704581982,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,annualized_return,-0.08450765885534932,-0.23307838138799625,-0.022151365730602942,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,sharpe,-0.22763717714912657,-0.8281335433696169,0.20838656746735557,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,sortino,-0.3171202084958724,-1.3882983403513183,0.20408467652403728,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,max_drawdown,0.0007884643182242759,-0.009586303661734005,0.022535748373457846,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,turnover,-0.004630132125840139,-0.011247874064624425,0.000278504520814058,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,transaction_cost,-7.141417744144604,-15.85492058708295,-1.0186535526115845,20,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,total_return,0.0037539943018591038,0.0018706500421446107,0.007721533551401087,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,final_wealth,37.53994301859166,18.70650042144798,77.21533551401001,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,annualized_return,0.008088135040359296,0.0036110399101313773,0.017335059086268666,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,sharpe,0.07297112459097344,-0.01278955138025711,0.11819035966435003,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,sortino,0.10861161871451186,-0.003573227459905492,0.17022369564003187,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,max_drawdown,0.0013617183108842745,0.00016545480728107979,0.0029634807280810613,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,turnover,-0.0026324030270276563,-0.0033634289727155556,-0.0019485192914400335,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,transaction_cost,-3.2759289614303597,-4.17266469728308,-2.356594583716796,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,total_return,-0.004016267617979526,-0.007794553091066708,-0.003421244839947827,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,final_wealth,-40.16267617979611,-77.94553091066555,-34.212448399477495,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,annualized_return,-0.008582781517359847,-0.017633444126120352,-0.007075598491830254,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,sharpe,-0.07946498804014146,-0.12633583996762643,-0.023023126666431616,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,sortino,-0.11514125680844112,-0.20058141602659457,-0.04632183037252875,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,max_drawdown,-0.0009308532665485633,-0.002320136563800061,0.0001853248970974004,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,turnover,0.0006694139384435319,0.0002201087702001378,0.0011481310318265912,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,transaction_cost,0.7668455831916674,0.12367187560021797,1.356402286341253,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,total_return,-0.003126011909591317,-0.006592831190791275,-0.0013289050947607737,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,final_wealth,-31.26011909591216,-65.92831190791321,-13.289050947608477,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,annualized_return,-0.0067722132434318155,-0.01494856292066938,-0.002668289220291859,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,sharpe,-0.05644547506454711,-0.09683092579550236,-0.014775345928685112,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,sortino,-0.08821443935723994,-0.16580431600231743,-0.02717338987621605,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,max_drawdown,-0.0008117870942923947,-0.002317610386860415,0.0002258332285985356,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,turnover,0.0019165319570328895,0.001452774261534957,0.0025438421151514593,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Constant15,transaction_cost,2.385489950150543,1.7704256559662122,3.155152296211018,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,total_return,-0.03720901491678941,-0.08746634916768678,-0.016388568321930058,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,final_wealth,-372.0901491678942,-874.6634916768662,-163.88568321930288,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,annualized_return,-0.08450765885534932,-0.21683818275573863,-0.040762299773480025,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,sharpe,-0.22763717714912657,-0.6953783077979344,0.012819079459297405,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,sortino,-0.3171202084958724,-1.0507172633518516,-0.04740835759541383,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,max_drawdown,0.0007884643182242759,-0.009079910373726467,0.01552633862370892,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,turnover,-0.004630132125840139,-0.00959733232491685,0.00015217126913200874,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,transaction_cost,-7.141417744144604,-13.994316445330018,-0.70637224157933,40,2000,11,conditional fitted policies/reused history; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,gross_dollar_pnl,34.26401405715899,-0.13374012130532686,73.2350975118668,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,gross_dollar_pnl,-39.39583059660231,-82.37656212641112,-8.94980207639946,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+TrainOnlyNetGate15,Constant15,gross_dollar_pnl,-28.874629145762356,-62.99411517751834,0.7774466548851257,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,gross_dollar_pnl,-379.23156691203803,-873.4135189202842,-8.455961145996024,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,gross_dollar_pnl,34.26401405715899,7.939410263240929,77.36691381780219,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,gross_dollar_pnl,-39.39583059660231,-78.30031110475825,-17.006596446722376,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+TrainOnlyNetGate15,Constant15,gross_dollar_pnl,-28.874629145762356,-65.43001998095413,-3.7244138185022133,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,gross_dollar_pnl,-379.23156691203803,-922.2103341652736,-75.4574702644294,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,gross_dollar_pnl,34.26401405715899,14.842479051545537,73.9090771614453,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+TrainOnlyNetGate15,MetaCap0.15,gross_dollar_pnl,-39.39583059660231,-77.52488472448526,-32.86917118976299,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+TrainOnlyNetGate15,Constant15,gross_dollar_pnl,-28.874629145762356,-63.43256289670414,-10.123546465639523,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+TrainOnlyNetGate15,OptionsEnsemble,gross_dollar_pnl,-379.23156691203803,-882.6253858768322,-165.21878559894623,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,0
+TrainOnlyNetGate15,Fixed50_50,total_return,0.0012898094244014231,-0.00021165966399616505,0.0028877410691949736,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,final_wealth,12.898094244013919,-2.116596639960244,28.87741069194947,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,annualized_return,0.0025887496170250227,-0.0004773091008881125,0.005655439869090785,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,sharpe,0.08966082642229511,-0.0009473857622571186,0.17035682959663506,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,sortino,0.12304273285784795,-0.020016817158658412,0.3544830262353202,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,max_drawdown,0.001290616570929902,-3.853991275355843e-05,0.0021113847828163777,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,turnover,-0.002346141372585958,-0.003109523002478955,-0.0015142880414347106,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,transaction_cost,-2.9869315851571514,-3.9566437630550197,-1.9097703453618053,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,total_return,-0.0012555869112724338,-0.003128914378871662,0.00016443162943409126,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,final_wealth,-12.555869112726214,-31.289143788718093,1.6443162943418823,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,annualized_return,-0.0025072045584585423,-0.006420812576721409,0.0003174819736973306,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,sharpe,-0.07439704035298034,-0.1439621606711944,0.003617469844168157,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,sortino,-0.1032499757407015,-0.3011842092803945,0.009229050853379774,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,max_drawdown,-0.0008074991251188351,-0.001299088732508948,0.0002582646552056622,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,turnover,0.0007896381242963116,-0.00017242340585938066,0.0016440471865971644,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,transaction_cost,0.9918305221295896,-0.24394067459251936,2.045220883793703,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,total_return,-0.0009061030487365496,-0.002187487506535621,0.00042330925808787005,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,final_wealth,-9.061030487366224,-21.874875065356946,4.233092580878336,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,annualized_return,-0.0018275686151042678,-0.004355538017825134,0.0008438326805561084,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,sharpe,-0.05665879593419054,-0.13367290207912755,0.011029639505214541,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,sortino,-0.07169557539809279,-0.23510498772526575,0.04573434414341353,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,max_drawdown,-0.0008283188378286344,-0.001552910335059059,0.0001609752829605934,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,turnover,0.002125320404885764,0.0016104042452150884,0.002688526868319749,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,transaction_cost,2.725088795345158,2.0431018398794625,3.4362605140333407,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,total_return,-0.00947021018492753,-0.026855463640238723,0.007399069720862154,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,final_wealth,-94.70210184927782,-268.5546364023891,73.99069720862047,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,annualized_return,-0.019314344463600606,-0.05469957458336689,0.013947441093682305,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,sharpe,-0.4212583361482758,-1.3003151235533579,0.3430070400143033,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,sortino,-0.5258914182937497,-1.7950717344257232,1.0438397418803316,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,max_drawdown,-0.006391269126230871,-0.01093009775906437,0.007858240826803463,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,turnover,-0.0016662135053171143,-0.006599736143344004,0.0015295968486336079,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,transaction_cost,-2.3440822638387004,-8.753700678338886,1.4689125175214521,10,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,total_return,0.0012898094244014231,0.00019885714752232504,0.0026051918501267504,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,final_wealth,12.898094244013919,1.9885714752248078,26.0519185012652,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,annualized_return,0.0025887496170250227,0.0003280357882642704,0.004977554343036291,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,sharpe,0.08966082642229511,0.01748002725216824,0.16942317366124,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,sortino,0.12304273285784795,0.009992197722010848,0.3860490831320229,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,max_drawdown,0.001290616570929902,0.0002390021888923126,0.002205796646826379,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,turnover,-0.002346141372585958,-0.0032607827014222244,-0.0014317992266471736,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,transaction_cost,-2.9869315851571514,-4.076127156299176,-1.7909092133920814,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,total_return,-0.0012555869112724338,-0.003150534577865522,0.00013091906225048166,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,final_wealth,-12.555869112726214,-31.505345778656192,1.30919062250541,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,annualized_return,-0.0025072045584585423,-0.006308636383436669,0.00032607249765129583,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,sharpe,-0.07439704035298034,-0.14230125400910196,0.0007647812693431504,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,sortino,-0.1032499757407015,-0.27375571221904593,0.004980840539686484,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,max_drawdown,-0.0008074991251188351,-0.0015018131147403007,0.00016272472468162598,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,turnover,0.0007896381242963116,-0.0003074472197836844,0.001962232331907229,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,transaction_cost,0.9918305221295896,-0.38788152147103483,2.3989798948553065,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,total_return,-0.0009061030487365496,-0.0021732447389960366,0.00029330908412199226,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,final_wealth,-9.061030487366224,-21.73244738995991,2.9330908412192884,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,annualized_return,-0.0018275686151042678,-0.004204823881704083,0.0006153024124184169,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,sharpe,-0.05665879593419054,-0.13386744251298371,0.0007618101450614452,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,sortino,-0.07169557539809279,-0.2614095299050327,0.025960759429449552,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,max_drawdown,-0.0008283188378286344,-0.0017691513845553872,-3.216685535790834e-05,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,turnover,0.002125320404885764,0.0015144092564889373,0.0027705688116689427,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,transaction_cost,2.725088795345158,1.9251673175610864,3.511660721519734,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,total_return,-0.00947021018492753,-0.025129758563783394,0.004040395889705203,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,final_wealth,-94.70210184927782,-251.29758563783457,40.40395889705067,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,annualized_return,-0.019314344463600606,-0.04999839006676114,0.008395040310061535,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,sharpe,-0.4212583361482758,-1.2556847774813493,0.05121146738437127,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,sortino,-0.5258914182937497,-1.654723786913161,0.6825004769722147,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,max_drawdown,-0.006391269126230871,-0.01057967996803153,0.004882698735011022,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,turnover,-0.0016662135053171143,-0.006310582741567984,0.0009605623497646801,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,transaction_cost,-2.3440822638387004,-8.301864428609763,0.7508387096491176,20,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,total_return,0.0012898094244014231,0.00019679238424250378,0.0027706425746918373,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,final_wealth,12.898094244013919,1.9679238424250345,27.706425746918146,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,annualized_return,0.0025887496170250227,0.00034728082950477373,0.0052376954218413836,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,sharpe,0.08966082642229511,0.027188579181013424,0.17374783917694106,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,sortino,0.12304273285784795,0.023282106519740386,0.4504761478782198,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,max_drawdown,0.001290616570929902,0.0005313608989125825,0.002569453611335748,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,turnover,-0.002346141372585958,-0.0033973348798047665,-0.0016495241332324345,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,transaction_cost,-2.9869315851571514,-4.2363647661799355,-2.071721872287732,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,total_return,-0.0012555869112724338,-0.003469100602512221,3.657043953933088e-05,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,final_wealth,-12.555869112726214,-34.69100602511935,0.3657043953918213,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,annualized_return,-0.0025072045584585423,-0.006926371822876675,0.00011633762173333861,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,sharpe,-0.07439704035298034,-0.14717080542234534,-0.016693968769262626,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,sortino,-0.1032499757407015,-0.24666903391806197,-0.017516496605479426,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,max_drawdown,-0.0008074991251188351,-0.0019605852218674744,-0.00011309952302507001,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,turnover,0.0007896381242963116,-0.00025317093233467956,0.0022519822999839817,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,transaction_cost,0.9918305221295896,-0.37090854077848706,2.7336228860532428,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,total_return,-0.0009061030487365496,-0.0021288971444675835,0.000255494518128534,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,final_wealth,-9.061030487366224,-21.288971444676328,2.5549451812882094,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,annualized_return,-0.0018275686151042678,-0.004017278087985373,0.0005204768387735802,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,sharpe,-0.05665879593419054,-0.11791751640022781,0.0013228811804504943,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,sortino,-0.07169557539809279,-0.3721455313867523,0.010457150244438605,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,max_drawdown,-0.0008283188378286344,-0.002152375503499812,-0.00016478318944665324,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,turnover,0.002125320404885764,0.0015637023954934467,0.0028475602940703317,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Constant15,transaction_cost,2.725088795345158,1.9981420121645552,3.581195800513089,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,total_return,-0.00947021018492753,-0.02621341795243258,0.003952870974680905,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,final_wealth,-94.70210184927782,-262.13417952432593,39.52870974681224,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,annualized_return,-0.019314344463600606,-0.05136621101195692,0.00830156560107163,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,sharpe,-0.4212583361482758,-1.1077056588840197,0.04215684449937432,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,sortino,-0.5258914182937497,-1.3729006020827648,0.5030536666491752,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,max_drawdown,-0.006391269126230871,-0.01537452959125018,0.002266894599971907,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,turnover,-0.0016662135053171143,-0.00527624625573736,0.0008049091380428965,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,transaction_cost,-2.3440822638387004,-6.983008028572589,0.4440314373918889,40,2000,11,conditional fitted policies/reused history; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,gross_dollar_pnl,9.91116265885816,-4.932539890921294,25.62023021581435,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,gross_dollar_pnl,-11.564038590596226,-30.040563832857288,2.0376713023734747,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+TrainOnlyNetGate15,Constant15,gross_dollar_pnl,-6.3359416920169735,-18.776479983120822,6.725189778328887,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,gross_dollar_pnl,-97.04618411311804,-270.48757405073627,65.92052317930089,10,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,gross_dollar_pnl,9.91116265885816,-0.7267198736050908,22.5085764669442,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,gross_dollar_pnl,-11.564038590596226,-29.677347207413735,1.4504016927473415,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+TrainOnlyNetGate15,Constant15,gross_dollar_pnl,-6.3359416920169735,-18.42124674239458,5.035797027491771,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,gross_dollar_pnl,-97.04618411311804,-252.36401328199042,33.93470487506529,20,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+TrainOnlyNetGate15,Fixed50_50,gross_dollar_pnl,9.91116265885816,-0.67036364751604,23.76246243971624,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+TrainOnlyNetGate15,MetaCap0.15,gross_dollar_pnl,-11.564038590596226,-32.6143287102283,0.43962181828190117,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+TrainOnlyNetGate15,Constant15,gross_dollar_pnl,-6.3359416920169735,-17.895953517584015,4.743652080921272,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1
+TrainOnlyNetGate15,OptionsEnsemble,gross_dollar_pnl,-97.04618411311804,-262.9980357539231,32.41001471458948,40,2000,11,conditional realized returns/fees; reconstructed dollar P&L; no selection correction,1

@@ -1,0 +1,24 @@
+{
+  "features": [
+    "Options_SPY_PutCallRatio_Z20",
+    "Options_SPY_ATM_PutCallRatio_Z20",
+    "Options_SPY_IVSkew_Z20",
+    "prior_options_minus_base_score"
+  ],
+  "mean": [
+    -0.03951409071138186,
+    -0.004847324513235487,
+    -0.0002622106890528182,
+    -0.3986067244097621
+  ],
+  "scale": [
+    1.0067430917559947,
+    0.9961142880491748,
+    1.032170257509827,
+    3.0411089545971532
+  ],
+  "fit_count": 916,
+  "fit_decision_start": "2015-05-12 00:00:00",
+  "fit_decision_end": "2018-12-28 00:00:00",
+  "fit_execution_end": "2018-12-31 00:00:00"
+}

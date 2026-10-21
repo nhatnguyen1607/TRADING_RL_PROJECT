@@ -1,0 +1,3 @@
+seed,period,next_value_max_abs_difference,cost_dollars_max_abs_difference,beta_max_abs_difference,target_weights_max_abs_difference
+33,fit,0.0,0.0,0.0,0.0
+33,validation,0.0,0.0,0.0,0.0

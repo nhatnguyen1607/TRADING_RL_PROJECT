@@ -1,0 +1,42 @@
+{
+  "resumed_invocation_seconds": 1160.1605145999993,
+  "recorded_selected_attempt_all_seed_step_seconds": 811.1731932000075,
+  "per_fit_invocation": [
+    {
+      "seed": 11,
+      "recorded_fit_invocation_seconds": 93.83954379999977,
+      "scope": "full fit invocation"
+    },
+    {
+      "seed": 22,
+      "recorded_fit_invocation_seconds": 148.67963680000048,
+      "scope": "full fit invocation"
+    },
+    {
+      "seed": 33,
+      "recorded_fit_invocation_seconds": 242.6833658000005,
+      "scope": "resumed steps11..20 plus re-query checks"
+    },
+    {
+      "seed": 44,
+      "recorded_fit_invocation_seconds": 343.0539668000001,
+      "scope": "full fit invocation"
+    },
+    {
+      "seed": 55,
+      "recorded_fit_invocation_seconds": 366.1632496000002,
+      "scope": "full fit invocation"
+    }
+  ],
+  "discarded_technical_attempt_recorded_step_seconds": 101.00573430000259,
+  "discarded_technical_attempt_last_steps": {
+    "11": 20,
+    "22": 11
+  },
+  "total_active_wall_across_interruptions": "UNKNOWN_NOT_CONTINUOUSLY_MEASURED",
+  "original_train_open_git_sha": "ce73f31efd1f3eefbccabf80f327fda1c4c5b4df",
+  "resume_git_sha": "32d34968b14dda00aaba5e651a4c52d12032c9ff",
+  "initial_preregistration_git_sha": "0f4fc626e0b98c3a365ee21ac33483c9574ecce2",
+  "serialization_repair_git_sha": "ce73f31efd1f3eefbccabf80f327fda1c4c5b4df",
+  "note": "Do not add overlapping invocation and step times. The reported COMPLETE timer belongs to the final resumed invocation, not all work since October17."
+}
