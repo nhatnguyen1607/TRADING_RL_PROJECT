@@ -14,3 +14,4 @@ training/repair/train_only_netgate.py -text
 training/repair/train_only_netgate_preflight.py -text
 tests/repair/test_train_only_netgate.py -text
 training/repair/train_only_netgate_report.py -text
+training/repair/train_only_netgate_resume_check.py -text
