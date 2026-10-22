@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "runtime_seconds": 62.26500259999921,
+  "seeds": 5,
+  "folds": 2,
+  "logs": 70,
+  "pending_orders": 70,
+  "scope": "DEVELOPMENT/EXPLORATORY; ASSUMED_AVAILABILITY",
+  "historical": {
+    "matched": 373,
+    "original_sha": "40da5866d145765e2d21c0c2dbfde036a1bc9fff"
+  },
+  "protected": 4315,
+  "vendor_delivery_revision": "UNKNOWN",
+  "lockbox_2025": "CLOSED",
+  "expert_retraining": 0
+}
