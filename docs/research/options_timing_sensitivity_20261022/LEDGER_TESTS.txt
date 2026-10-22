@@ -1,0 +1,20 @@
+test_buy_sell_legs_and_cash_conservation (tests.repair.test_self_financing.SelfFinancingTests.test_buy_sell_legs_and_cash_conservation) ... ok
+test_conservation_over_many_rebalances (tests.repair.test_self_financing.SelfFinancingTests.test_conservation_over_many_rebalances) ... ok
+test_frozen_trace_replay_prefix_and_no_terminal_rebalance (tests.repair.test_self_financing.SelfFinancingTests.test_frozen_trace_replay_prefix_and_no_terminal_rebalance) ... ok
+test_initial_purchase_targets_post_fee_equity (tests.repair.test_self_financing.SelfFinancingTests.test_initial_purchase_targets_post_fee_equity) ... ok
+test_invalid_inputs (tests.repair.test_self_financing.SelfFinancingTests.test_invalid_inputs) ... ok
+test_no_fee_and_zero_target_liquidation (tests.repair.test_self_financing.SelfFinancingTests.test_no_fee_and_zero_target_liquidation) ... ok
+test_price_unit_scaling_and_future_prefix (tests.repair.test_self_financing.SelfFinancingTests.test_price_unit_scaling_and_future_prefix) ... ok
+test_terminal_is_no_trade_not_costless_rebalance (tests.repair.test_self_financing.SelfFinancingTests.test_terminal_is_no_trade_not_costless_rebalance) ... ok
+test_unchanged_target_still_sells_drifted_holdings (tests.repair.test_self_financing.SelfFinancingTests.test_unchanged_target_still_sells_drifted_holdings) ... ok
+test_all_plans_before_future_close_and_no_legacy_log_inputs (tests.repair.test_options_sf_e2e.EndToEndTests.test_all_plans_before_future_close_and_no_legacy_log_inputs) ... ok
+test_future_quote_rejected (tests.repair.test_options_sf_e2e.EndToEndTests.test_future_quote_rejected) ... ok
+test_mark_account_and_self_financing_execution (tests.repair.test_options_sf_e2e.EndToEndTests.test_mark_account_and_self_financing_execution) ... ok
+test_positive_warmup_cap_and_cost_hurdle (tests.repair.test_options_sf_e2e.EndToEndTests.test_positive_warmup_cap_and_cost_hurdle) ... ok
+test_prior_score_window_and_warmup (tests.repair.test_options_sf_e2e.EndToEndTests.test_prior_score_window_and_warmup) ... ok
+test_reproducible_private_state_lag_smoothing_and_terminal (tests.repair.test_options_sf_e2e.EndToEndTests.test_reproducible_private_state_lag_smoothing_and_terminal) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.958s
+
+OK

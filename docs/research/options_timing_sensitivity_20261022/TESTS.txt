@@ -1,0 +1,13 @@
+test_dst_keeps_wall_clock (tests.repair.test_timing_sensitivity.TimingTests.test_dst_keeps_wall_clock) ... ok
+test_future_delivery_rejected (tests.repair.test_timing_sensitivity.TimingTests.test_future_delivery_rejected) ... ok
+test_future_quote_rejected (tests.repair.test_timing_sensitivity.TimingTests.test_future_quote_rejected) ... ok
+test_next_observed_session_and_known_age (tests.repair.test_timing_sensitivity.TimingTests.test_next_observed_session_and_known_age) ... ok
+test_no_next_session_rejected (tests.repair.test_timing_sensitivity.TimingTests.test_no_next_session_rejected) ... ok
+test_prefix_values_ignore_future_mutation (tests.repair.test_timing_sensitivity.TimingTests.test_prefix_values_ignore_future_mutation) ... ok
+test_stale_at_decision_rejected (tests.repair.test_timing_sensitivity.TimingTests.test_stale_at_decision_rejected) ... ok
+test_unknown_age_rejected (tests.repair.test_timing_sensitivity.TimingTests.test_unknown_age_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.271s
+
+OK

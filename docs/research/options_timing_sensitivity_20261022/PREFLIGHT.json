@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "features": 51,
+  "timeline_decisions": 1952,
+  "checkpoint_identities": 25,
+  "scaler": "TRAIN_ONLY_VERIFIED",
+  "new_training_required": false,
+  "calendar_changed": false,
+  "unknown_age_actions": "BLOCKED_BEFORE_POLICY"
+}
