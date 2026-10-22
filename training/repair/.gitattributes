@@ -15,3 +15,4 @@ self_financing_verify.py -text
 options_sf_e2e.py -text
 options_sf_e2e_verify.py -text
 timing_sensitivity.py -text
+delayed_execution.py -text

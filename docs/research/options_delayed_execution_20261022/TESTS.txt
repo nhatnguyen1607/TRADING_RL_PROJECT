@@ -1,0 +1,10 @@
+test_exact_repeat_and_no_old_log_input (tests.repair.test_delayed_execution.DelayedTests.test_exact_repeat_and_no_old_log_input) ... ok
+test_future_equity_and_options_features_do_not_change_signal (tests.repair.test_delayed_execution.DelayedTests.test_future_equity_and_options_features_do_not_change_signal) ... ok
+test_future_fill_price_changes_pnl_not_current_signal (tests.repair.test_delayed_execution.DelayedTests.test_future_fill_price_changes_pnl_not_current_signal) ... ok
+test_numeric_drifted_holdings (tests.repair.test_delayed_execution.DelayedTests.test_numeric_drifted_holdings) ... ok
+test_terminal_executable_order_fills_final_signal_stays_pending (tests.repair.test_delayed_execution.DelayedTests.test_terminal_executable_order_fills_final_signal_stays_pending) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 4.011s
+
+OK
