@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "saved_logs": 140,
+  "checks": "accounting/clocks/quote_age plus exact paired metric and original-log parity",
+  "seconds": 4.194390999999996
+}

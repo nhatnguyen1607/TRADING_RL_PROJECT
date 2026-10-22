@@ -1,0 +1,20 @@
+{
+  "status": "PASS_CLOCK_ONLY_EQUIVALENCE",
+  "scope": "DEVELOPMENT/EXPLORATORY; ASSUMED_AVAILABILITY; INDEPENDENT_TEST_BLOCKED",
+  "seeds": 5,
+  "folds": 2,
+  "policy_pairs": 10,
+  "expert_retraining": 0,
+  "days_removed": 0,
+  "feature_values_shifted": false,
+  "difference_from_original": "exact zero; this does not test an extra session of feature staleness",
+  "historical": {
+    "matched": 373,
+    "original_sha": "40da5866d145765e2d21c0c2dbfde036a1bc9fff"
+  },
+  "protected": 4137,
+  "runtime_seconds": 192.34567779999998,
+  "vendor_delivery_revision": "UNKNOWN",
+  "lockbox_2025": "CLOSED",
+  "finished_at": "2026-10-22T03:22:34.547786+00:00"
+}

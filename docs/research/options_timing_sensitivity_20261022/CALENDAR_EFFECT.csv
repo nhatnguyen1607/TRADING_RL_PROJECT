@@ -1,0 +1,11 @@
+fold,seed,sessions,first,last,date_sequence_sha256,removed,added,matched_sample_effect,comparison,status
+0,11,125,2020-01-02 00:00:00,2020-06-30 00:00:00,b17e0c29aa40aad44c0a28b98eb6aa671c6db37c941159f9679e11de3566fb1c,0,0,0.0,original full calendar equals sensitivity full calendar,PASS
+0,22,125,2020-01-02 00:00:00,2020-06-30 00:00:00,b17e0c29aa40aad44c0a28b98eb6aa671c6db37c941159f9679e11de3566fb1c,0,0,0.0,original full calendar equals sensitivity full calendar,PASS
+0,33,125,2020-01-02 00:00:00,2020-06-30 00:00:00,b17e0c29aa40aad44c0a28b98eb6aa671c6db37c941159f9679e11de3566fb1c,0,0,0.0,original full calendar equals sensitivity full calendar,PASS
+0,44,125,2020-01-02 00:00:00,2020-06-30 00:00:00,b17e0c29aa40aad44c0a28b98eb6aa671c6db37c941159f9679e11de3566fb1c,0,0,0.0,original full calendar equals sensitivity full calendar,PASS
+0,55,125,2020-01-02 00:00:00,2020-06-30 00:00:00,b17e0c29aa40aad44c0a28b98eb6aa671c6db37c941159f9679e11de3566fb1c,0,0,0.0,original full calendar equals sensitivity full calendar,PASS
+1,11,128,2020-07-01 00:00:00,2020-12-31 00:00:00,fc7ea48d8f1483e6672b30efc43261da2622a5955905b7f4125c67e684b91dec,0,0,0.0,original full calendar equals sensitivity full calendar,PASS
+1,22,128,2020-07-01 00:00:00,2020-12-31 00:00:00,fc7ea48d8f1483e6672b30efc43261da2622a5955905b7f4125c67e684b91dec,0,0,0.0,original full calendar equals sensitivity full calendar,PASS
+1,33,128,2020-07-01 00:00:00,2020-12-31 00:00:00,fc7ea48d8f1483e6672b30efc43261da2622a5955905b7f4125c67e684b91dec,0,0,0.0,original full calendar equals sensitivity full calendar,PASS
+1,44,128,2020-07-01 00:00:00,2020-12-31 00:00:00,fc7ea48d8f1483e6672b30efc43261da2622a5955905b7f4125c67e684b91dec,0,0,0.0,original full calendar equals sensitivity full calendar,PASS
+1,55,128,2020-07-01 00:00:00,2020-12-31 00:00:00,fc7ea48d8f1483e6672b30efc43261da2622a5955905b7f4125c67e684b91dec,0,0,0.0,original full calendar equals sensitivity full calendar,PASS
